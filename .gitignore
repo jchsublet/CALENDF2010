@@ -1,0 +1,35 @@
+.DS_Store
+
+# Compiled executable
+/xcalendf
+
+# QAcal run outputs (reference results live in QAcal/testresults)
+/QAcal/*.cs
+/QAcal/*.cse
+/QAcal/*.csp
+/QAcal/*.csr
+/QAcal/*.era
+/QAcal/*.err
+/QAcal/*.out
+/QAcal/*.pr
+/QAcal/*.prr
+/QAcal/*.sf
+/QAcal/*.sfc
+/QAcal/*.sfdr
+/QAcal/*.sfe
+/QAcal/*.sfp
+/QAcal/*.sfr
+/QAcal/*.sft
+/QAcal/*.sftr
+/QAcal/*.sfx
+/QAcal/*.tp
+/QAcal/*.tpc
+/QAcal/*.tpp
+/QAcal/*.tpr
+/QAcal/*.tpx
+/QAcal/*.trm
+
+# Per-compiler QA result copies (kept locally, not in the release)
+/QAcal-gfortran-12.1.0/
+/QAcal-gfortran-13.4.0_silicon/
+/QAcal-ifort-2021.7.0/

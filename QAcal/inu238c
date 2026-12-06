@@ -1,0 +1,18 @@
+CALENDF
+  ENERGIES 5500.   5800. 
+  MAILLAGE GENERE
+  1
+  2     -1.   19640330.00000
+  5800.   5500.
+  TEFF  300. 
+  NDIL 0
+  NFEV  9  9237 './jeff30n9237_4.asc'
+  SORTIES
+    NFCS 15 './u238c.cs'
+  IPRECI  3
+  NIMP 3   80
+END	   
+
+Calculate from 5500. to 5800. eV with 1 weigthing spectrum
+  1 group with boundaries read, 1/E weighting
+  Pointwise cross sections output

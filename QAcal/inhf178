@@ -1,0 +1,42 @@
+CALENDF
+  MODIFOPT LCORSCT .FALSE.
+  ENERGIES 1.0E-5  20.0E+6 
+  MAILLAGE READ
+  XMAS172 
+  SPECTRE 
+  1  
+  0.    -1.
+  TEFF  300. 
+  NDIL 6
+  0.1 1. 10. 100. 1000. 1.0E+10
+  NFEV  9  7237 './jeff30n7237_1.asc'
+  SORTIES
+    NFSFRL  0 './hf178.sfs'
+    NFSF   12 './hf178.sf'
+    NFSFTP  0 './hf178.sft'
+    NFTP   10 './hf178.tp'
+  IPRECI  4
+  NIMP 0   80
+REGROUTP
+    NFTP 10 './hf178.tp'
+    NFTPR 17 './hf178.tpr'
+  NIMP 0  80
+REGROUSF
+    NFSF 12 './hf178.sf'
+    NFSFR 13 './hf178.sfr'
+   NIMP 0 80
+SEFFNRA
+  ENERGIES   0.   2.E+7
+  NFTP   17 './hf178.tpr'
+  NFSFTP 18 './hf178.sft'
+  NDIL 6
+  0.1 1. 10. 100. 1000. 1.0E+10
+  NIMP 0   80
+COMPSF
+    NFSF1 13  './hf178.sfr'
+    NFSF2 18  './hf178.sft'
+    NFSFDR 20 './hf178.err'
+    NFSFDA 21 './hf178.era'
+   NIMP 0 80
+END
+

@@ -1,0 +1,38 @@
+CALENDF
+  MODIFOPT LCORSCT .FALSE.
+  ENERGIES 1.0E-5  20.0E+6 
+  MAILLAGE READ
+  XMAS172 
+  SPECTRE
+  1   
+  0.    -1.
+  TEFF  300. 
+  NDIL 1
+  1.0E+10
+  NFEV  9  9443  './jeff30n9443_3.asc'
+  SORTIES
+    NFSFRL  0 './pu241.sfr'
+    NFSF   12 './pu241.sf'
+    NFSFTP 11 './pu241.sft'
+    NFTP   10 './pu241.tp'
+  IPRECI  4
+  NIMP 0   80
+REGROUTP
+    NFTP 10 './pu241.tp'
+    NFTPR 17 './pu241.tpr'
+  NIMP 0  80
+REGROUSF
+    NFSF 12 './pu241.sf'
+    NFSFR 13 './pu241.sfdr'
+   NIMP 0 80
+REGROUSF 
+    NFSF 11 './pu241.sft'
+    NFSFR 14 './pu241.sftr'
+   NIMP 0 80
+COMPSF
+    NFSF1 13  './pu241.sfdr'
+    NFSF2 14  './pu241.sftr'
+    NFSFDR 20 './pu241.err'
+    NFSFDA 21 './pu241.era'
+   NIMP 0 80
+END

@@ -1,0 +1,21 @@
+CALENDF
+  ENERGIES 100.   1100. 
+  MAILLAGE GENERE
+  1   zone
+  -10   -0.  1100.0
+  -100.
+  TEFF  300. 
+  NDIL 0
+  NFEV  9  9237 './jeff30n9237_4.asc'
+  SORTIES
+    NFCS 15 './u238d.cs'
+    NFSF 12 './u238d.sf'
+  IPRECI  3
+  NIMP 2   80
+END
+
+Calculate from 100. to 1100.eV with a flat weigthing
+  10 groups of calculated energy boundaries with constant width
+     of 100 eV
+     Pointwise and effective cross-sections output
+

@@ -1,0 +1,1226 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:58: 7
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification correction sigma-scattering = F
+  modification liberte du choix du formalisme RRR =F
+
+ LCORSCT=.FALSE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a la section totale
+
+
+ dilutions : NDIL=  1
+  SDIL=  1.000+10
+
+ pour TEFF=  293.6     IPRECI= 4  (==>  4 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.T.   LPROTA=.T.
+  sorties demandees:   NFCS=  0  NFTC=  0  NFSFRL=  0  NFSF= 12  NFSFTP= 11  NFTP= 10
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=    1 a IGFIN=  172 :  (ENG(    0)= 1.96403E+7)
+ ENG    1  1.733253+7  1.491825+7  1.384031+7  1.161834+7  1.000000+7  8.187308+6
+        7  6.703200+6  6.065307+6  5.488116+6  4.493290+6  3.678794+6  3.011942+6
+       13  2.465970+6  2.231302+6  2.018965+6  1.652989+6  1.353353+6  1.224564+6
+       19  1.108032+6  1.002588+6  9.071795+5  8.208500+5  6.081006+5  5.502322+5
+       25  4.978707+5  4.504920+5  4.076220+5  3.019738+5  2.732372+5  2.472353+5
+         ..................... 
+           3.200000-1  3.145000-1  3.000000-1  2.800000-1  2.480000-1  2.200000-1
+      149  1.890000-1  1.800000-1  1.600000-1  1.400000-1  1.340000-1  1.150000-1
+      155  1.000000-1  9.500000-2  8.000000-2  7.700000-2  6.700000-2  5.800000-2
+      161  5.000000-2  4.200000-2  3.500000-2  3.000000-2  2.500000-2  2.000000-2
+      167  1.500000-2  1.000000-2  6.900000-3  5.000000-3  3.000000-3  1.000010-5
+ spectre en energie de IGINI=    1 a IGFIN=  172 :
+ ALPHA    -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+        7 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       13 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       19 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       25 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+         ..................... 
+          -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      149 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      155 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      161 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      167 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=94240.   AM=237.992    MAT=9440
+ <<<<<<<<<<    evaluation    JEF-31   modification NMOD=0      >>>>>>>>>>
+  94-PU-240 BRC,CAD    EVAL-JUL04 Bouland Derrien Morillon Romain  94
+                       DIST-OCT04                       050131     94
+   last line MF,MT,NL=         15        102         66          09440 1451  663
+                                                                  9440 1  099999
+********************     lecture de la file 1     ********************
+     fin d'une section de la file 1 : ===>   9440 1  099999
+     fin d'une section de la file 1 : ===>   9440 1  099999
+     fin d'une section de la file 1 : ===>   9440 1  099999
+     fin d'une section de la file 1 : ===>   9440 1  099999
+
+                                    separation des files 1 et 2 = 9440 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 94240.0  AISO=1.000000  NER=  2
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 5700.00   eV: spin=0.0
+                 rayon diffusion= 0.942000,  1 moments orbitaux
+                 AM=237.992      1 populations :
+    isotope ISO=1,  population IP= 1  434 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.5 formalisme= 4
+
+ domaine non resolu de ENUINF= 5700.00    a ENUSUP= 40000.0    eV,  spin= 0.0,
+                   rayon diffusion= 0.909878,  3 moments orbitaux
+
+<<<<<<<    les sections calculees a partir des parametres moyens    >>>>>>>
+<<<<<<<      doivent etre normalisees sur celles de la file 3    >>>>>>>
+
+   isotope ISO=1:  1 populations de moment orbital IORBPU=0, spin FJPU= 0.5 a 0.5,
+                   parametres moyens donnes en 20 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=1, spin FJPU= 0.5 a 1.5,
+                   parametres moyens donnes en 20 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=2, spin FJPU= 1.5 a 2.5,
+                   parametres moyens donnes en 20 points
+
+                 separation des files 2 et 3 :       ===>        9440 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=    2 points supplementaires
+               fin de la lecture de la section   1           ===>  9440 3  099999
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   sp LECF3P, MT=102 il y a NENAJ=   1 points de maillage
+   qui ne sont pas inclus dans le maillage de la totale :
+  ENAJ=  3.995000+4
+   ==> corriger l'evaluation ........
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+*****************  sp LECF3, lecture des sections ponctuelles  *****************
+     fin de la 1ere lecture; le controle des partielles introduit
+     NENAJT=  16 points de maillage supplementaires
+     reprise de la lecture des sections ponctuelles avec NEN=   593 impose
+
+               fin de la lecture de la section   1           ===>  9440 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI=    1 d'energie superieure ENG=.196403E+8
+        au groupe IGPFIN=   38 d'energie inferieure ENG=40000.0   
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG(    0)=19640330.000 a ENG(   38)=   40000.000 eV
+      pour une masse moyenne AMMOY=237.992
+      a une temperature TEFF= 293.6
+      avec la precision IPRECI=4
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   324 points pour les   38 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  40000.0    a ENG(IGPINI-1=    0)= 1.964033E+7 >>>>>
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<<<    traitement du domaine non resolu    >>>>>>>>>>>>>>>>>>>>
+        du groupe IGUINI=   38 d'energie superieure ENG=  40000.0
+        au groupe IGUFIN=   47 d'energie inferieure ENG=   5700.0
+
+
+
+ *******          AUTSHU, calcul des groupes IG=   38 a IG=   38          *******
+ *******          en 3 zones de ESUP=40000.0    a EINF=36978.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=38966.4     a ENz=40000.0      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=39207.1     a ESUP=39759.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2423 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  38966.4    a ENG(IGPINI-1=   37)=  40000.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2359 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  38966.4    a ENG(IGPINI-1=   37)=  40000.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2468 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  38966.4    a ENG(IGPINI-1=   37)=  40000.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2427 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  38966.4    a ENG(IGPINI-1=   37)=  40000.0    >>>>>
+
+
+ sp AUTSHT: groupe   38   4 cas de  38966.4 a  40000.0 eV
+   SMOY=13.1435     12.4645     .586241     .927650E-01
+ EPSMOY=.763474E-03 .756489E-03 .186310E-04 .489685E-04
+
+ *******   traitement zone IZOU= 2  de ENz=37959.5     a ENz=38966.4      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=38184.6     a ESUP=38741.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2461 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  37959.5    a ENG(IGPINI-1=   37)=  38966.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2441 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  37959.5    a ENG(IGPINI-1=   37)=  38966.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2478 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  37959.5    a ENG(IGPINI-1=   37)=  38966.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2463 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  37959.5    a ENG(IGPINI-1=   37)=  38966.4    >>>>>
+
+
+ sp AUTSHT: groupe   38   4 cas de  37959.5 a  38966.4 eV
+   SMOY=13.1404     12.4544     .593199     .928527E-01
+ EPSMOY=.453394E-03 .417625E-03 .596088E-04 .498410E-04
+
+ *******   traitement zone IZOU= 3  de ENz=36978.6     a ENz=37959.5      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=37188.4     a ESUP=37749.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2444 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  36978.6    a ENG(IGPINI-1=   37)=  37959.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2495 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  36978.6    a ENG(IGPINI-1=   37)=  37959.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2587 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  36978.6    a ENG(IGPINI-1=   37)=  37959.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2484 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   38)=  36978.6    a ENG(IGPINI-1=   37)=  37959.5    >>>>>
+
+
+ sp AUTSHT: groupe   38   4 cas de  36978.6 a  37959.5 eV
+   SMOY=13.1730     12.4800     .600024     .929744E-01
+ EPSMOY=.835707E-03 .748067E-03 .782593E-04 .106796E-04
+
+
+ *******          AUTSHU, calcul des groupes IG=   39 a IG=   39          *******
+ *******          en 3 zones de ESUP=36978.6    a EINF=29283.0            *******
+
+ *******   traitement zone IZOU= 1  de ENz=34211.5     a ENz=36978.6      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=35309.9     a ESUP=35880.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2591 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  34211.5    a ENG(IGPINI-1=   38)=  36978.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2511 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  34211.5    a ENG(IGPINI-1=   38)=  36978.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2667 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  34211.5    a ENG(IGPINI-1=   38)=  36978.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2650 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  34211.5    a ENG(IGPINI-1=   38)=  36978.6    >>>>>
+
+
+ sp AUTSHT: groupe   39   4 cas de  34211.5 a  36978.6 eV
+   SMOY=13.2394     12.5322     .613996     .931558E-01
+ EPSMOY=.201950E-02 .196862E-02 .701770E-04 .212897E-04
+
+ *******   traitement zone IZOU= 2  de ENz=31651.5     a ENz=34211.5      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=32639.6     a ESUP=33223.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2865 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  31651.5    a ENG(IGPINI-1=   38)=  34211.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2668 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  31651.5    a ENG(IGPINI-1=   38)=  34211.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2783 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  31651.5    a ENG(IGPINI-1=   38)=  34211.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2831 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  31651.5    a ENG(IGPINI-1=   38)=  34211.5    >>>>>
+
+
+ sp AUTSHT: groupe   39   4 cas de  31651.5 a  34211.5 eV
+   SMOY=13.3401     12.6105     .636066     .935556E-01
+ EPSMOY=.871385E-03 .878074E-03 .988403E-04 .493303E-04
+
+ *******   traitement zone IZOU= 3  de ENz=29283.0     a ENz=31651.5      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=30168.7     a ESUP=30765.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2814 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  29283.0    a ENG(IGPINI-1=   38)=  31651.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2824 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  29283.0    a ENG(IGPINI-1=   38)=  31651.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2950 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  29283.0    a ENG(IGPINI-1=   38)=  31651.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2792 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   39)=  29283.0    a ENG(IGPINI-1=   38)=  31651.5    >>>>>
+
+
+ sp AUTSHT: groupe   39   4 cas de  29283.0 a  31651.5 eV
+   SMOY=13.4425     12.6900     .658723     .938039E-01
+ EPSMOY=.967425E-03 .904103E-03 .902055E-04 .604175E-04
+
+
+ *******          AUTSHU, calcul des groupes IG=   40 a IG=   40          *******
+ *******          en 2 zones de ESUP=29283.0    a EINF=27394.4            *******
+
+ *******   traitement zone IZOU= 1  de ENz=28323.0     a ENz=29283.0      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=28499.8     a ESUP=29106.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3071 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  28323.0    a ENG(IGPINI-1=   39)=  29283.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3057 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  28323.0    a ENG(IGPINI-1=   39)=  29283.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2901 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  28323.0    a ENG(IGPINI-1=   39)=  29283.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3110 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  28323.0    a ENG(IGPINI-1=   39)=  29283.0    >>>>>
+
+
+ sp AUTSHT: groupe   40   4 cas de  28323.0 a  29283.0 eV
+   SMOY=13.5197     12.7500     .675746     .939592E-01
+ EPSMOY=.107892E-02 .100924E-02 .450628E-04 .786069E-04
+
+ *******   traitement zone IZOU= 2  de ENz=27394.4     a ENz=28323.0      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=27552.9     a ESUP=28164.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3159 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  27394.4    a ENG(IGPINI-1=   39)=  28323.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3149 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  27394.4    a ENG(IGPINI-1=   39)=  28323.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3091 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  27394.4    a ENG(IGPINI-1=   39)=  28323.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3057 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   40)=  27394.4    a ENG(IGPINI-1=   39)=  28323.0    >>>>>
+
+
+ sp AUTSHT: groupe   40   4 cas de  27394.4 a  28323.0 eV
+   SMOY=13.5642     12.7842     .685993     .940096E-01
+ EPSMOY=.125713E-02 .126344E-02 .595348E-04 .236083E-04
+
+
+ *******          AUTSHU, calcul des groupes IG=   41 a IG=   41          *******
+ *******          en 2 zones de ESUP=27394.4    a EINF=24787.5            *******
+
+ *******   traitement zone IZOU= 1  de ENz=26058.4     a ENz=27394.4      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=26417.2     a ESUP=27035.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3145 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  26058.4    a ENG(IGPINI-1=   40)=  27394.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3205 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  26058.4    a ENG(IGPINI-1=   40)=  27394.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3280 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  26058.4    a ENG(IGPINI-1=   40)=  27394.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2930 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  26058.4    a ENG(IGPINI-1=   40)=  27394.4    >>>>>
+
+
+ sp AUTSHT: groupe   41   4 cas de  26058.4 a  27394.4 eV
+   SMOY=13.6198     12.8266     .699052     .940879E-01
+ EPSMOY=.182186E-02 .169067E-02 .141448E-03 .644200E-04
+
+ *******   traitement zone IZOU= 2  de ENz=24787.5     a ENz=26058.4      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=25109.8     a ESUP=25736.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3132 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  24787.5    a ENG(IGPINI-1=   40)=  26058.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3392 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  24787.5    a ENG(IGPINI-1=   40)=  26058.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3167 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  24787.5    a ENG(IGPINI-1=   40)=  26058.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3321 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   41)=  24787.5    a ENG(IGPINI-1=   40)=  26058.4    >>>>>
+
+
+ sp AUTSHT: groupe   41   4 cas de  24787.5 a  26058.4 eV
+   SMOY=13.6902     12.8813     .714833     .940876E-01
+ EPSMOY=.333021E-02 .341186E-02 .169835E-03 .116948E-03
+
+
+ *******          AUTSHU, calcul des groupes IG=   42 a IG=   42          *******
+ *******          en 3 zones de ESUP=24787.5    a EINF=16615.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=21693.4     a ENz=24787.5      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=22920.4     a ESUP=23560.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3527 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  21693.4    a ENG(IGPINI-1=   41)=  24787.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3586 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  21693.4    a ENG(IGPINI-1=   41)=  24787.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3548 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  21693.4    a ENG(IGPINI-1=   41)=  24787.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3479 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  21693.4    a ENG(IGPINI-1=   41)=  24787.5    >>>>>
+
+
+ sp AUTSHT: groupe   42   4 cas de  21693.4 a  24787.5 eV
+   SMOY=13.8172     12.9857     .751457     .800517E-01
+ EPSMOY=.574082E-03 .560645E-03 .160031E-03 .412087E-04
+
+ *******   traitement zone IZOU= 2  de ENz=18985.5     a ENz=21693.4      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=20009.6     a ESUP=20669.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3783 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  18985.5    a ENG(IGPINI-1=   41)=  21693.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3841 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  18985.5    a ENG(IGPINI-1=   41)=  21693.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3966 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  18985.5    a ENG(IGPINI-1=   41)=  21693.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3724 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  18985.5    a ENG(IGPINI-1=   41)=  21693.4    >>>>>
+
+
+ sp AUTSHT: groupe   42   4 cas de  18985.5 a  21693.4 eV
+   SMOY=14.0135     13.1359     .797613     .800144E-01
+ EPSMOY=.169857E-02 .166458E-02 .893305E-04 .466337E-04
+
+ *******   traitement zone IZOU= 3  de ENz=16615.6     a ENz=18985.5      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=17461.6     a ESUP=18139.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4087 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  16615.6    a ENG(IGPINI-1=   41)=  18985.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3875 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  16615.6    a ENG(IGPINI-1=   41)=  18985.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4157 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  16615.6    a ENG(IGPINI-1=   41)=  18985.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4357 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   42)=  16615.6    a ENG(IGPINI-1=   41)=  18985.5    >>>>>
+
+
+ sp AUTSHT: groupe   42   4 cas de  16615.6 a  18985.5 eV
+   SMOY=14.2247     13.2995     .845660     .795497E-01
+ EPSMOY=.204530E-02 .179467E-02 .329568E-03 .725534E-04
+
+
+ *******          AUTSHU, calcul des groupes IG=   43 a IG=   43          *******
+ *******          en 1 zones de ESUP=16615.6    a EINF=15034.4            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=15478.6     a ESUP=16171.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4418 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   43)=  15034.4    a ENG(IGPINI-1=   42)=  16615.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4488 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   43)=  15034.4    a ENG(IGPINI-1=   42)=  16615.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4404 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   43)=  15034.4    a ENG(IGPINI-1=   42)=  16615.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4503 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   43)=  15034.4    a ENG(IGPINI-1=   42)=  16615.6    >>>>>
+
+
+ sp AUTSHT: groupe   43   4 cas de  15034.4 a  16615.6 eV
+   SMOY=14.4239     13.4530     .891719     .792061E-01
+ EPSMOY=.473456E-02 .472424E-02 .189760E-03 .168744E-04
+
+
+ *******          AUTSHU, calcul des groupes IG=   44 a IG=   44          *******
+ *******          en 3 zones de ESUP=15034.4    a EINF=11137.8            *******
+
+ *******   traitement zone IZOU= 1  de ENz=13603.7     a ENz=15034.4      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=13966.7     a ESUP=14671.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4662 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  13603.7    a ENG(IGPINI-1=   43)=  15034.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4711 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  13603.7    a ENG(IGPINI-1=   43)=  15034.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4732 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  13603.7    a ENG(IGPINI-1=   43)=  15034.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4759 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  13603.7    a ENG(IGPINI-1=   43)=  15034.4    >>>>>
+
+
+ sp AUTSHT: groupe   44   4 cas de  13603.7 a  15034.4 eV
+   SMOY=14.5951     13.5856     .930867     .786110E-01
+ EPSMOY=.258272E-02 .245889E-02 .255179E-03 .938930E-04
+
+ *******   traitement zone IZOU= 2  de ENz=12309.1     a ENz=13603.7      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=12598.5     a ESUP=13314.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4980 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  12309.1    a ENG(IGPINI-1=   43)=  13603.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5059 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  12309.1    a ENG(IGPINI-1=   43)=  13603.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5060 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  12309.1    a ENG(IGPINI-1=   43)=  13603.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4733 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  12309.1    a ENG(IGPINI-1=   43)=  13603.7    >>>>>
+
+
+ sp AUTSHT: groupe   44   4 cas de  12309.1 a  13603.7 eV
+   SMOY=14.7838     13.7334     .972617     .777405E-01
+ EPSMOY=.385574E-02 .357278E-02 .515719E-03 .129900E-03
+
+ *******   traitement zone IZOU= 3  de ENz=11137.8     a ENz=12309.1      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=11360.3     a ESUP=12086.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5151 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  11137.8    a ENG(IGPINI-1=   43)=  12309.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5132 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  11137.8    a ENG(IGPINI-1=   43)=  12309.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5036 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  11137.8    a ENG(IGPINI-1=   43)=  12309.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5267 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   44)=  11137.8    a ENG(IGPINI-1=   43)=  12309.1    >>>>>
+
+
+ sp AUTSHT: groupe   44   4 cas de  11137.8 a  12309.1 eV
+   SMOY=14.9657     13.8749     1.01448     .763003E-01
+ EPSMOY=.173300E-02 .209297E-02 .309977E-03 .116560E-03
+
+
+ *******          AUTSHU, calcul des groupes IG=   45 a IG=   45          *******
+ *******          en 2 zones de ESUP=11137.8    a EINF=9118.82            *******
+
+ *******   traitement zone IZOU= 1  de ENz=10077.9     a ENz=11137.8      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=10239.9     a ESUP=10975.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5482 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  10077.9    a ENG(IGPINI-1=   44)=  11137.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5394 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  10077.9    a ENG(IGPINI-1=   44)=  11137.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5489 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  10077.9    a ENG(IGPINI-1=   44)=  11137.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5083 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  10077.9    a ENG(IGPINI-1=   44)=  11137.8    >>>>>
+
+
+ sp AUTSHT: groupe   45   4 cas de  10077.9 a  11137.8 eV
+   SMOY=15.1723     14.0358     1.06102     .754701E-01
+ EPSMOY=.505812E-02 .439877E-02 .651847E-03 .622036E-04
+
+ *******   traitement zone IZOU= 2  de ENz=9118.82     a ENz=10077.9      *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=9225.88     a ESUP=9970.79   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5654 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  9118.82    a ENG(IGPINI-1=   44)=  10077.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5633 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  9118.82    a ENG(IGPINI-1=   44)=  10077.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5644 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  9118.82    a ENG(IGPINI-1=   44)=  10077.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5719 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   45)=  9118.82    a ENG(IGPINI-1=   44)=  10077.9    >>>>>
+
+
+ sp AUTSHT: groupe   45   4 cas de   9118.8 a  10077.9 eV
+   SMOY=15.4049     14.2232     1.10815     .735950E-01
+ EPSMOY=.138851E-01 .138036E-01 .282875E-03 .213715E-03
+
+
+ *******          AUTSHU, calcul des groupes IG=   46 a IG=   46          *******
+ *******          en 1 zones de ESUP=9118.82    a EINF=7465.86            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=7913.87     a ESUP=8670.80   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  6132 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   46)=  7465.86    a ENG(IGPINI-1=   45)=  9118.82    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  6237 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   46)=  7465.86    a ENG(IGPINI-1=   45)=  9118.82    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  6137 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   46)=  7465.86    a ENG(IGPINI-1=   45)=  9118.82    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  6144 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   46)=  7465.86    a ENG(IGPINI-1=   45)=  9118.82    >>>>>
+
+
+ sp AUTSHT: groupe   46   4 cas de   7465.9 a   9118.8 eV
+   SMOY=15.7436     14.4994     1.21232     .319307E-01
+ EPSMOY=.116654E-01 .118376E-01 .154706E-03 .112236E-03
+
+
+ *******          AUTSHU, calcul des groupes IG=   47 a IG=   47          *******
+ *******          en 1 zones de ESUP=7465.86    a EINF=5700.00            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.6, de EINF=6196.25     a ESUP=6969.61   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  6324 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   47)=  5700.00    a ENG(IGPINI-1=   46)=  7465.86    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  6387 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   47)=  5700.00    a ENG(IGPINI-1=   46)=  7465.86    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  6383 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   47)=  5700.00    a ENG(IGPINI-1=   46)=  7465.86    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  6544 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=   47)=  5700.00    a ENG(IGPINI-1=   46)=  7465.86    >>>>>
+
+
+ sp AUTSHT: groupe   47   4 cas de   5700.0 a   7465.9 eV
+   SMOY=16.2914     14.9155     1.34535     .305536E-01
+ EPSMOY=.101096E-01 .983865E-02 .114205E-02 .122454E-03
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI=   47 d'energie superieure ENG=   5700.0000
+          au groupe IGRFIN=  172 d'energie inferieure ENG=      0.0000
+
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  3.38180E+3  3.38200E+3 sont distantes
+  de moins de 0.01125*(Dmoyen= 3.22672E+01)= 3.63006E-01 : probabilite < 1.E-4
+********************************************************************************
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN= 28810 points pour les  126 groupes >>>>>
+<<<<< de ENG(IGPFIN=  172)= 1.000010E-5 a ENG(IGPINI-1=   46)=  5700.00    >>>>>
+ 
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche REGROUTP   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ lecture (format) sur NFTP= 10 de TP=
+ ./pu240d.tp                                                                     
+
+
+ ecriture (format) sur NFTPR= 17 de TP-regroupee=
+ ./pu240d.tpr                                                                    
+
+
+
+*********************     branche LECRITP     *********************
+
+ mise a zero des paliers <0. des sections partielles =.T.
+  program LECRITP: lecture sur NFTPL= 17   ecriture sur NFTPE=  18
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=    8  IPAR= 5   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-5.94815E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   41  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-3.58526E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   44  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-7.11253E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   46  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-8.29777E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   50  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-2.92273E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   51  IPAR= 3   ordre IORMIN=11
+  au moins une valeur negative : SIGPMIN=-0.31008    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   52  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.31516E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   53  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-4.10689E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   55  IPAR= 3   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-8.84969E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   56  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-3.14930E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   60  IPAR= 3   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-6.94320E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   75  IPAR= 1   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-0.52965    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUSF   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ ecriture (format) sur NFSFR= 13 de SF-regroupee=
+ ./pu240d.sfdr                                                                   
+ SEFF lues: NFSF= 12  resultat ecrit sur NFSFR= 13
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUSF   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ ecriture (format) sur NFSFR= 14 de SF-regroupee=
+ ./pu240d.sftr                                                                   
+ SEFF lues: NFSF= 11  resultat ecrit sur NFSFR= 14
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche COMPSF   >>>>>>>>>>>>>>>>>>>>>>
+               appel avec NDILMX=36
+
+
+
+  Moyenne sur tous les groupes des sections moyennes et auto-protegees :
+
+          sections moyennes :
+ file 1 :  1307.51     36.4626     1270.27    0.541183    0.230000    0.139174E-1
+ file 2 :  1307.51     36.4626     1270.27    0.541183    0.230000    0.139174E-1
+ ecart rel. 2.384E-07    0.00        0.00      -2.384E-07  -5.960E-08    0.00    
+
+
+   Sections effectives, table 1 :
+ SSEFF   =  1307.51   
+ SSEFF   =  36.4626   
+ SSEFF   =  1270.26   
+ SSEFF   = 0.541182   
+ SSEFF   = 0.230000   
+ SSEFF   = 1.391739E-2
+   Sections effectives, table 2 :
+ SSEFF   =  1307.51   
+ SSEFF   =  36.4626   
+ SSEFF   =  1270.26   
+ SSEFF   = 0.541183   
+ SSEFF   = 0.230000   
+ SSEFF   = 1.391739E-2
+ Erreurs relatives sur les sections effectives moyennes:
+ er. rel.=   0.000    
+ er. rel.=   0.000    
+ er. rel.=   0.000    
+ er. rel.= -1.1921E-07
+ er. rel.=   0.000    
+ er. rel.=   0.000    
+
+
+
+
+
+
+
+
+
+
+ ecarts relatifs quadratiques moyens sur NGRC=  172 groupes:
+ NGRC=          172          172          172          172           37            8
+    ecarts sur SMOY pour la totale et les NPAR= 5 partielles:
+ ECSMOY   =  3.81060E-07  4.49569E-07  3.76918E-07  3.80735E-07  1.07333E-06  3.54157E-06
+    minima:   -1.907E-06   -2.086E-06   -1.788E-06   -2.086E-06   -7.153E-07   -2.384E-07
+  adresses:       48           45           49           48           23            3
+    maxima:    2.027E-06    3.338E-06    2.146E-06    2.503E-06    6.437E-06    1.001E-05
+  adresses:       51           51           60           60           37            8
+
+    ecarts sur SEFF en fonction des NDIL= 1 dilutions:
+ ECSSEF(0)=  2.9975E-07
+  minima: -2.0266E-06
+ adresses:       51
+  maxima:  1.3113E-06
+ adresses:       50
+ ECSSEF(1)=  3.1267E-07
+  minima: -1.9074E-06
+ adresses:       49
+  maxima:  1.5497E-06
+ adresses:       56
+ ECSSEF(2)=  2.7783E-07
+  minima: -1.1325E-06
+ adresses:       51
+  maxima:  1.1921E-06
+ adresses:       55
+ ECSSEF(3)=  2.7052E-07
+  minima: -1.5497E-06
+ adresses:       51
+  maxima:  8.3446E-07
+ adresses:       55
+ ECSSEF(4)=  1.1347E-06
+  minima: -7.1526E-07
+ adresses:       24
+  maxima:  6.7949E-06
+ adresses:       37
+ ECSSEF(5)=  3.4689E-06
+  minima: -7.7486E-07
+ adresses:        7
+  maxima:  9.7751E-06
+ adresses:        8
+
+
+
+ ecarts absolus quadratiques moyens sur NGRC=  172 groupes:
+ NGRC=          172          172          172          172           37            8
+    ecarts sur SMOY pour la totale et les NPAR= 5 partielles:
+ ECSMOY   =  1.27174E-03  1.06133E-04  1.73861E-03  7.66917E-07  2.52353E-07  4.71223E-08
+    minima:   -1.172E-02   -9.766E-04   -1.953E-02   -9.537E-06   -1.073E-06   -1.192E-07
+  adresses:      120          123          120          122            9            3
+    maxima:    9.766E-04    9.766E-04    2.441E-04    1.073E-06    1.900E-07    5.960E-08
+  adresses:      172          122          171           20           37            4
+
+    ecarts sur SEFF en fonction des NDIL= 1 dilutions:
+ ECSSEF(0)=  6.0610E-04
+  minima: -9.7656E-04
+ adresses:      126
+  maxima:  7.8125E-03
+ adresses:      120
+ ECSSEF(1)=  7.5736E-05
+  minima: -9.1553E-05
+ adresses:       74
+  maxima:  9.7656E-04
+ adresses:      120
+ ECSSEF(2)=  1.2009E-03
+  minima: -9.7656E-04
+ adresses:      117
+  maxima:  1.5625E-02
+ adresses:      122
+ ECSSEF(3)=  7.3934E-07
+  minima: -9.5367E-07
+ adresses:        8
+  maxima:  9.5367E-06
+ adresses:      122
+ ECSSEF(4)=  2.3073E-07
+  minima: -9.5367E-07
+ adresses:       24
+  maxima:  9.5367E-07
+ adresses:        8
+ ECSSEF(5)=  5.7952E-08
+  minima: -1.0431E-07
+ adresses:        7
+  maxima:  8.9407E-08
+ adresses:        5
+
+
+**********  date: 22/11/2011 ,time:13:58:35  & CPU time=     27.611s  **********

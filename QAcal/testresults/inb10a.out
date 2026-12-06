@@ -1,0 +1,145 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:50: 9
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+
+ LCORSCT=.TRUE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a section de diffusion elastique
+
+
+ sp GENERMAL, maillage genere (calcul et/ou lecture) en 2 zones de spectre
+ IRA= 1  maillage calcule pour ETOP= 1.9640330E+7, TAU= 2.08333E-3, ALPHAR= -1.0000   
+        ==> NGC= 7284 bornes de ENG(NG+1)= 1.9599456E+7 a ENG(NG+NGC)=  5.043477   
+ IRA= 2  maillage lu pour      ETOP=  5.043477            ALPHAR=  293.00   
+     ==> NGC=  147 bornes de ENG(NG+1)=  298500.0    a ENG(NG+NGC)= 1.0000100E-5
+
+ domaine a calculer apres normalisation des bornes:
+   4826 groupes de ENMAX=  100100.406 a ENMIN=       0.99600 eV
+
+ dilutions : NDIL=  1
+  SDIL=  1.000+10
+
+ pour TEFF=  300.0     IPRECI= 3  (==>  1 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.F.   LPROTA=.T.
+  sorties demandees:   NFCS=  0  NFTC=  0  NFSFRL=  0  NFSF=  0  NFSFTP=  0  NFTP= 10
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI= 2537 a IGFIN= 7362 :  (ENG( 2536)= 1.00100E+5)
+ ENG 2537  9.989208+4  9.968419+4  9.947673+4  9.926970+4  9.906310+4  9.885694+4
+     2543  9.865120+4  9.844589+4  9.824101+4  9.803655+4  9.783252+4  9.762891+4
+     2549  9.742573+4  9.722298+4  9.702064+4  9.681872+4  9.661723+4  9.641615+4
+     2555  9.621549+4  9.601525+4  9.581543+4  9.561602+4  9.541703+4  9.521845+4
+     2561  9.502028+4  9.482253+4  9.462519+4  9.442826+4  9.423174+4  9.403562+4
+         ..................... 
+           1.855390+0  1.840000+0  1.797000+0  1.755000+0  1.711970+0  1.670000+0
+     7339  1.629510+0  1.590000+0  1.544340+0  1.500000+0  1.475000+0  1.440000+0
+     7345  1.404560+0  1.370000+0  1.337500+0  1.300000+0  1.267080+0  1.235000+0
+     7351  1.202060+0  1.170000+0  1.150000+0  1.123000+0  1.110000+0  1.097000+0
+     7357  1.080000+0  1.071000+0  1.045000+0  1.035000+0  1.020000+0  9.960000-1
+ spectre en energie de IGINI= 2537 a IGFIN= 7362 :
+ ALPHA    -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+     2543 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+     2549 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+     2555 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+     2561 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+         ..................... 
+           2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2
+     7339  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2
+     7345  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2
+     7351  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2
+     7357  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2  2.930000+2
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA= 5010.   AM=  9.927    MAT= 525
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=2      >>>>>>>>>>
+   5-B - 10 LANL       EVAL-NOV89 G.M.HALE, P.G.YOUNG               5
+                       DIST-APR02                                   5
+
+
+ ************     LRP=0 : PAS DE RESONANCE     ***************
+
+   last line MF,MT,NL=         14        801          1          0 525 1451  464
+                                                                   525 1  099999
+********************     lecture de la file 1     ********************
+
+                                    separation des files 1 et 2 =  525 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI=  5010.0  AISO=1.000000  NER=  1
+
+
+ ***  LECF2, resonances resolues, ==> ILRU=  0  ***
+  ==>       seul le rayon de diffusion est donne,mais n'est pas utilise
+
+  pour isotope ISO=1 spin= 3.0  rayon diffusion= 0.412904
+
+                 separation des files 2 et 3 :       ===>         525 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=   33 points supplementaires
+               fin de la lecture de la section   1           ===>   525 3  099999
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   section MT=113 hors domaine 1/SQRT(E), MODINT=5   !?!?
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+*****************  sp LECF3, lecture des sections ponctuelles  *****************
+     fin de la 1ere lecture; le controle des partielles introduit
+     NENAJT=   2 points de maillage supplementaires
+     reprise de la lecture des sections ponctuelles avec NEN=    70 impose
+
+               fin de la lecture de la section   1           ===>   525 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI= 2537 d'energie superieure ENG=100100.   
+        au groupe IGPFIN= 7362 d'energie inferieure ENG=.996000   
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG( 2536)=  100100.406 a ENG( 7362)=       0.996 eV
+      pour une masse moyenne AMMOY=  9.927
+      a une temperature TEFF= 300.0
+      avec la precision IPRECI=3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=    57 points pour les 4826 groupes >>>>>
+<<<<< de ENG(IGPFIN= 7362)= 0.996000    a ENG(IGPINI-1= 2536)=  100100.    >>>>>
+
+
+**********  date: 22/11/2011 ,time:13:50:10  & CPU time=      0.217s  **********

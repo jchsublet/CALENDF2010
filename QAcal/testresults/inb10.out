@@ -1,0 +1,286 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:50: 9
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification correction sigma-scattering = F
+
+ LCORSCT=.FALSE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a la section totale
+
+
+ dilutions : NDIL=  5
+  SDIL=  1.0000+0  1.0000+1  1.0000+2  1.0000+3  1.000+10
+
+ pour TEFF=  300.0     IPRECI= 4  (==>  4 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.T.   LPROTA=.T.
+  sorties demandees:   NFCS=  0  NFTC=  0  NFSFRL=  0  NFSF= 12  NFSFTP= 11  NFTP= 10
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=    1 a IGFIN=  172 :  (ENG(    0)= 1.96403E+7)
+ ENG    1  1.733253+7  1.491825+7  1.384031+7  1.161834+7  1.000000+7  8.187308+6
+        7  6.703200+6  6.065307+6  5.488116+6  4.493290+6  3.678794+6  3.011942+6
+       13  2.465970+6  2.231302+6  2.018965+6  1.652989+6  1.353353+6  1.224564+6
+       19  1.108032+6  1.002588+6  9.071795+5  8.208500+5  6.081006+5  5.502322+5
+       25  4.978707+5  4.504920+5  4.076220+5  3.019738+5  2.732372+5  2.472353+5
+         ..................... 
+           3.200000-1  3.145000-1  3.000000-1  2.800000-1  2.480000-1  2.200000-1
+      149  1.890000-1  1.800000-1  1.600000-1  1.400000-1  1.340000-1  1.150000-1
+      155  1.000000-1  9.500000-2  8.000000-2  7.700000-2  6.700000-2  5.800000-2
+      161  5.000000-2  4.200000-2  3.500000-2  3.000000-2  2.500000-2  2.000000-2
+      167  1.500000-2  1.000000-2  6.900000-3  5.000000-3  3.000000-3  1.000010-5
+ spectre en energie de IGINI=    1 a IGFIN=  172 :
+ ALPHA    -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+        7 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       13 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       19 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       25 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+         ..................... 
+          -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      149 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      155 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      161 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      167 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA= 5010.   AM=  9.927    MAT= 525
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=2      >>>>>>>>>>
+   5-B - 10 LANL       EVAL-NOV89 G.M.HALE, P.G.YOUNG               5
+                       DIST-APR02                                   5
+
+
+ ************     LRP=0 : PAS DE RESONANCE     ***************
+
+   last line MF,MT,NL=         14        801          1          0 525 1451  464
+                                                                   525 1  099999
+********************     lecture de la file 1     ********************
+
+                                    separation des files 1 et 2 =  525 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI=  5010.0  AISO=1.000000  NER=  1
+
+
+ ***  LECF2, resonances resolues, ==> ILRU=  0  ***
+  ==>       seul le rayon de diffusion est donne,mais n'est pas utilise
+
+  pour isotope ISO=1 spin= 3.0  rayon diffusion= 0.412904
+
+                 separation des files 2 et 3 :       ===>         525 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=   90 points supplementaires
+               fin de la lecture de la section   1           ===>   525 3  099999
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   section MT=107 hors domaine 1/SQRT(E), MODINT=5   !?!?
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   section MT=113 hors domaine 1/SQRT(E), MODINT=5   !?!?
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+*****************  sp LECF3, lecture des sections ponctuelles  *****************
+     fin de la 1ere lecture; le controle des partielles introduit
+     NENAJT=  54 points de maillage supplementaires
+     reprise de la lecture des sections ponctuelles avec NEN=   545 impose
+
+               fin de la lecture de la section   1           ===>   525 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI=    1 d'energie superieure ENG=.196403E+8
+        au groupe IGPFIN=  172 d'energie inferieure ENG=.100001E-4
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG(    0)=19640330.000 a ENG(  172)=       0.000 eV
+      pour une masse moyenne AMMOY=  9.927
+      a une temperature TEFF= 300.0
+      avec la precision IPRECI=4
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   584 points pour les  172 groupes >>>>>
+<<<<< de ENG(IGPFIN=  172)= 1.000010E-5 a ENG(IGPINI-1=    0)= 1.964033E+7 >>>>>
+ 
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche REGROUTP   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ lecture (format) sur NFTP= 10 de TP=
+ ./b10.tp                                                                        
+
+
+ ecriture (format) sur NFTPR= 17 de TP-regroupee=
+ ./b10.tpr                                                                       
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUSF   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ ecriture (format) sur NFSFR= 13 de SF-regroupee=
+ ./b10.sfdr                                                                      
+ SEFF lues: NFSF= 12  resultat ecrit sur NFSFR= 13
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUSF   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ ecriture (format) sur NFSFR= 14 de SF-regroupee=
+ ./b10.sftr                                                                      
+ SEFF lues: NFSF= 11  resultat ecrit sur NFSFR= 14
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche COMPSF   >>>>>>>>>>>>>>>>>>>>>>
+               appel avec NDILMX=36
+
+
+
+  Moyenne sur tous les groupes des sections moyennes et auto-protegees :
+
+          sections moyennes :
+ file 1 :  13650.5     4.43386     13646.0    0.167613E-1  0.00000     0.00000   
+ file 2 :  13650.5     4.43386     13646.0    0.167613E-1  0.00000     0.00000   
+ ecart rel.  0.00        0.00        0.00        0.00        1.00        1.00    
+
+
+   Sections effectives, table 1 :
+ SSEFF   =  7589.47     7590.56     7601.45     7706.78     13650.4   
+ SSEFF   =  3.22967     3.23008     3.23227     3.25284     4.43385   
+ SSEFF   =  7586.22     7587.31     7598.20     7703.51     13646.0   
+ SSEFF   = 1.676083E-2 1.676131E-2 1.676135E-2 1.676135E-2 1.676135E-2
+ SSEFF   =  0.00000     0.00000     0.00000     0.00000     0.00000   
+ SSEFF   =  0.00000     0.00000     0.00000     0.00000     0.00000   
+   Sections effectives, table 2 :
+ SSEFF   =  7589.47     7590.56     7601.45     7706.78     13650.4   
+ SSEFF   =  3.22967     3.23008     3.23227     3.25284     4.43385   
+ SSEFF   =  7586.22     7587.31     7598.20     7703.51     13646.0   
+ SSEFF   = 1.676074E-2 1.676129E-2 1.676134E-2 1.676135E-2 1.676135E-2
+ SSEFF   =  0.00000     0.00000     0.00000     0.00000     0.00000   
+ SSEFF   =  0.00000     0.00000     0.00000     0.00000     0.00000   
+ Erreurs relatives sur les sections effectives moyennes:
+ er. rel.=  1.1921E-07 -2.3842E-07  2.3842E-07   0.000     -5.9605E-08
+ er. rel.=  2.3842E-07   0.000       0.000       0.000       0.000    
+ er. rel.= -1.7881E-07 -1.1921E-07 -1.1921E-07   0.000     -5.9605E-08
+ er. rel.=  5.4836E-06  1.4305E-06  3.5763E-07   0.000       0.000    
+ er. rel.=   1.000       1.000       1.000       1.000       1.000    
+ er. rel.=   1.000       1.000       1.000       1.000       1.000    
+
+
+
+
+
+
+
+
+
+
+ ecarts relatifs quadratiques moyens sur NGRC=  172 groupes:
+ NGRC=          172          172          172           23
+    ecarts sur SMOY pour la totale et les NPAR= 3 partielles:
+ ECSMOY   =  1.65246E-07  1.85393E-07  1.60683E-07  1.23035E-07
+    minima:   -5.364E-07   -6.557E-07   -7.749E-07   -2.980E-07
+  adresses:       84           15           80           17
+    maxima:    7.153E-07    5.960E-07    7.153E-07    2.384E-07
+  adresses:        1           99           55            5
+
+    ecarts sur SEFF en fonction des NDIL= 5 dilutions:
+ ECSSEF(0)=  2.3181E-05  2.0543E-05  1.6599E-05  8.0125E-06  1.9012E-07
+  minima: -9.8531E-05 -9.7697E-05 -9.0603E-05 -5.2752E-05 -6.5565E-07
+ adresses:      146         146         146         146           8
+  maxima:  1.9073E-06  1.0729E-06  7.1526E-07  1.7881E-06  9.5367E-07
+ adresses:       10          60          63         171          76
+ ECSSEF(1)=  5.8012E-06  2.2362E-06  4.0326E-07  2.4655E-07  1.8196E-07
+  minima: -5.6805E-05 -2.1577E-05 -2.9802E-06 -8.9407E-07 -5.3644E-07
+ adresses:       26          26          26          10          62
+  maxima:  3.8385E-05  1.4782E-05  2.2650E-06  5.9605E-07  8.3446E-07
+ adresses:       34          34          34          23          11
+ ECSSEF(2)=  2.7750E-05  2.1566E-05  1.6661E-05  7.9898E-06  1.7084E-07
+  minima: -1.2410E-04 -9.7041E-05 -9.0007E-05 -5.1977E-05 -7.7486E-07
+ adresses:       43         146         146         146          80
+  maxima:  1.0014E-05  5.4836E-06  9.5367E-07  1.6689E-06  8.3446E-07
+ adresses:       11          11          75         171         146
+ ECSSEF(3)=  1.3886E-05  5.7863E-06  6.5753E-07  1.9052E-07  1.7131E-07
+  minima: -4.7268E-05 -1.6987E-05 -1.6093E-06 -3.5763E-07 -5.3644E-07
+ adresses:       23          23          17          17           8
+  maxima:  3.4332E-05  1.4543E-05  2.1458E-06  4.7684E-07  3.5763E-07
+ adresses:        4          13          13          23           2
+
+
+
+ ecarts absolus quadratiques moyens sur NGRC=  172 groupes:
+ NGRC=          172          172          172           23
+    ecarts sur SMOY pour la totale et les NPAR= 3 partielles:
+ ECSMOY   =  1.85541E-04  3.97509E-07  2.25993E-04  1.90610E-08
+    minima:   -9.766E-04   -1.192E-06   -9.766E-04   -1.118E-08
+  adresses:      157           61          148           15
+    maxima:    9.766E-04    1.192E-06    9.766E-04    8.941E-08
+  adresses:      164           28          154            5
+
+    ecarts sur SEFF en fonction des NDIL= 5 dilutions:
+ ECSSEF(0)=  1.7195E-02  1.6987E-02  1.5750E-02  9.8174E-03  6.1974E-04
+  minima: -0.1119     -0.1110     -0.1029     -7.1045E-02 -7.8125E-03
+ adresses:      146         146         146         156         172
+  maxima:  1.1719E-02  9.7656E-04  1.1719E-02  1.7578E-02  9.7656E-04
+ adresses:      172         171         172         171         159
+ ECSSEF(1)=  1.8931E-05  7.2758E-06  1.1591E-06  5.3794E-07  3.6698E-07
+  minima: -2.0790E-04 -7.8917E-05 -1.0967E-05 -1.9073E-06 -1.1921E-06
+ adresses:       26          26          26         156          62
+  maxima:  1.0109E-04  3.9101E-05  5.9605E-06  1.9073E-06  1.1921E-06
+ adresses:       34          34          34          23          85
+ ECSSEF(2)=  1.7117E-02  1.6937E-02  1.5672E-02  9.7403E-03  1.3535E-04
+  minima: -0.1110     -0.1100     -0.1021     -7.1045E-02 -9.7656E-04
+ adresses:      146         146         146         156         167
+  maxima:  1.2207E-03  9.7656E-04  1.9531E-03  1.6602E-02  9.7656E-04
+ adresses:      165         167         169         171         146
+ ECSSEF(3)=  2.5355E-06  6.0595E-07  9.6341E-08  2.5424E-08  4.2347E-08
+  minima: -3.2783E-07 -1.2666E-07 -8.9407E-08 -1.4901E-08 -1.0431E-07
+ adresses:        3          11           5          11           8
+  maxima:  1.2010E-05  2.7120E-06  4.1723E-07  1.1921E-07  1.1921E-07
+ adresses:        4           4           4           4           2
+
+
+**********  date: 22/11/2011 ,time:13:50: 9  & CPU time=      0.125s  **********

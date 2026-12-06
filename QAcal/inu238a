@@ -1,0 +1,33 @@
+CALENDF
+  ENERGIES 20000000.  .00001 
+  MAILLAGE READ
+  XMAS172 
+  SPECTRE
+    4    zones
+  10000000.   15000000.
+  2000000.     1400000.
+       0.25       -1.
+       0.       293.16
+  TEFF  300. 
+  NDIL 0
+  NFEV  9  9237 './jeff30n9237_4.asc'
+  SORTIES
+    NFTP  10 './u238a.tp'
+  IPRECI 4
+  NIMP 0   80
+REGROUTP
+  NFTP 11  './u238a.tp'
+  NFTPR 12 './u238a.tpr'
+  NIMP 0  80
+END
+
+Calculates from 1.E-5eV to 20.MeV with 4 weighting spectrums:
+ 
+20. Mev > E > 10. MeV : fusion spectrum (T = 15 MeV) 
+ thus  alphaz > 10**7     
+10. Mev > E >  2. MeV : fission spectrum (<E> = 1.4 MeV)
+ thus 10**6 < alphaz < 10**7) 
+2. MeV > E >  0.25 eV : E**-1 spectrum  
+ thus alphaz < 10.
+0.25 eV > E > .00001  : maxwellian spectrum (T = 293.16)
+ thus  10. < alphaz < 10**6 

@@ -1,0 +1,23 @@
+CALENDF
+  MODIFOPT NCASUNR 1 1 1 2 9 16
+  ENERGIES 5.0E+6  6.0E+6 
+  MAILLAGE READ
+  ECCO1968 
+  SPECTRE
+  3    zones
+  1.32E+6 1.29E+6
+  0.1  -1
+  0.   293.
+  TEFF  293. 
+  NDIL 1
+  1.0E+10
+  NFEV  9  9437  './jeff30n9437_3.asc'
+  SORTIES
+    NFCS   14 './pu239a.cs'
+    NFSFRL  0 './pu239a.sfr'
+    NFSF    0 './pu239a.sf'
+    NFSFTP  0 './pu239a.sft'
+    NFTP   10 './pu239a.tp'
+  IPRECI  4
+  NIMP 0   80
+END

@@ -1,0 +1,17 @@
+SIGTTEUM
+  ENERGIES 4000000. 9000. 
+  TEFF 300.
+  NFEV 9 9237 './jeff30n9237_4.asc'
+  NFCS   10   './u238f.cs'
+  IPRECI 1
+  NIMP 0 80
+REGROUCS
+  NFCS 10   './u238f.cs'
+  NFCSR 11  './u238f.csr'
+  NIMP 0 80
+LECRICS
+  ENERGIES 0.  20000000.
+  NFCSL  11  './u238f.csr'
+  NFCSE  12  './u238f.cse'
+  NIMP 0 80
+END

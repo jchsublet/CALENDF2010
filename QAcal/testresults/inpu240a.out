@@ -1,0 +1,4218 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:56:11
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification correction sigma-scattering = F
+
+ LCORSCT=.FALSE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a la section totale
+
+
+ sp GENERMAL, maillage genere (calcul et/ou lecture) en 5 zones de spectre
+ IRA= 1  maillage calcule pour ETOP= 1.9640330E+7, TAU= 2.08333E-3, ALPHAR= -1.0000   
+        ==> NGC= 4572 bornes de ENG(NG+1)= 1.9599456E+7 a ENG(NG+NGC)=  1433.817   
+ IRA= 2  maillage calcule pour ETOP=  1433.817   , TAU= 5.20833E-4, ALPHAR= -1.0000   
+        ==> NGC= 3744 bornes de ENG(NG+1)=  1433.071    a ENG(NG+NGC)=  203.9950   
+ IRA= 3  maillage calcule pour ETOP=  203.9950   , TAU= 1.04167E-3, ALPHAR= -1.0000   
+        ==> NGC= 1320 bornes de ENG(NG+1)=  203.7826    a ENG(NG+NGC)=  51.57802   
+ IRA= 4  maillage calcule pour ETOP=  51.57802   , TAU= 2.08333E-3, ALPHAR= -1.0000   
+        ==> NGC= 1116 bornes de ENG(NG+1)=  51.47068    a ENG(NG+NGC)=  5.043477   
+ IRA= 5  maillage lu pour      ETOP=  5.043477            ALPHAR= -1.0000   
+     ==> NGC=  525 bornes de ENG(NG+1)=  5.012346    a ENG(NG+NGC)= 1.0000100E-5
+
+ domaine a calculer apres normalisation des bornes:
+  11277 groupes de ENMAX=19640330.000 a ENMIN=       0.00001 eV
+
+ dilutions : NDIL=  1
+  SDIL=  1.000+10
+
+ pour TEFF=  293.2     IPRECI= 4  (==>  4 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.F.   LPROTA=.T.
+  sorties demandees:   NFCS=  0  NFTC=  0  NFSFRL=  0  NFSF=  0  NFSFTP=  0  NFTP= 10
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=    1 a IGFIN=11277 :  (ENG(    0)= 1.96403E+7)
+ ENG    1  1.959946+7  1.955867+7  1.951796+7  1.947734+7  1.943680+7  1.939635+7
+        7  1.935599+7  1.931570+7  1.927550+7  1.923539+7  1.919536+7  1.915541+7
+       13  1.911554+7  1.907576+7  1.903606+7  1.899644+7  1.895691+7  1.891746+7
+       19  1.887809+7  1.883880+7  1.879959+7  1.876047+7  1.872142+7  1.868246+7
+       25  1.864358+7  1.860478+7  1.856606+7  1.852742+7  1.848886+7  1.845038+7
+         ..................... 
+           2.250000-2  2.125000-2  2.000000-2  1.875000-2  1.750000-2  1.625000-2
+    11254  1.500000-2  1.375000-2  1.250000-2  1.125000-2  1.000000-2  8.967000-3
+    11260  7.934000-3  6.900000-3  6.500000-3  6.000000-3  5.500000-3  5.000000-3
+    11266  4.500000-3  4.000000-3  3.500000-3  3.000000-3  2.300000-3  1.700000-3
+    11272  1.300000-3  1.000000-3  8.000000-4  5.000000-4  1.100000-4  1.000010-5
+ spectre en energie de IGINI=    1 a IGFIN=11277 :
+ ALPHA    -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+        7 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       13 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       19 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+       25 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+         ..................... 
+          -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+    11254 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+    11260 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+    11266 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+    11272 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=94240.   AM=237.992    MAT=9440
+ <<<<<<<<<<    evaluation    JEF-31   modification NMOD=0      >>>>>>>>>>
+  94-PU-240 BRC,CAD    EVAL-JUL04 Bouland Derrien Morillon Romain  94
+                       DIST-OCT04                       050131     94
+   last line MF,MT,NL=         15        102         66          09440 1451  663
+                                                                  9440 1  099999
+********************     lecture de la file 1     ********************
+     fin d'une section de la file 1 : ===>   9440 1  099999
+     fin d'une section de la file 1 : ===>   9440 1  099999
+     fin d'une section de la file 1 : ===>   9440 1  099999
+     fin d'une section de la file 1 : ===>   9440 1  099999
+
+                                    separation des files 1 et 2 = 9440 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 94240.0  AISO=1.000000  NER=  2
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 5700.00   eV: spin=0.0
+                 rayon diffusion= 0.942000,  1 moments orbitaux
+                 AM=237.992      1 populations :
+    isotope ISO=1,  population IP= 1  434 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.5 formalisme= 4
+
+ domaine non resolu de ENUINF= 5700.00    a ENUSUP= 40000.0    eV,  spin= 0.0,
+                   rayon diffusion= 0.909878,  3 moments orbitaux
+
+<<<<<<<    les sections calculees a partir des parametres moyens    >>>>>>>
+<<<<<<<      doivent etre normalisees sur celles de la file 3    >>>>>>>
+
+   isotope ISO=1:  1 populations de moment orbital IORBPU=0, spin FJPU= 0.5 a 0.5,
+                   parametres moyens donnes en 20 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=1, spin FJPU= 0.5 a 1.5,
+                   parametres moyens donnes en 20 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=2, spin FJPU= 1.5 a 2.5,
+                   parametres moyens donnes en 20 points
+
+                 separation des files 2 et 3 :       ===>        9440 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=    2 points supplementaires
+               fin de la lecture de la section   1           ===>  9440 3  099999
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   sp LECF3P, MT=102 il y a NENAJ=   1 points de maillage
+   qui ne sont pas inclus dans le maillage de la totale :
+  ENAJ=  3.995000+4
+   ==> corriger l'evaluation ........
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+*****************  sp LECF3, lecture des sections ponctuelles  *****************
+     fin de la 1ere lecture; le controle des partielles introduit
+     NENAJT=  16 points de maillage supplementaires
+     reprise de la lecture des sections ponctuelles avec NEN=   593 impose
+
+               fin de la lecture de la section   1           ===>  9440 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI=    1 d'energie superieure ENG=.196403E+8
+        au groupe IGPFIN= 2975 d'energie inferieure ENG=40000.0   
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG(    0)=19640330.000 a ENG( 2975)=   40000.000 eV
+      pour une masse moyenne AMMOY=237.992
+      a une temperature TEFF= 293.2
+      avec la precision IPRECI=4
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   324 points pour les 2975 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2975)=  40000.0    a ENG(IGPINI-1=    0)= 1.964033E+7 >>>>>
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=4)= -3.5046E-08 <0. pour EN=  4.2963E+04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=4)= -3.5046E-08 <0. pour EN=  4.2963E+04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=4)= -2.1366E-08 <0. pour EN=  4.2874E+04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<<<    traitement du domaine non resolu    >>>>>>>>>>>>>>>>>>>>
+        du groupe IGUINI= 2975 d'energie superieure ENG=  40000.0
+        au groupe IGUFIN= 3910 d'energie inferieure ENG=   5700.0
+
+
+
+ *******          AUTSHU, calcul des groupes IG= 2975 a IG= 2980          *******
+ *******          en 1 zones de ESUP=40000.0    a EINF=39527.9            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=39527.9     a ESUP=40000.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2025 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2980)=  39527.9    a ENG(IGPINI-1= 2974)=  40000.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2005 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2980)=  39527.9    a ENG(IGPINI-1= 2974)=  40000.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2071 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2980)=  39527.9    a ENG(IGPINI-1= 2974)=  40000.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2159 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2980)=  39527.9    a ENG(IGPINI-1= 2974)=  40000.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 2981 a IG= 2986          *******
+ *******          en 1 zones de ESUP=39527.9    a EINF=39036.9            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=39036.9     a ESUP=39527.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2226 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2986)=  39036.9    a ENG(IGPINI-1= 2980)=  39527.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2019 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2986)=  39036.9    a ENG(IGPINI-1= 2980)=  39527.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2205 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2986)=  39036.9    a ENG(IGPINI-1= 2980)=  39527.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2099 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2986)=  39036.9    a ENG(IGPINI-1= 2980)=  39527.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 2987 a IG= 2992          *******
+ *******          en 1 zones de ESUP=39036.9    a EINF=38552.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=38552.0     a ESUP=39036.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1991 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2992)=  38552.0    a ENG(IGPINI-1= 2986)=  39036.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2064 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2992)=  38552.0    a ENG(IGPINI-1= 2986)=  39036.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2266 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2992)=  38552.0    a ENG(IGPINI-1= 2986)=  39036.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2151 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2992)=  38552.0    a ENG(IGPINI-1= 2986)=  39036.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 2993 a IG= 2998          *******
+ *******          en 1 zones de ESUP=38552.0    a EINF=38073.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=38073.1     a ESUP=38552.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1971 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2998)=  38073.1    a ENG(IGPINI-1= 2992)=  38552.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2081 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2998)=  38073.1    a ENG(IGPINI-1= 2992)=  38552.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2163 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2998)=  38073.1    a ENG(IGPINI-1= 2992)=  38552.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2186 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 2998)=  38073.1    a ENG(IGPINI-1= 2992)=  38552.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 2999 a IG= 3004          *******
+ *******          en 1 zones de ESUP=38073.1    a EINF=37600.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=37600.1     a ESUP=38073.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2137 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3004)=  37600.1    a ENG(IGPINI-1= 2998)=  38073.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2203 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3004)=  37600.1    a ENG(IGPINI-1= 2998)=  38073.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2148 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3004)=  37600.1    a ENG(IGPINI-1= 2998)=  38073.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2102 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3004)=  37600.1    a ENG(IGPINI-1= 2998)=  38073.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3005 a IG= 3010          *******
+ *******          en 1 zones de ESUP=37600.1    a EINF=37133.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=37133.0     a ESUP=37600.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2089 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3010)=  37133.0    a ENG(IGPINI-1= 3004)=  37600.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2075 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3010)=  37133.0    a ENG(IGPINI-1= 3004)=  37600.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2174 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3010)=  37133.0    a ENG(IGPINI-1= 3004)=  37600.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2074 points pour les    6 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3010)=  37133.0    a ENG(IGPINI-1= 3004)=  37600.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3011 a IG= 3017          *******
+ *******          en 1 zones de ESUP=37133.0    a EINF=36595.4            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=36595.4     a ESUP=37133.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2480 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3017)=  36595.4    a ENG(IGPINI-1= 3010)=  37133.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2382 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3017)=  36595.4    a ENG(IGPINI-1= 3010)=  37133.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2454 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3017)=  36595.4    a ENG(IGPINI-1= 3010)=  37133.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2469 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3017)=  36595.4    a ENG(IGPINI-1= 3010)=  37133.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3018 a IG= 3024          *******
+ *******          en 1 zones de ESUP=36595.4    a EINF=36065.6            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=36065.6     a ESUP=36595.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2419 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3024)=  36065.6    a ENG(IGPINI-1= 3017)=  36595.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2422 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3024)=  36065.6    a ENG(IGPINI-1= 3017)=  36595.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2416 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3024)=  36065.6    a ENG(IGPINI-1= 3017)=  36595.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2492 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3024)=  36065.6    a ENG(IGPINI-1= 3017)=  36595.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3025 a IG= 3031          *******
+ *******          en 1 zones de ESUP=36065.6    a EINF=35543.5            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=35543.5     a ESUP=36065.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2361 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3031)=  35543.5    a ENG(IGPINI-1= 3024)=  36065.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2261 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3031)=  35543.5    a ENG(IGPINI-1= 3024)=  36065.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2459 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3031)=  35543.5    a ENG(IGPINI-1= 3024)=  36065.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2297 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3031)=  35543.5    a ENG(IGPINI-1= 3024)=  36065.6    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3032 a IG= 3038          *******
+ *******          en 1 zones de ESUP=35543.5    a EINF=35028.9            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=35028.9     a ESUP=35543.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2446 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3038)=  35028.9    a ENG(IGPINI-1= 3031)=  35543.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2300 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3038)=  35028.9    a ENG(IGPINI-1= 3031)=  35543.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2370 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3038)=  35028.9    a ENG(IGPINI-1= 3031)=  35543.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2293 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3038)=  35028.9    a ENG(IGPINI-1= 3031)=  35543.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3039 a IG= 3045          *******
+ *******          en 1 zones de ESUP=35028.9    a EINF=34521.8            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=34521.8     a ESUP=35028.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2350 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3045)=  34521.8    a ENG(IGPINI-1= 3038)=  35028.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2421 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3045)=  34521.8    a ENG(IGPINI-1= 3038)=  35028.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2428 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3045)=  34521.8    a ENG(IGPINI-1= 3038)=  35028.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2362 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3045)=  34521.8    a ENG(IGPINI-1= 3038)=  35028.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3046 a IG= 3052          *******
+ *******          en 1 zones de ESUP=34521.8    a EINF=34022.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=34022.0     a ESUP=34521.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2398 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3052)=  34022.0    a ENG(IGPINI-1= 3045)=  34521.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2356 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3052)=  34022.0    a ENG(IGPINI-1= 3045)=  34521.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2231 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3052)=  34022.0    a ENG(IGPINI-1= 3045)=  34521.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2389 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3052)=  34022.0    a ENG(IGPINI-1= 3045)=  34521.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3053 a IG= 3059          *******
+ *******          en 1 zones de ESUP=34022.0    a EINF=33529.4            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=33529.4     a ESUP=34022.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2343 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3059)=  33529.4    a ENG(IGPINI-1= 3052)=  34022.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2222 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3059)=  33529.4    a ENG(IGPINI-1= 3052)=  34022.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2191 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3059)=  33529.4    a ENG(IGPINI-1= 3052)=  34022.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2331 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3059)=  33529.4    a ENG(IGPINI-1= 3052)=  34022.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3060 a IG= 3067          *******
+ *******          en 1 zones de ESUP=33529.4    a EINF=32975.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=32975.2     a ESUP=33529.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2602 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3067)=  32975.2    a ENG(IGPINI-1= 3059)=  33529.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2717 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3067)=  32975.2    a ENG(IGPINI-1= 3059)=  33529.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2555 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3067)=  32975.2    a ENG(IGPINI-1= 3059)=  33529.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2546 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3067)=  32975.2    a ENG(IGPINI-1= 3059)=  33529.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3068 a IG= 3075          *******
+ *******          en 1 zones de ESUP=32975.2    a EINF=32430.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=32430.2     a ESUP=32975.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2482 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3075)=  32430.2    a ENG(IGPINI-1= 3067)=  32975.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2573 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3075)=  32430.2    a ENG(IGPINI-1= 3067)=  32975.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2635 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3075)=  32430.2    a ENG(IGPINI-1= 3067)=  32975.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2638 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3075)=  32430.2    a ENG(IGPINI-1= 3067)=  32975.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3076 a IG= 3083          *******
+ *******          en 1 zones de ESUP=32430.2    a EINF=31894.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=31894.2     a ESUP=32430.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2643 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3083)=  31894.2    a ENG(IGPINI-1= 3075)=  32430.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2661 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3083)=  31894.2    a ENG(IGPINI-1= 3075)=  32430.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2566 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3083)=  31894.2    a ENG(IGPINI-1= 3075)=  32430.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2363 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3083)=  31894.2    a ENG(IGPINI-1= 3075)=  32430.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3084 a IG= 3091          *******
+ *******          en 1 zones de ESUP=31894.2    a EINF=31367.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=31367.0     a ESUP=31894.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2458 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3091)=  31367.0    a ENG(IGPINI-1= 3083)=  31894.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2588 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3091)=  31367.0    a ENG(IGPINI-1= 3083)=  31894.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2574 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3091)=  31367.0    a ENG(IGPINI-1= 3083)=  31894.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2571 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3091)=  31367.0    a ENG(IGPINI-1= 3083)=  31894.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3092 a IG= 3099          *******
+ *******          en 1 zones de ESUP=31367.0    a EINF=30848.6            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=30848.6     a ESUP=31367.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2509 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3099)=  30848.6    a ENG(IGPINI-1= 3091)=  31367.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2377 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3099)=  30848.6    a ENG(IGPINI-1= 3091)=  31367.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2522 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3099)=  30848.6    a ENG(IGPINI-1= 3091)=  31367.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2471 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3099)=  30848.6    a ENG(IGPINI-1= 3091)=  31367.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3100 a IG= 3107          *******
+ *******          en 1 zones de ESUP=30848.6    a EINF=30338.7            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=30338.7     a ESUP=30848.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2593 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3107)=  30338.7    a ENG(IGPINI-1= 3099)=  30848.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2521 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3107)=  30338.7    a ENG(IGPINI-1= 3099)=  30848.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2537 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3107)=  30338.7    a ENG(IGPINI-1= 3099)=  30848.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2554 points pour les    8 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3107)=  30338.7    a ENG(IGPINI-1= 3099)=  30848.6    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3108 a IG= 3116          *******
+ *******          en 1 zones de ESUP=30338.7    a EINF=29775.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=29775.1     a ESUP=30338.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2847 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3116)=  29775.1    a ENG(IGPINI-1= 3107)=  30338.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2845 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3116)=  29775.1    a ENG(IGPINI-1= 3107)=  30338.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2955 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3116)=  29775.1    a ENG(IGPINI-1= 3107)=  30338.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2786 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3116)=  29775.1    a ENG(IGPINI-1= 3107)=  30338.7    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3117 a IG= 3125          *******
+ *******          en 1 zones de ESUP=29775.1    a EINF=29222.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=29222.1     a ESUP=29775.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2720 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3125)=  29222.1    a ENG(IGPINI-1= 3116)=  29775.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2803 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3125)=  29222.1    a ENG(IGPINI-1= 3116)=  29775.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2754 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3125)=  29222.1    a ENG(IGPINI-1= 3116)=  29775.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2750 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3125)=  29222.1    a ENG(IGPINI-1= 3116)=  29775.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3126 a IG= 3134          *******
+ *******          en 1 zones de ESUP=29222.1    a EINF=28679.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=28679.2     a ESUP=29222.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2786 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3134)=  28679.2    a ENG(IGPINI-1= 3125)=  29222.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2677 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3134)=  28679.2    a ENG(IGPINI-1= 3125)=  29222.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2775 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3134)=  28679.2    a ENG(IGPINI-1= 3125)=  29222.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2699 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3134)=  28679.2    a ENG(IGPINI-1= 3125)=  29222.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3135 a IG= 3143          *******
+ *******          en 1 zones de ESUP=28679.2    a EINF=28146.5            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=28146.5     a ESUP=28679.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2807 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3143)=  28146.5    a ENG(IGPINI-1= 3134)=  28679.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2666 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3143)=  28146.5    a ENG(IGPINI-1= 3134)=  28679.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2688 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3143)=  28146.5    a ENG(IGPINI-1= 3134)=  28679.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2581 points pour les    9 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3143)=  28146.5    a ENG(IGPINI-1= 3134)=  28679.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3144 a IG= 3153          *******
+ *******          en 1 zones de ESUP=28146.5    a EINF=27566.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=27566.2     a ESUP=28146.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3063 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3153)=  27566.2    a ENG(IGPINI-1= 3143)=  28146.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2907 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3153)=  27566.2    a ENG(IGPINI-1= 3143)=  28146.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2949 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3153)=  27566.2    a ENG(IGPINI-1= 3143)=  28146.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2997 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3153)=  27566.2    a ENG(IGPINI-1= 3143)=  28146.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3154 a IG= 3163          *******
+ *******          en 1 zones de ESUP=27566.2    a EINF=26997.8            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=26997.8     a ESUP=27566.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2851 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3163)=  26997.8    a ENG(IGPINI-1= 3153)=  27566.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2989 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3163)=  26997.8    a ENG(IGPINI-1= 3153)=  27566.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2849 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3163)=  26997.8    a ENG(IGPINI-1= 3153)=  27566.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2843 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3163)=  26997.8    a ENG(IGPINI-1= 3153)=  27566.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3164 a IG= 3173          *******
+ *******          en 1 zones de ESUP=26997.8    a EINF=26441.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=26441.2     a ESUP=26997.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2838 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3173)=  26441.2    a ENG(IGPINI-1= 3163)=  26997.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2942 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3173)=  26441.2    a ENG(IGPINI-1= 3163)=  26997.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2922 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3173)=  26441.2    a ENG(IGPINI-1= 3163)=  26997.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2815 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3173)=  26441.2    a ENG(IGPINI-1= 3163)=  26997.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3174 a IG= 3183          *******
+ *******          en 1 zones de ESUP=26441.2    a EINF=25896.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=25896.0     a ESUP=26441.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2868 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3183)=  25896.0    a ENG(IGPINI-1= 3173)=  26441.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  2654 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3183)=  25896.0    a ENG(IGPINI-1= 3173)=  26441.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  2824 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3183)=  25896.0    a ENG(IGPINI-1= 3173)=  26441.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  2890 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3183)=  25896.0    a ENG(IGPINI-1= 3173)=  26441.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3184 a IG= 3194          *******
+ *******          en 1 zones de ESUP=25896.0    a EINF=25309.3            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=25309.3     a ESUP=25896.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3066 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3194)=  25309.3    a ENG(IGPINI-1= 3183)=  25896.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3077 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3194)=  25309.3    a ENG(IGPINI-1= 3183)=  25896.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3099 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3194)=  25309.3    a ENG(IGPINI-1= 3183)=  25896.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3114 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3194)=  25309.3    a ENG(IGPINI-1= 3183)=  25896.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3195 a IG= 3205          *******
+ *******          en 1 zones de ESUP=25309.3    a EINF=24735.9            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=24735.9     a ESUP=25309.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3005 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3205)=  24735.9    a ENG(IGPINI-1= 3194)=  25309.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3136 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3205)=  24735.9    a ENG(IGPINI-1= 3194)=  25309.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3122 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3205)=  24735.9    a ENG(IGPINI-1= 3194)=  25309.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3107 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3205)=  24735.9    a ENG(IGPINI-1= 3194)=  25309.3    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3206 a IG= 3216          *******
+ *******          en 1 zones de ESUP=24735.9    a EINF=24175.5            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=24175.5     a ESUP=24735.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3049 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3216)=  24175.5    a ENG(IGPINI-1= 3205)=  24735.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3096 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3216)=  24175.5    a ENG(IGPINI-1= 3205)=  24735.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3066 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3216)=  24175.5    a ENG(IGPINI-1= 3205)=  24735.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3105 points pour les   11 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3216)=  24175.5    a ENG(IGPINI-1= 3205)=  24735.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3217 a IG= 3228          *******
+ *******          en 1 zones de ESUP=24175.5    a EINF=23578.6            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=23578.6     a ESUP=24175.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3086 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3228)=  23578.6    a ENG(IGPINI-1= 3216)=  24175.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3398 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3228)=  23578.6    a ENG(IGPINI-1= 3216)=  24175.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3378 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3228)=  23578.6    a ENG(IGPINI-1= 3216)=  24175.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3358 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3228)=  23578.6    a ENG(IGPINI-1= 3216)=  24175.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3229 a IG= 3240          *******
+ *******          en 1 zones de ESUP=23578.6    a EINF=22996.5            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=22996.5     a ESUP=23578.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3245 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3240)=  22996.5    a ENG(IGPINI-1= 3228)=  23578.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3349 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3240)=  22996.5    a ENG(IGPINI-1= 3228)=  23578.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3171 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3240)=  22996.5    a ENG(IGPINI-1= 3228)=  23578.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3376 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3240)=  22996.5    a ENG(IGPINI-1= 3228)=  23578.6    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3241 a IG= 3252          *******
+ *******          en 1 zones de ESUP=22996.5    a EINF=22428.7            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=22428.7     a ESUP=22996.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3233 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3252)=  22428.7    a ENG(IGPINI-1= 3240)=  22996.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3225 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3252)=  22428.7    a ENG(IGPINI-1= 3240)=  22996.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3231 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3252)=  22428.7    a ENG(IGPINI-1= 3240)=  22996.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3325 points pour les   12 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3252)=  22428.7    a ENG(IGPINI-1= 3240)=  22996.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3253 a IG= 3265          *******
+ *******          en 1 zones de ESUP=22428.7    a EINF=21829.4            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=21829.4     a ESUP=22428.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3492 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3265)=  21829.4    a ENG(IGPINI-1= 3252)=  22428.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3396 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3265)=  21829.4    a ENG(IGPINI-1= 3252)=  22428.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3439 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3265)=  21829.4    a ENG(IGPINI-1= 3252)=  22428.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3543 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3265)=  21829.4    a ENG(IGPINI-1= 3252)=  22428.7    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3266 a IG= 3278          *******
+ *******          en 1 zones de ESUP=21829.4    a EINF=21246.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=21246.1     a ESUP=21829.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3403 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3278)=  21246.1    a ENG(IGPINI-1= 3265)=  21829.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3419 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3278)=  21246.1    a ENG(IGPINI-1= 3265)=  21829.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3274 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3278)=  21246.1    a ENG(IGPINI-1= 3265)=  21829.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3439 points pour les   13 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3278)=  21246.1    a ENG(IGPINI-1= 3265)=  21829.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3279 a IG= 3292          *******
+ *******          en 1 zones de ESUP=21246.1    a EINF=20635.4            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=20635.4     a ESUP=21246.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3631 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3292)=  20635.4    a ENG(IGPINI-1= 3278)=  21246.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3576 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3292)=  20635.4    a ENG(IGPINI-1= 3278)=  21246.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3620 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3292)=  20635.4    a ENG(IGPINI-1= 3278)=  21246.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3539 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3292)=  20635.4    a ENG(IGPINI-1= 3278)=  21246.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3293 a IG= 3306          *******
+ *******          en 1 zones de ESUP=20635.4    a EINF=20042.2            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=20042.2     a ESUP=20635.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3560 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3306)=  20042.2    a ENG(IGPINI-1= 3292)=  20635.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3498 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3306)=  20042.2    a ENG(IGPINI-1= 3292)=  20635.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3437 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3306)=  20042.2    a ENG(IGPINI-1= 3292)=  20635.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3565 points pour les   14 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3306)=  20042.2    a ENG(IGPINI-1= 3292)=  20635.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3307 a IG= 3321          *******
+ *******          en 1 zones de ESUP=20042.2    a EINF=19425.6            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=19425.6     a ESUP=20042.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3686 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3321)=  19425.6    a ENG(IGPINI-1= 3306)=  20042.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3709 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3321)=  19425.6    a ENG(IGPINI-1= 3306)=  20042.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3617 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3321)=  19425.6    a ENG(IGPINI-1= 3306)=  20042.2    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3758 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3321)=  19425.6    a ENG(IGPINI-1= 3306)=  20042.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3322 a IG= 3336          *******
+ *******          en 1 zones de ESUP=19425.6    a EINF=18827.9            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=18827.9     a ESUP=19425.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3708 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3336)=  18827.9    a ENG(IGPINI-1= 3321)=  19425.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3668 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3336)=  18827.9    a ENG(IGPINI-1= 3321)=  19425.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3401 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3336)=  18827.9    a ENG(IGPINI-1= 3321)=  19425.6    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3584 points pour les   15 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3336)=  18827.9    a ENG(IGPINI-1= 3321)=  19425.6    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3337 a IG= 3352          *******
+ *******          en 1 zones de ESUP=18827.9    a EINF=18210.7            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=18210.7     a ESUP=18827.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3828 points pour les   16 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3352)=  18210.7    a ENG(IGPINI-1= 3336)=  18827.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3823 points pour les   16 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3352)=  18210.7    a ENG(IGPINI-1= 3336)=  18827.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3711 points pour les   16 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3352)=  18210.7    a ENG(IGPINI-1= 3336)=  18827.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3548 points pour les   16 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3352)=  18210.7    a ENG(IGPINI-1= 3336)=  18827.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3353 a IG= 3369          *******
+ *******          en 1 zones de ESUP=18210.7    a EINF=17577.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=17577.0     a ESUP=18210.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3901 points pour les   17 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3369)=  17577.0    a ENG(IGPINI-1= 3352)=  18210.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3882 points pour les   17 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3369)=  17577.0    a ENG(IGPINI-1= 3352)=  18210.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3923 points pour les   17 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3369)=  17577.0    a ENG(IGPINI-1= 3352)=  18210.7    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3884 points pour les   17 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3369)=  17577.0    a ENG(IGPINI-1= 3352)=  18210.7    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3370 a IG= 3387          *******
+ *******          en 1 zones de ESUP=17577.0    a EINF=16930.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=16930.1     a ESUP=17577.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  3897 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3387)=  16930.1    a ENG(IGPINI-1= 3369)=  17577.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4114 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3387)=  16930.1    a ENG(IGPINI-1= 3369)=  17577.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4130 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3387)=  16930.1    a ENG(IGPINI-1= 3369)=  17577.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4129 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3387)=  16930.1    a ENG(IGPINI-1= 3369)=  17577.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3388 a IG= 3405          *******
+ *******          en 1 zones de ESUP=16930.1    a EINF=16306.9            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=16306.9     a ESUP=16930.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4003 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3405)=  16306.9    a ENG(IGPINI-1= 3387)=  16930.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4005 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3405)=  16306.9    a ENG(IGPINI-1= 3387)=  16930.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4010 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3405)=  16306.9    a ENG(IGPINI-1= 3387)=  16930.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  3841 points pour les   18 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3405)=  16306.9    a ENG(IGPINI-1= 3387)=  16930.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3406 a IG= 3424          *******
+ *******          en 1 zones de ESUP=16306.9    a EINF=15674.1            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=15674.1     a ESUP=16306.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4170 points pour les   19 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3424)=  15674.1    a ENG(IGPINI-1= 3405)=  16306.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4163 points pour les   19 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3424)=  15674.1    a ENG(IGPINI-1= 3405)=  16306.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4134 points pour les   19 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3424)=  15674.1    a ENG(IGPINI-1= 3405)=  16306.9    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4030 points pour les   19 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3424)=  15674.1    a ENG(IGPINI-1= 3405)=  16306.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3425 a IG= 3444          *******
+ *******          en 1 zones de ESUP=15674.1    a EINF=15034.4            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=15034.4     a ESUP=15674.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4219 points pour les   20 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3444)=  15034.4    a ENG(IGPINI-1= 3424)=  15674.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4020 points pour les   20 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3444)=  15034.4    a ENG(IGPINI-1= 3424)=  15674.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  3923 points pour les   20 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3444)=  15034.4    a ENG(IGPINI-1= 3424)=  15674.1    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4203 points pour les   20 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3444)=  15034.4    a ENG(IGPINI-1= 3424)=  15674.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3445 a IG= 3465          *******
+ *******          en 1 zones de ESUP=15034.4    a EINF=14390.8            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=14390.8     a ESUP=15034.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4339 points pour les   21 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3465)=  14390.8    a ENG(IGPINI-1= 3444)=  15034.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  3974 points pour les   21 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3465)=  14390.8    a ENG(IGPINI-1= 3444)=  15034.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4117 points pour les   21 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3465)=  14390.8    a ENG(IGPINI-1= 3444)=  15034.4    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4305 points pour les   21 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3465)=  14390.8    a ENG(IGPINI-1= 3444)=  15034.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3466 a IG= 3488          *******
+ *******          en 1 zones de ESUP=14390.8    a EINF=13717.5            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=13717.5     a ESUP=14390.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4388 points pour les   23 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3488)=  13717.5    a ENG(IGPINI-1= 3465)=  14390.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4396 points pour les   23 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3488)=  13717.5    a ENG(IGPINI-1= 3465)=  14390.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4587 points pour les   23 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3488)=  13717.5    a ENG(IGPINI-1= 3465)=  14390.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4566 points pour les   23 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3488)=  13717.5    a ENG(IGPINI-1= 3465)=  14390.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3489 a IG= 3512          *******
+ *******          en 1 zones de ESUP=13717.5    a EINF=13048.5            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=13048.5     a ESUP=13717.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4596 points pour les   24 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3512)=  13048.5    a ENG(IGPINI-1= 3488)=  13717.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4482 points pour les   24 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3512)=  13048.5    a ENG(IGPINI-1= 3488)=  13717.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4471 points pour les   24 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3512)=  13048.5    a ENG(IGPINI-1= 3488)=  13717.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4379 points pour les   24 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3512)=  13048.5    a ENG(IGPINI-1= 3488)=  13717.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3513 a IG= 3537          *******
+ *******          en 1 zones de ESUP=13048.5    a EINF=12386.3            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=12386.3     a ESUP=13048.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4315 points pour les   25 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3537)=  12386.3    a ENG(IGPINI-1= 3512)=  13048.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4496 points pour les   25 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3537)=  12386.3    a ENG(IGPINI-1= 3512)=  13048.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4633 points pour les   25 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3537)=  12386.3    a ENG(IGPINI-1= 3512)=  13048.5    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4490 points pour les   25 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3537)=  12386.3    a ENG(IGPINI-1= 3512)=  13048.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3538 a IG= 3564          *******
+ *******          en 1 zones de ESUP=12386.3    a EINF=11708.8            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=11708.8     a ESUP=12386.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4532 points pour les   27 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3564)=  11708.8    a ENG(IGPINI-1= 3537)=  12386.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4683 points pour les   27 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3564)=  11708.8    a ENG(IGPINI-1= 3537)=  12386.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4885 points pour les   27 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3564)=  11708.8    a ENG(IGPINI-1= 3537)=  12386.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4664 points pour les   27 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3564)=  11708.8    a ENG(IGPINI-1= 3537)=  12386.3    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3565 a IG= 3593          *******
+ *******          en 1 zones de ESUP=11708.8    a EINF=11022.3            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=11022.3     a ESUP=11708.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4960 points pour les   29 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3593)=  11022.3    a ENG(IGPINI-1= 3564)=  11708.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  4986 points pour les   29 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3593)=  11022.3    a ENG(IGPINI-1= 3564)=  11708.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  4888 points pour les   29 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3593)=  11022.3    a ENG(IGPINI-1= 3564)=  11708.8    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  4792 points pour les   29 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3593)=  11022.3    a ENG(IGPINI-1= 3564)=  11708.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3594 a IG= 3624          *******
+ *******          en 1 zones de ESUP=11022.3    a EINF=10333.0            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=10333.0     a ESUP=11022.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5100 points pour les   31 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3624)=  10333.0    a ENG(IGPINI-1= 3593)=  11022.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5027 points pour les   31 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3624)=  10333.0    a ENG(IGPINI-1= 3593)=  11022.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5189 points pour les   31 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3624)=  10333.0    a ENG(IGPINI-1= 3593)=  11022.3    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5054 points pour les   31 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3624)=  10333.0    a ENG(IGPINI-1= 3593)=  11022.3    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3625 a IG= 3658          *******
+ *******          en 1 zones de ESUP=10333.0    a EINF=9626.38            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=9626.38     a ESUP=10333.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5314 points pour les   34 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3658)=  9626.38    a ENG(IGPINI-1= 3624)=  10333.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5129 points pour les   34 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3658)=  9626.38    a ENG(IGPINI-1= 3624)=  10333.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5320 points pour les   34 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3658)=  9626.38    a ENG(IGPINI-1= 3624)=  10333.0    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5305 points pour les   34 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3658)=  9626.38    a ENG(IGPINI-1= 3624)=  10333.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3659 a IG= 3695          *******
+ *******          en 1 zones de ESUP=9626.38    a EINF=8912.22            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=8912.22     a ESUP=9626.38   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5544 points pour les   37 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3695)=  8912.22    a ENG(IGPINI-1= 3658)=  9626.38    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5281 points pour les   37 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3695)=  8912.22    a ENG(IGPINI-1= 3658)=  9626.38    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5599 points pour les   37 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3695)=  8912.22    a ENG(IGPINI-1= 3658)=  9626.38    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5236 points pour les   37 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3695)=  8912.22    a ENG(IGPINI-1= 3658)=  9626.38    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3696 a IG= 3735          *******
+ *******          en 1 zones de ESUP=8912.22    a EINF=8199.64            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=8199.64     a ESUP=8912.22   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5671 points pour les   40 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3735)=  8199.64    a ENG(IGPINI-1= 3695)=  8912.22    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  5699 points pour les   40 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3735)=  8199.64    a ENG(IGPINI-1= 3695)=  8912.22    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  5717 points pour les   40 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3735)=  8199.64    a ENG(IGPINI-1= 3695)=  8912.22    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  5651 points pour les   40 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3735)=  8199.64    a ENG(IGPINI-1= 3695)=  8912.22    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3736 a IG= 3780          *******
+ *******          en 1 zones de ESUP=8199.64    a EINF=7465.86            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=7465.86     a ESUP=8199.64   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  5858 points pour les   45 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3780)=  7465.86    a ENG(IGPINI-1= 3735)=  8199.64    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  6079 points pour les   45 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3780)=  7465.86    a ENG(IGPINI-1= 3735)=  8199.64    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  6035 points pour les   45 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3780)=  7465.86    a ENG(IGPINI-1= 3735)=  8199.64    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  6013 points pour les   45 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3780)=  7465.86    a ENG(IGPINI-1= 3735)=  8199.64    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3781 a IG= 3840          *******
+ *******          en 1 zones de ESUP=7465.86    a EINF=6588.60            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=6588.60     a ESUP=7465.86   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  7507 points pour les   60 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3840)=  6588.60    a ENG(IGPINI-1= 3780)=  7465.86    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  7273 points pour les   60 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3840)=  6588.60    a ENG(IGPINI-1= 3780)=  7465.86    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  7417 points pour les   60 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3840)=  6588.60    a ENG(IGPINI-1= 3780)=  7465.86    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  7491 points pour les   60 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3840)=  6588.60    a ENG(IGPINI-1= 3780)=  7465.86    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG= 3841 a IG= 3910          *******
+ *******          en 1 zones de ESUP=6588.60    a EINF=5700.00            *******
+
+   AUTSHU :   noyau AM=237.992  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.T.)
+    pour  3 sections partielles a TEFF= 293.2, de EINF=5700.00     a ESUP=6588.60   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  7824 points pour les   70 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3910)=  5700.00    a ENG(IGPINI-1= 3840)=  6588.60    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   2, calcul sur NEN=  7810 points pour les   70 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3910)=  5700.00    a ENG(IGPINI-1= 3840)=  6588.60    >>>>>
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   3, calcul sur NEN=  7759 points pour les   70 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3910)=  5700.00    a ENG(IGPINI-1= 3840)=  6588.60    >>>>>
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+    sp PROTAB, a l'ordre NOR= 6 : racines complexes pour le polynome Q
+         denominateur de l'approximant de Pade
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+  DEMT=  8.9694-6  9.1567-5  9.3530-4  9.5586-3  9.7741-2  1.0000+0  1.0237+1
+      2  1.0485+2  1.0746+3  1.1019+4  1.1306+5  1.1607+6
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+<<<<< AUTSHT, ICAS=   4, calcul sur NEN=  7707 points pour les   70 groupes >>>>>
+<<<<< de ENG(IGPFIN= 3910)=  5700.00    a ENG(IGPINI-1= 3840)=  6588.60    >>>>>
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI= 3910 d'energie superieure ENG=   5700.0000
+          au groupe IGRFIN=11277 d'energie inferieure ENG=      0.0000
+
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  3.38180E+3  3.38200E+3 sont distantes
+  de moins de 0.01125*(Dmoyen= 3.22672E+01)= 3.63006E-01 : probabilite < 1.E-4
+********************************************************************************
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN= 28813 points pour les 7368 groupes >>>>>
+<<<<< de ENG(IGPFIN=11277)= 1.000010E-5 a ENG(IGPINI-1= 3909)=  5700.00    >>>>>
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.2928E-05 <0. pour EN=   1792.    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.2928E-05 <0. pour EN=   1792.    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4534   energies   1551.9     ==>   1555.2    
+  probabilite palier IOR(=   1) = 3.01039E-11 < 1.E-7
+  ==> palier supprime
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.1970E-04 <0. pour EN=   870.1    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.1970E-04 <0. pour EN=   870.1    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.4735E-08 <0. pour EN=   580.5    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.4735E-08 <0. pour EN=   580.5    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.7748E-10 <0. pour EN=   439.8    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.7748E-10 <0. pour EN=   439.8    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.3974E-08 <0. pour EN=   334.4    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.3974E-08 <0. pour EN=   334.4    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -4.0523E-07 <0. pour EN=   334.1    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -4.0523E-07 <0. pour EN=   334.1    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.9877E-07 <0. pour EN=   333.7    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.9877E-07 <0. pour EN=   333.7    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -7.1741E-07 <0. pour EN=   193.4    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -7.1741E-07 <0. pour EN=   193.4    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.2546E-06 <0. pour EN=   126.5    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+--------------------------------------------------------------------------------
+  sp CALMOCS, SP(IPAR=3)= -1.2546E-06 <0. pour EN=   126.5    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+ 
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche REGROUTP   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ lecture (format) sur NFTP= 10 de TP=
+ ./pu240a.tp                                                                     
+
+
+ ecriture (format) sur NFTPR= 15 de TP-regroupee=
+ ./pu240a.tpr                                                                    
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche CONDENTP   >>>>>>>>>>>>>>>>>>>>>>
+          appel avec  NDILMX=36
+
+ dilutions : NDIL=  4
+  SDIL=  1.0000+0  1.0000+1  1.0000+2  1.000+10
+
+ CONDENTP : pour  IPRECI= 4
+    calculs demandes :   LSEFF=.T.   LPROTA=.T.
+    sorties demandees:   NFSFC=16  NFTPC=17
+                       LIMP=.F. .F. .F. .F. 
+
+
+
+*********************     branche LECRITP     *********************
+
+ mise a zero des paliers <0. des sections partielles =.T.
+  program LECRITP: lecture sur NFTPL= 15   ecriture sur NFTPE=  18
+
+
+ lecture de tables de probabilite pour  94-PU-240 BRC,CAD    DIST-OCT04                    
+ ZA= 94240. MAT=9440 TEFF= 293.211277 gr. de 1.0000E-5 A 1.9640E+7 IP=4
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=  524  IPAR= 5   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-2.90329E-06
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 2941  IPAR= 4   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.82035E-08
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 2942  IPAR= 4   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-8.86512E-08
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 2975  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-6.59553E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 2983  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-1.52391E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3097  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.21727E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3108  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-6.21354E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3125  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-5.17690E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3128  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-4.76208E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3163  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-4.46539E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3195  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.50924E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3207  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.00654E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3267  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-7.07687E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3271  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.84449E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3272  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.29686E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3294  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.09639E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3299  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-7.38043E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3314  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-6.36222E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3316  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-7.63375E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3318  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-9.41971E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3326  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-9.21806E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3332  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-2.98847E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3334  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-6.14203E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3341  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-3.23080E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3345  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.75515E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3346  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.00159E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3350  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-2.65257E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3356  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-8.45759E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3368  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-1.51397E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3374  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.42031E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3381  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.01616E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3391  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.68793E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3393  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-7.08688E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3414  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-9.35708E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3418  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-4.62071E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3422  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-2.61720E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3423  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-2.51331E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3424  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-4.09343E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3428  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.67677E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3433  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.73572E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3434  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.31932E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3437  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.70873E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3438  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.41678E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3461  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.03626E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3477  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-4.98477E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3486  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-4.42559E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3490  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.82936E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3492  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.25290E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3499  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.01987E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3501  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.98673E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3503  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.18884E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3504  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-7.75214E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3505  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-5.26712E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3506  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.10279E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3508  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-8.09974E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3510  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.59482E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3516  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-6.54547E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3518  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.46716E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3521  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-5.33972E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3525  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.11580E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3530  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-3.30119E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3533  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-2.57904E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3534  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-2.61104E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3537  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.24886E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3540  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-4.90489E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3544  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.60626E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3545  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.53370E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3547  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.05488E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3551  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-1.23831E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3555  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-7.12775E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3558  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-1.90613E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3562  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-4.08397E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3564  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-7.47982E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3568  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-5.85597E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3571  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-2.81562E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3573  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.43919E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3574  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-5.73086E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3576  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-2.43510E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3580  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-3.88524E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3581  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.82804E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3582  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.04092E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3587  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-3.01937E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3594  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-2.21898E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3602  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-9.00207E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3608  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-1.36914E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3611  IPAR= 3   ordre IORMIN=11
+  au moins une valeur negative : SIGPMIN=-1.48857E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3613  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-7.72862E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3617  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.02568E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3618  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-7.40583E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3620  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-6.59577E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3621  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.22144E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3622  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-3.86993E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3625  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.90916E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3626  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-2.17705E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3628  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.13611E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3629  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.47802E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3639  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-3.73459E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3646  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.79267E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3648  IPAR= 3   ordre IORMIN=11
+  au moins une valeur negative : SIGPMIN=-1.32873E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3653  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.25414E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3655  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.73231E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3659  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-4.59027E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3661  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.13654E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3664  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.53516E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3666  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-7.58662E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3667  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.21919E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3670  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-4.70490E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3682  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-6.25895E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3683  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.29638E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3692  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.77500E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3693  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-5.02224E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3695  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-3.01686E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3696  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-8.92480E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3697  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.24641E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3698  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-2.01192E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3702  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-2.07988E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3705  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-4.01057E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3706  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-8.66992E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3707  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-4.35665E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3710  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.17708E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3712  IPAR= 3   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-1.16359E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3713  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-6.92166E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3714  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-2.64445E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3715  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.12172E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3716  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-7.08997E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3717  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.01869E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3718  IPAR= 3   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-1.58707E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3719  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.88062E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3726  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-5.12225E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3728  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.16793E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3730  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-4.99345E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3735  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.96591E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3736  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-4.41087E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3737  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-1.45278E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3740  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.68946E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3741  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-7.79383E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3745  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-2.05589E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3746  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.19603E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3747  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.79760E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3754  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.83123E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3756  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-5.22454E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3757  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-2.27217E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3762  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-3.95718E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3764  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.13950E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3765  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-8.18630E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3766  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-2.72208E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3770  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.56078E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3776  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.23585E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3777  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.73876E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3778  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-4.41004E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3780  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-3.35525E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3781  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-2.91186E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3785  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-2.16053E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3786  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-6.81342E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3789  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.12066E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3790  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-3.62959E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3792  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-8.55529E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3799  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-1.88587E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3804  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-6.41841E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3805  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.74799E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3806  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-8.19260E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3807  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-5.86222E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3808  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-2.69735E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3809  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-4.65266E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3811  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.49023E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3812  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.12517E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3815  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.64993E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3816  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-4.23597E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3817  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-4.08254E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3821  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-5.57103E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3822  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.23911E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3824  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-4.27089E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3827  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.93457E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3828  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.02175E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3829  IPAR= 3   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-2.16548E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3832  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-3.53049E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3833  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-2.25818E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3834  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-6.42973E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3836  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.16839E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3838  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-1.24105E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3839  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.34527E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3842  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-6.68602E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3843  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-8.31289E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3844  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-1.46775E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3845  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-9.53262E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3846  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-9.28343E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3848  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.29531E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3849  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-6.41012E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3850  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.92867E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3854  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-5.53460E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3855  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-2.24020E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3856  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-7.01721E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3858  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-1.97568E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3859  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-3.35178E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3865  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-8.74760E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3866  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.91559E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3869  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.90552E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3871  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.48300E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3873  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-3.27926E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3874  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-6.45245E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3880  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-5.16192E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3881  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-5.26879E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3882  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.97124E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3883  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-1.16262E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3885  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-4.44897E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3886  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.70463E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3887  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-2.48352E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3891  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-6.03394E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3892  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-1.14575E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3897  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-2.11768E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3899  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-5.22332E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3900  IPAR= 3   ordre IORMIN=10
+  au moins une valeur negative : SIGPMIN=-1.39523E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3901  IPAR= 3   ordre IORMIN= 9
+  au moins une valeur negative : SIGPMIN=-6.26750E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3902  IPAR= 3   ordre IORMIN= 7
+  au moins une valeur negative : SIGPMIN=-9.89917E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3903  IPAR= 3   ordre IORMIN= 8
+  au moins une valeur negative : SIGPMIN=-3.83997E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3904  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-5.71991E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3905  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-2.93082E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3907  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-6.50967E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3910  IPAR= 3   ordre IORMIN= 6
+  au moins une valeur negative : SIGPMIN=-1.87070E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3911  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-3.23108E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3918  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-1.19565E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3922  IPAR= 2   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-7.82522E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3932  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-6.62751E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3989  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-5.38640E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 3991  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-1.24646E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4021  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-4.16487E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4043  IPAR= 3   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-1.08043E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4067  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.07873E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4107  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.46495E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4197  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-6.06448E-05
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4389  IPAR= 3   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-1.32089E-06
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4466  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-1.18210E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4534  IPAR= 3   ordre IORMIN= 5
+  au moins une valeur negative : SIGPMIN=-6.35970E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 4569  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.79528E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 7367  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-3.07211E-09
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 7368  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-3.05175E-06
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 7369  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.22268E-07
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 7370  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-9.00084E-07
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 7371  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-7.07547E-07
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG= 8367  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-1.69493E-07
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : branche CONDENTP   >>>>>>>>>>>>>>>>>>>>>>
+          appel avec  NDILMX=36
+
+ dilutions : NDIL=  4
+  SDIL=  1.0000+0  1.0000+1  1.0000+2  1.000+10
+
+ CONDENTP : pour  IPRECI= 4
+    calculs demandes :   LSEFF=.T.   LPROTA=.T.
+    sorties demandees:   NFSFC=20  NFTPC=21
+                       LIMP=.T. .F. .F. .F. 
+
+
+ lecture de tables de probabilite pour  94-PU-240 BRC,CAD    DIST-OCT04                    
+ ZA= 94240. MAT=9440 TEFF= 293.211277 gr. de 1.0000E-5 A 1.9640E+7 IP=4
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=    2  IPAR= 5   ordre IORMIN= 4
+  au moins une valeur negative : SIGPMIN=-3.08135E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   15  IPAR= 3   ordre IORMIN=11
+  au moins une valeur negative : SIGPMIN=-1.44981E-02
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   16  IPAR= 3   ordre IORMIN= 2
+  au moins une valeur negative : SIGPMIN=-3.56118E-03
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   18  IPAR= 3   ordre IORMIN=11
+  au moins une valeur negative : SIGPMIN=-0.31153    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   19  IPAR= 3   ordre IORMIN= 1
+  au moins une valeur negative : SIGPMIN=-2.72919E-04
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  TABUTP, IG=   32  IPAR= 1   ordre IORMIN= 3
+  au moins une valeur negative : SIGPMIN=-0.16209    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+ GROUPE    1  EINF= 1.00000E+7  ESUP= 1.96403E+7   SMOY= 5.83052E+0 2.75783E+0 1.92806E-3 2.20521E+0 4.46551E-1 4.19001E-1
+ GROUPE    2  EINF= 6.06531E+6  ESUP= 1.00000E+7   SMOY= 6.41972E+0 3.25430E+0 1.61337E-3 1.89783E+0 1.11578E+0 1.50195E-1
+ GROUPE    3  EINF= 3.67879E+6  ESUP= 6.06531E+6   SMOY= 7.53519E+0 4.24348E+0 2.55118E-3 1.60696E+0 1.68220E+0
+ GROUPE    4  EINF= 2.23130E+6  ESUP= 3.67879E+6   SMOY= 7.76140E+0 4.18585E+0 1.49566E-2 1.73374E+0 1.82684E+0
+ GROUPE    5  EINF= 1.35335E+6  ESUP= 2.23130E+6   SMOY= 7.34845E+0 3.65777E+0 4.92492E-2 1.70931E+0 1.93212E+0
+ GROUPE    6  EINF= 8.20850E+5  ESUP= 1.35335E+6   SMOY= 7.20983E+0 3.97335E+0 1.00622E-1 1.45404E+0 1.68181E+0
+ GROUPE    7  EINF= 4.97871E+5  ESUP= 8.20850E+5   SMOY= 7.88007E+0 5.52425E+0 1.58829E-1 7.69236E-1 1.42775E+0
+ GROUPE    8  EINF= 3.01974E+5  ESUP= 4.97871E+5   SMOY= 9.00417E+0 7.38002E+0 1.87011E-1 2.95676E-1 1.14147E+0
+ GROUPE    9  EINF= 1.83156E+5  ESUP= 3.01974E+5   SMOY= 1.01797E+1 8.98631E+0 2.09170E-1 1.58881E-1 8.25364E-1
+ GROUPE   10  EINF= 1.11090E+5  ESUP= 1.83156E+5   SMOY= 1.11636E+1 1.02679E+1 2.55344E-1 1.01076E-1 5.39296E-1
+ GROUPE   11  EINF= 6.73795E+4  ESUP= 1.11090E+5   SMOY= 1.19841E+1 1.12841E+1 3.36242E-1 8.21616E-2 2.81551E-1
+ GROUPE   12  EINF= 4.08677E+4  ESUP= 6.73795E+4   SMOY= 1.27057E+1 1.21010E+1 4.81766E-1 5.60850E-2 6.68649E-2
+ GROUPE   13  EINF= 2.47875E+4  ESUP= 4.08677E+4   SMOY= 1.33849E+1 1.26466E+1 6.46657E-1 9.16411E-2
+ GROUPE   14  EINF= 1.50344E+4  ESUP= 2.47875E+4   SMOY= 1.41059E+1 1.32090E+1 8.17272E-1 7.95946E-2
+ GROUPE   15  EINF= 9.11882E+3  ESUP= 1.50344E+4   SMOY= 1.50199E+1 1.39204E+1 1.02407E+0 7.54676E-2
+ GROUPE   16  EINF= 5.53084E+3  ESUP= 9.11882E+3   SMOY= 1.63636E+1 1.50532E+1 1.27927E+0 3.10920E-2
+ GROUPE   17  EINF= 3.35463E+3  ESUP= 5.53084E+3   SMOY= 1.66109E+1 1.54371E+1 1.08682E+0 8.69662E-2
+ GROUPE   18  EINF= 2.03468E+3  ESUP= 3.35463E+3   SMOY= 1.88233E+1 1.69223E+1 1.73119E+0 1.69820E-1
+ GROUPE   19  EINF= 1.23410E+3  ESUP= 2.03468E+3   SMOY= 2.26474E+1 1.97397E+1 2.60035E+0 3.07316E-1
+ GROUPE   20  EINF= 7.48518E+2  ESUP= 1.23410E+3   SMOY= 2.70714E+1 2.19905E+1 4.63627E+0 4.44530E-1
+ GROUPE   21  EINF= 4.53999E+2  ESUP= 7.48518E+2   SMOY= 2.08894E+1 1.64336E+1 4.42649E+0 2.92889E-2
+ GROUPE   22  EINF= 3.04325E+2  ESUP= 4.53999E+2   SMOY= 2.77983E+1 1.95063E+1 8.25643E+0 3.55579E-2
+ GROUPE   23  EINF= 1.48625E+2  ESUP= 3.04325E+2   SMOY= 3.44576E+1 2.29187E+1 1.14800E+1 5.89019E-2
+ GROUPE   24  EINF= 9.16609E+1  ESUP= 1.48625E+2   SMOY= 6.89193E+1 4.09003E+1 2.79979E+1 2.10985E-2
+ GROUPE   25  EINF= 6.79041E+1  ESUP= 9.16609E+1   SMOY= 9.47201E+1 4.77796E+1 4.68298E+1 1.10668E-1
+ GROUPE   26  EINF= 4.01690E+1  ESUP= 6.79041E+1   SMOY= 1.85583E+2 1.02517E+2 8.30314E+1 3.47528E-2
+ GROUPE   27  EINF= 2.26033E+1  ESUP= 4.01690E+1   SMOY= 1.03027E+2 5.01425E+1 5.28632E+1 2.14566E-2
+ GROUPE   28  EINF= 1.37096E+1  ESUP= 2.26033E+1   SMOY= 6.42868E+1 1.48769E+1 4.90413E+1 3.68572E-1
+ GROUPE   29  EINF= 8.31529E+0  ESUP= 1.37096E+1   SMOY= 1.18314E+1 1.14968E+1 3.34210E-1 3.70944E-4
+ GROUPE   30  EINF= 4.00000E+0  ESUP= 8.31529E+0   SMOY= 1.51818E+1 1.38736E+1 1.30754E+0 6.52205E-4
+ GROUPE   31  EINF= 5.40000E-1  ESUP= 4.00000E+0   SMOY= 4.51376E+3 3.58587E+2 4.15401E+3 1.15867E+0
+ GROUPE   32  EINF= 1.00000E-1  ESUP= 5.40000E-1   SMOY= 1.61154E+2 1.18729E+0 1.59930E+2 3.63185E-2
+ GROUPE   33  EINF= 1.00001E-5  ESUP= 1.00000E-1   SMOY= 2.95966E+3 3.88790E+0 2.95516E+3 6.05355E-1
+
+
+**********  date: 22/11/2011 ,time:13:57:12  & CPU time=     59.470s  **********

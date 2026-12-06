@@ -1,0 +1,103 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:50:35
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification correction sigma-scattering = F
+
+ LCORSCT=.FALSE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a la section totale
+
+
+ dilutions : NDIL=  1
+  SDIL=  1.000+10
+
+ pour TEFF=  300.0     IPRECI= 4  (==>  4 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.F.   LPROTA=.T.
+  sorties demandees:   NFCS= 14  NFTC=  0  NFSFRL=  0  NFSF=  0  NFSFTP=  0  NFTP= 10
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=  170 a IGFIN=  172 :  (ENG(  169)= 6.90000E-3)
+ ENG  170  5.000000-3  3.000000-3  1.000010-5
+ spectre en energie de IGINI=  170 a IGFIN=  172 :
+ ALPHA    -1.000000+0 -1.000000+0 -1.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=72178.   AM=176.411    MAT=7237
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=2      >>>>>>>>>>
+  72-HF-178 NAIG+      EVAL-JUL89 HIDA, YOSHIDA AND SHIBATA(JAERI) 72
+                       DIST-APR02                                  72
+   last line MF,MT,NL=         15        107        231          07237 1451  298
+                                                                  7237 1  099999
+********************     lecture de la file 1     ********************
+
+                                    separation des files 1 et 2 = 7237 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 72178.0  AISO=1.000000  NER=  2
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 1500.00   eV: spin=0.0
+                 rayon diffusion= 0.750000,  1 moments orbitaux
+                 AM=176.411      1 populations :
+    isotope ISO=1,  population IP= 1   25 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.5 formalisme= 3
+
+ domaine non resolu de ENUINF= 1500.00    a ENUSUP= 50000.0    eV,  spin= 0.0,
+                   rayon diffusion= 0.851510,  3 moments orbitaux
+   isotope ISO=1:  1 populations de moment orbital IORBPU=0, spin FJPU= 0.5 a 0.5,
+                   parametres moyens donnes en 13 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=1, spin FJPU= 0.5 a 1.5,
+                   parametres moyens donnes en 13 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=2, spin FJPU= 1.5 a 2.5,
+                   parametres moyens donnes en 13 points
+
+                 separation des files 2 et 3 :       ===>        7237 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=    1 points supplementaires
+               fin de la lecture de la section   1           ===>  7237 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI=  170 d'energie superieure ENG=      0.0069
+          au groupe IGRFIN=  172 d'energie inferieure ENG=      0.0000
+
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=    37 points pour les    3 groupes >>>>>
+<<<<< de ENG(IGPFIN=  172)= 1.000010E-5 a ENG(IGPINI-1=  169)= 6.900000E-3 >>>>>
+
+
+**********  date: 22/11/2011 ,time:13:50:35  & CPU time=      0.006s  **********

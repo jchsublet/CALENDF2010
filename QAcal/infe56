@@ -1,0 +1,38 @@
+CALENDF
+  MODIFOPT LCORSCT .FALSE.
+  ENERGIES 1.0E-5  20.0E+6 
+  MAILLAGE READ
+  XMAS172 
+  SPECTRE
+  1    zone
+  0.    -1.
+  TEFF  300. 
+  NDIL 1
+  1.0E+10
+  NFEV  9  2631  './jeff30n2631_2.asc'
+  SORTIES
+    NFSFRL  0 './fe56.sfr'
+    NFSF   12 './fe56.sf'
+    NFSFTP 11 './fe56.sft'
+    NFTP   10 './fe56.tp'
+  IPRECI  4
+  NIMP 0   80
+REGROUTP
+    NFTP 10 './fe56.tp'
+    NFTPR 17 './fe56.tpr'
+  NIMP 0  80
+REGROUSF
+    NFSF 12 './fe56.sf'
+    NFSFR 13 './fe56.sfdr'
+   NIMP 0 80
+REGROUSF 
+    NFSF 11 './fe56.sft'
+    NFSFR 14 './fe56.sftr'
+   NIMP 0 80
+COMPSF
+    NFSF1 13  './fe56.sfdr'
+    NFSF2 14  './fe56.sftr'
+    NFSFDR 20 './fe56.err'
+    NFSFDA 21 './fe56.era'
+   NIMP 0 80
+END

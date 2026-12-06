@@ -1,0 +1,40 @@
+CALENDF
+  MODIFOPT LCORSCT .FALSE.
+  MODIFOPT LFORMRF .FALSE.
+  MODIFOPT LPSPPOS .TRUE.  
+  ENERgies 1.0E-5   20.0E+6 
+  MAILlage READ
+  XMAS172 
+  SPECtre  (borne inferieure, ALPHA)
+  1    zones
+  0.    -1.
+  TEFF  293.6 
+  NDIL 1
+  1.0E+10
+  NFEV  9  9440  './jeff31tn9440_3.asc'
+  SORTies
+    NFSFRL  0 './pu240b.sfr'
+    NFSF   12 './pu240b.sf'
+    NFSFTP 11 './pu240b.sft'
+    NFTP   10 './pu240b.tp'
+  IPRECI  4
+  NIMP 0   80
+REGROUTP
+    NFTP 10 './pu240b.tp'
+    NFTPR 17 './pu240b.tpr'
+  NIMP 0  80
+REGROUSF
+    NFSF 12 './pu240b.sf'
+    NFSFR 13 './pu240b.sfdr'
+   NIMP 0 80
+REGROUSF 
+    NFSF 11 './pu240b.sft'
+    NFSFR 14 './pu240b.sftr'
+   NIMP 0 80
+COMPSF
+    NFSF1 13  './pu240b.sfdr'
+    NFSF2 14  './pu240b.sftr'
+    NFSFDR 20 './pu240b.err'
+    NFSFDA 21 './pu240b.era'
+   NIMP 0 80
+END

@@ -1,0 +1,32 @@
+CALENDF
+  MODIFOPT NCASUNR 1 1 1 1 1 16
+  MODIFOPT LFORMRF .FALSE.
+  ENERGIES   40000.  2000.
+  MAILLAGE READ
+    RED616      
+  SPECTRE
+   1 zones
+       0.  -1.
+  TEFF  293.
+  NDIL 1
+    10. 100. 1000. 1000000. 
+  NFEV  9  9437 './jeff30n9437_3.asc'
+  SORTIES
+    NFPR  11  './pu239e.pr'
+    NFSF  12  './pu239e.sf'
+  IPRECI  3
+  NIMP 0   90
+REGROUSF
+    NFSF  13  './pu239e.sf'
+    NFSFR 14  './pu239e.sfr'
+  NIMP 0 90
+REGROUPR
+    NFPR  15  './pu239e.pr'
+    NFPRR 16  './pu239e.prr'
+  NIMP 4 90
+LECRISF
+  NFSFL   17  './pu239e.sfr'
+  NFSFE  119  './pu239e.sfe'
+  NFSFP  121  2 './pu239e10b.sfp' 
+  NIMP 0 90
+END

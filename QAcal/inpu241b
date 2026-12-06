@@ -1,0 +1,37 @@
+ test cas CAD pour sorties ENDF
+CALENDF
+ ENERGIES  0.  20000000.
+  MAILLAGE READ
+    RED616
+  SPECTRE
+   1 zones
+       0.  -1.
+  TEFF  294.
+  NDIL 5
+    1.  10.   100.  1000.  1.E+8
+  NFEV  9  9443  './ornlpu241.asc' 
+  SORTIES
+    NFCS   10  './pu241b.cs'
+    NFSF   12  './pu241b.sf' 
+  IPRECI  3
+  NIMP 0   80
+REGROUSF
+    NFSF  12  './pu241b.sf'
+    NFSFR 13  './pu241b.sfr'
+  NIMP 0 80
+REGROUCS
+    NFCS  10 './pu241b.cs' 
+    NFCSR 17 './pu241b.csr' 
+  NIMP 0  80
+LECRICS
+   ENERGIES 0. 20000000.
+     NFCSL   17  './pu241b.csr' 
+     NFPEF  116  './pu241b.csp' 
+     NFCSE  118  './pu241b.cse'
+     NIMP 1 100
+LECRISF
+  NFSFL   13   './pu241b.sf' 
+  NFSFE  119   './pu241b.sfe' 
+  NFSFP  121  1  './pu241-1b.sfp'  
+  NIMP 0 100
+END

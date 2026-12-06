@@ -1,0 +1,18 @@
+essai SIGTTEUM
+SIGTTEUM
+  ENERGIES 1.0E-3 2.0E+6
+  TEFF  293.6
+  NFEV   9  9437   './jeff30n9437_3.asc'
+  NFCS   10 './pu239f.cs'
+  IPRECI  4
+  NIMP 0   95
+LECRICS
+  ENERGIES 1.0E-3  2.0E+6
+  NFCSL  15   './pu239f.cs'
+  NFCSE  16    './pu239f.cse'
+  NFPEF  17   './pu239f.csp'
+  NIMP 0  95
+END
+  
+  
+  

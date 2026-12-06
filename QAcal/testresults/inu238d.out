@@ -1,0 +1,555 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 14: 0:36
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+
+ LCORSCT=.TRUE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a section de diffusion elastique
+
+
+ sp GENERMAL, maillage genere (calcul et/ou lecture) en 1 zones de spectre
+ IRA= 1  maillage calcule pour ETOP=  1100.000   , TAU= -100.00   , ALPHAR=  0.0000   
+        ==> NGC=   10 bornes de ENG(NG+1)=  1000.000    a ENG(NG+NGC)=  100.0000   
+
+ domaine a calculer apres normalisation des bornes:
+     10 groupes de ENMAX=    1100.000 a ENMIN=     100.00000 eV
+
+ dilutions : NDIL=  0
+
+ pour TEFF=  300.0     IPRECI= 3  (==>  1 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.T.   LPROTA=.F.
+  sorties demandees:   NFCS= 15  NFTC=  0  NFSFRL=  0  NFSF= 12  NFSFTP=  0  NFTP=  0
+                       LIMP=.T. .T. .F. .F. 
+
+ maillage en energie de IGINI=    1 a IGFIN=   10 :  (ENG(    0)= 1.10000E+3)
+ ENG    1  1.000000+3  9.000000+2  8.000000+2  7.000000+2  6.000000+2  5.000000+2
+        7  4.000000+2  3.000000+2  2.000000+2  1.000000+2
+ spectre en energie de IGINI=    1 a IGFIN=   10 :
+ ALPHA     0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+        7  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=92238.   AM=236.006    MAT=9237
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=0      >>>>>>>>>>
+  92-U -238 JEF COLLAB EVAL-JUN89 MCM,MGS,FHF,CN,YN,KANDA ET AL    92
+                       DIST-APR02                                  92
+   last line MF,MT,NL=         33        102          5          09237 1451  457
+                                                                  9237 1  099999
+********************     lecture de la file 1     ********************
+     fin d'une section de la file 1 : ===>   9237 1  099999
+     fin d'une section de la file 1 : ===>   9237 1  099999
+     fin d'une section de la file 1 : ===>   9237 1  099999
+
+                                    separation des files 1 et 2 = 9237 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 92238.0  AISO=1.000000  NER=  2
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 10000.0   eV: spin=0.0
+                 rayon diffusion= 0.942848,  2 moments orbitaux
+                 AM=236.006      3 populations :
+    isotope ISO=1,  population IP= 1  523 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.5 formalisme= 4
+    isotope ISO=1,  population IP= 2  403 resonances de moment orbital ILRP=1,
+                       de spin FJRP=0.5 formalisme= 3
+    isotope ISO=1,  population IP= 3  727 resonances de moment orbital ILRP=1,
+                       de spin FJRP=1.5 formalisme= 3
+
+ domaine non resolu de ENUINF= 10000.0    a ENUSUP= 300000.    eV,  spin= 0.0,
+                   rayon diffusion= 0.943379,  3 moments orbitaux
+
+<<<<<<<    les sections calculees a partir des parametres moyens    >>>>>>>
+<<<<<<<      doivent etre normalisees sur celles de la file 3    >>>>>>>
+
+   isotope ISO=1:  1 populations de moment orbital IORBPU=0, spin FJPU= 0.5 a 0.5,
+                   parametres moyens donnes en 29 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=1, spin FJPU= 0.5 a 1.5,
+                   parametres moyens donnes en 29 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=2, spin FJPU= 1.5 a 2.5,
+                   parametres moyens donnes en 29 points
+
+                 separation des files 2 et 3 :       ===>        9237 0  0    0
+
+********************     lecture de la file 3     ********************
+     ==> 1  points supplementaires pour eliminer possibles effets de bord :
+  EN-add=  1.00000+2
+     fin LECF3T : introduction de NENAJT=    1 points supplementaires
+               fin de la lecture de la section   1           ===>  9237 3  099999
+
+
+ lecture section partielle MT=  2:    462 points distribues en  1 modes d'interp.
+  MODINT=     2
+               fin de la lecture de la section   2           ===>  9237 3  099999
+
+
+ lecture section partielle MT=  4:    140 points distribues en  1 modes d'interp.
+  MODINT=     2
+               fin de la lecture de la section   4           ===>  9237 3  099999
+
+
+ lecture section partielle MT= 16:     53 points distribues en  1 modes d'interp.
+  MODINT=     2
+               fin de la lecture de la section  16           ===>  9237 3  099999
+
+
+ lecture section partielle MT= 17:     31 points distribues en  1 modes d'interp.
+  MODINT=     2
+               fin de la lecture de la section  17           ===>  9237 3  099999
+
+
+ lecture section partielle MT= 18:    277 points distribues en  1 modes d'interp.
+  MODINT=     2
+               fin de la lecture de la section  18           ===>  9237 3  099999
+               saut de la section redondante  51              ===> 9237 3  099999
+               saut de la section redondante  52              ===> 9237 3  099999
+               saut de la section redondante  53              ===> 9237 3  099999
+               saut de la section redondante  54              ===> 9237 3  099999
+               saut de la section redondante  55              ===> 9237 3  099999
+               saut de la section redondante  56              ===> 9237 3  099999
+               saut de la section redondante  57              ===> 9237 3  099999
+               saut de la section redondante  58              ===> 9237 3  099999
+               saut de la section redondante  59              ===> 9237 3  099999
+               saut de la section redondante  60              ===> 9237 3  099999
+               saut de la section redondante  61              ===> 9237 3  099999
+               saut de la section redondante  62              ===> 9237 3  099999
+               saut de la section redondante  63              ===> 9237 3  099999
+               saut de la section redondante  64              ===> 9237 3  099999
+               saut de la section redondante  65              ===> 9237 3  099999
+               saut de la section redondante  66              ===> 9237 3  099999
+               saut de la section redondante  67              ===> 9237 3  099999
+               saut de la section redondante  68              ===> 9237 3  099999
+               saut de la section redondante  69              ===> 9237 3  099999
+               saut de la section redondante  70              ===> 9237 3  099999
+               saut de la section redondante  71              ===> 9237 3  099999
+               saut de la section redondante  72              ===> 9237 3  099999
+               saut de la section redondante  73              ===> 9237 3  099999
+               saut de la section redondante  74              ===> 9237 3  099999
+               saut de la section redondante  75              ===> 9237 3  099999
+               saut de la section redondante  76              ===> 9237 3  099999
+               saut de la section redondante  77              ===> 9237 3  099999
+               saut de la section redondante  78              ===> 9237 3  099999
+               saut de la section redondante  79              ===> 9237 3  099999
+               saut de la section redondante  80              ===> 9237 3  099999
+               saut de la section redondante  81              ===> 9237 3  099999
+               saut de la section redondante  82              ===> 9237 3  099999
+               saut de la section redondante  83              ===> 9237 3  099999
+               saut de la section redondante  91              ===> 9237 3  099999
+
+
+ lecture section partielle MT=102:     86 points distribues en  1 modes d'interp.
+  MODINT=     2
+               fin de la lecture de la section 102           ===>  9237 3  099999
+               saut de la section redondante 251              ===> 9237 3  099999
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+     sp CHISXCUB, controle de la regularite du maillage :
+     ==> NENAK=   2 points de maillage supplementaires :
+  ENA=  5.222131+2  2.322858+3
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+  controle de la coherence entre totale et somme des partielles interpolees :
+   LCORSCT  =.T. : sigma-s = sigma-t - somme autres partielles :
+    point  energie  section   somme des     point  energie  section   somme des 
+                     totale  partielles                      totale  partielles 
+   fin du tableau des desaccords
+
+
+                      Tableau des    3 sections ponctuelles
+      energie    totale     diffusion capture   x3       x4       x5
+    2 1.00000E+2 0.0000E+0  0.000E+0  0.000E+0  0.00E+0  0.00E+0  0.00E+0
+    3 5.22213E+2 0.0000E+0  0.000E+0  0.000E+0  0.00E+0  0.00E+0  0.00E+0
+    4 2.32286E+3 0.0000E+0  0.000E+0  0.000E+0  0.00E+0  0.00E+0  0.00E+0
+
+
+
+***********  debut traitement  ENMIN=100.000   <==> ENMAX=1100.00     ***********
+         LRUNR=T   ENUSMAX=300000.     ENUIMIN=10000.0     IUCLAS= 1
+         LRRES=T  ENRSMAX=10000.0     ENRIMIN=.100000E-4  IRCLAS= 1
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI=    1 d'energie superieure ENG=   1100.0000
+          au groupe IGRFIN=   10 d'energie inferieure ENG=    100.0000
+
+
+
+   sp AUTSHR: calcul des sections effectives et/ou des  tables de probabilite
+             pour un melange de  1 noyaux avec:
+         4 sections partielles resonnantes:   2 101  18  18
+     et  2 sections partielles ponctuelles:   2 101
+
+        noyau AM=236.006  teneur=1.000000  spin FI=0.0  avec  3 populations
+ Formalisme des NPOPT=  3 populations resolues =
+    ILP=    0    1    1
+    FJP=  0.5  0.5  1.5
+ IFORMP=    4    3    3
+  AISOP= 1.00 1.00 1.00
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  1.78256E+3  1.78307E+3 sont distantes
+   de moins de 0.025*(Dmoyen= 3.61880E+01)= 9.04701E-01 : probabilite < 5.E-4
+********************************************************************************
+
+ population  1  moment orbital=0  spin=0.5  :   523 resonances
+               de   -4405.250 a   14484.900 eV, formalisme= 4
+ population  2  moment orbital=1  spin=0.5  :   403 resonances
+               de      10.228 a    9997.170 eV, formalisme= 3
+ population  3  moment orbital=1  spin=1.5  :   727 resonances
+               de       4.393 a   10004.800 eV, formalisme= 3
+
+ calculs de EN= 1100.000    a EN= 100.0000   eV, a TEFF= 300.0  avec IPRECI= 3
+    options: resonances exterieures=.F.
+   AUTSHR, partie 1-1, calcul du maillage de l'ensemble des resonances
+  a TEFF= 300.00K; valeurs de AISOP pour les NPOPTC= 3 populations :
+  1.00000     1.00000     1.00000   
+
+
+   calcul du maillage pour le domaine EINI=    100.000 eV a EFIN=   1100.000 eV
+   avec la precision IPRECI=  3 a la temperature TEFF= 300.00 K
+ maillage pour 1653 resonances calcule d'apres  325 pics ou creux
+ sp MAILLE : les resonances utiles sont comprises entre     80.389 et   1111.350 eV
+
+ sp MAILLE: zone  100.000    eV -  1100.00    eV :   4922 points de maillage
+   a la temperature TEFF= 300.000 degres K.
+
+
+ tableau des energies:
+  EN=  1.000000+2  1.002897+2  1.005794+2  1.008725+2  1.011164+2  1.013192+2
+    7  1.014873+2  1.016264+2  1.017418+2  1.018381+2  1.019193+2  1.019889+2
+   13  1.020494+2  1.021027+2  1.021505+2  1.021938+2  1.022337+2  1.022707+2
+         ..................... 
+       1.098644+3  1.098703+3  1.098761+3  1.098820+3  1.098879+3  1.098938+3
+ 4911  1.098998+3  1.099059+3  1.099122+3  1.099186+3  1.099252+3  1.099322+3
+ 4917  1.099396+3  1.099477+3  1.099569+3  1.099680+3  1.099840+3  1.100000+3
+
+ sp AUTSHR, partie 1-2 : appel a MAELAR pour le calcul de l'elargissement du maillage-sections-ponctuelles
+  apres appel MAELAR: NENPD=    4
+
+ sp AUTSHR, partie 1-3: appel a MIXMAL pour calcul du melange
+   du maillage-resonances et du maillage-sections-ponctuelles
+
+ sp AUTSHR, partie 2-1: resonances multiniveaux;
+   appel a AUTSHM pour calcul de leur maillage a 0 K
+  AUTSHR, selection multiniveau: valeurs de AISOM pour les NPOPTC= 3  populations:
+  1.00000     0.00000     0.00000   
+
+
+   calcul du maillage pour le domaine EINI=     99.330 eV a EFIN=   1102.222 eV
+   avec la precision IPRECI=  3 a la temperature TEFF=   0.00 K
+ maillage pour 1653 resonances calcule d'apres  100 pics ou creux
+ sp MAILLE : les resonances utiles sont comprises entre     80.695 et   1109.242 eV
+
+ sp MAILLE: zone  99.3302    eV -  1102.22    eV :   4231 points de maillage
+   a la temperature TEFF=   0.000 degres K.
+
+
+ tableau des energies:
+  EN=  9.933017+1  9.981766+1  1.003051+2  1.006310+2  1.009031+2  1.011315+2
+    7  1.013242+2  1.014876+2  1.016267+2  1.017455+2  1.018474+2  1.019349+2
+   13  1.020103+2  1.020754+2  1.021318+2  1.021809+2  1.022239+2  1.022616+2
+         ..................... 
+       1.099072+3  1.099125+3  1.099186+3  1.099258+3  1.099344+3  1.099445+3
+ 4220  1.099531+3  1.099617+3  1.099751+3  1.099905+3  1.100082+3  1.100286+3
+ 4226  1.100521+3  1.100795+3  1.101114+3  1.101485+3  1.101854+3  1.102222+3
+
+ sp AUTSHR, partie 2-2:    appel a AUTSHL pour calcul des sections multiniveau
+       (4 partielles au plus)
+  AUTSHR, fin du calcul des sections multiniveau a 0K
+ sp AUTSHR, partie 2-3: elargissement Doppler des sections MN:  NENMN= 4231 points a 0 K, elargis sur  NENRL= 4922 pts a TEFF=  300.0 K
+
+
+ Doppler, elargissement par ELARDE ou ELARGA de TEMP=   0.0 a TEFF= 300.0
+
+
+ sp DOPPLE, elargissement Doppler numerique, NPAR+1=4 sections,
+   ===>  4922 points resultats:
+   ENL         S0L      S1L      S2L      S3L      S4L      S5L
+  1.000000E+2 2.793E+0 1.095E+0 1.698E+0 1.279E-6 0.000E+0 0.000E+0
+  1.002897E+2 2.740E+0 5.828E-1 2.158E+0 1.571E-6 0.000E+0 0.000E+0
+  1.005794E+2 3.015E+0 1.802E-1 2.835E+0 1.993E-6 0.000E+0 0.000E+0
+  1.008725E+2 4.029E+0 1.123E-1 3.917E+0 2.655E-6 0.000E+0 0.000E+0
+  1.011164E+2 6.115E+0 7.302E-1 5.385E+0 3.540E-6 0.000E+0 0.000E+0
+  1.013192E+2 9.728E+0 2.365E+0 7.363E+0 4.716E-6 0.000E+0 0.000E+0
+  1.014873E+2 1.542E+1 5.431E+0 9.991E+0 6.260E-6 0.000E+0 0.000E+0
+  1.016264E+2 2.398E+1 1.050E+1 1.348E+1 8.290E-6 0.000E+0 0.000E+0
+  1.017418E+2 3.625E+1 1.823E+1 1.802E+1 1.091E-5 0.000E+0 0.000E+0
+  1.018381E+2 5.397E+1 2.988E+1 2.409E+1 1.438E-5 0.000E+0 0.000E+0
+  1.019193E+2 8.005E+1 4.763E+1 3.241E+1 1.911E-5 0.000E+0 0.000E+0
+  1.019889E+2 1.206E+2 7.606E+1 4.456E+1 2.595E-5 0.000E+0 0.000E+0
+  1.020494E+2 1.864E+2 1.232E+2 6.322E+1 3.640E-5 0.000E+0 0.000E+0
+  1.021027E+2 2.929E+2 2.007E+2 9.218E+1 5.253E-5 0.000E+0 0.000E+0
+  1.021505E+2 4.584E+2 3.225E+2 1.359E+2 7.679E-5 0.000E+0 0.000E+0
+  1.021938E+2 7.002E+2 5.017E+2 1.985E+2 1.114E-4 0.000E+0 0.000E+0
+  1.022337E+2 1.030E+3 7.473E+2 2.826E+2 1.578E-4 0.000E+0 0.000E+0
+  1.022707E+2 1.452E+3 1.063E+3 3.889E+2 2.164E-4 0.000E+0 0.000E+0
+  1.023054E+2 1.959E+3 1.443E+3 5.156E+2 2.861E-4 0.000E+0 0.000E+0
+  1.023383E+2 2.535E+3 1.877E+3 6.582E+2 3.645E-4 0.000E+0 0.000E+0
+  1.023697E+2 3.156E+3 2.346E+3 8.107E+2 4.481E-4 0.000E+0 0.000E+0
+  1.023999E+2 3.791E+3 2.826E+3 9.651E+2 5.327E-4 0.000E+0 0.000E+0
+  1.024290E+2 4.404E+3 3.291E+3 1.113E+3 6.136E-4 0.000E+0 0.000E+0
+  1.024573E+2 4.960E+3 3.715E+3 1.245E+3 6.859E-4 0.000E+0 0.000E+0
+  1.024850E+2 5.428E+3 4.073E+3 1.355E+3 7.455E-4 0.000E+0 0.000E+0
+  1.025122E+2 5.780E+3 4.345E+3 1.435E+3 7.890E-4 0.000E+0 0.000E+0
+  1.025389E+2 5.998E+3 4.516E+3 1.481E+3 8.139E-4 0.000E+0 0.000E+0
+  1.025654E+2 6.070E+3 4.579E+3 1.492E+3 8.191E-4 0.000E+0 0.000E+0
+  1.025919E+2 5.997E+3 4.530E+3 1.466E+3 8.045E-4 0.000E+0 0.000E+0
+  1.026187E+2 5.780E+3 4.374E+3 1.406E+3 7.708E-4 0.000E+0 0.000E+0
+ ................................................................................
+  1.097699E+3 1.387E+1 9.768E+0 4.102E+0 4.877E-7 0.000E+0 0.000E+0
+  1.097843E+3 1.852E+1 1.160E+1 6.913E+0 4.889E-7 0.000E+0 0.000E+0
+  1.097954E+3 2.356E+1 1.372E+1 9.835E+0 4.894E-7 0.000E+0 0.000E+0
+  1.098046E+3 2.873E+1 1.599E+1 1.274E+1 4.895E-7 0.000E+0 0.000E+0
+  1.098127E+3 3.390E+1 1.832E+1 1.558E+1 4.895E-7 0.000E+0 0.000E+0
+  1.098201E+3 3.898E+1 2.068E+1 1.830E+1 4.894E-7 0.000E+0 0.000E+0
+  1.098271E+3 4.390E+1 2.302E+1 2.088E+1 4.893E-7 0.000E+0 0.000E+0
+  1.098337E+3 4.855E+1 2.530E+1 2.325E+1 4.893E-7 0.000E+0 0.000E+0
+  1.098401E+3 5.283E+1 2.745E+1 2.538E+1 4.893E-7 0.000E+0 0.000E+0
+  1.098464E+3 5.665E+1 2.945E+1 2.720E+1 4.896E-7 0.000E+0 0.000E+0
+  1.098525E+3 5.990E+1 3.122E+1 2.868E+1 4.900E-7 0.000E+0 0.000E+0
+  1.098585E+3 6.250E+1 3.273E+1 2.977E+1 4.906E-7 0.000E+0 0.000E+0
+  1.098644E+3 6.439E+1 3.394E+1 3.045E+1 4.915E-7 0.000E+0 0.000E+0
+  1.098703E+3 6.553E+1 3.482E+1 3.071E+1 4.926E-7 0.000E+0 0.000E+0
+  1.098761E+3 6.591E+1 3.535E+1 3.055E+1 4.939E-7 0.000E+0 0.000E+0
+  1.098820E+3 6.552E+1 3.554E+1 2.998E+1 4.956E-7 0.000E+0 0.000E+0
+  1.098879E+3 6.439E+1 3.538E+1 2.902E+1 4.974E-7 0.000E+0 0.000E+0
+  1.098938E+3 6.255E+1 3.487E+1 2.768E+1 4.995E-7 0.000E+0 0.000E+0
+  1.098998E+3 6.004E+1 3.403E+1 2.601E+1 5.019E-7 0.000E+0 0.000E+0
+  1.099059E+3 5.695E+1 3.290E+1 2.406E+1 5.044E-7 0.000E+0 0.000E+0
+  1.099122E+3 5.337E+1 3.149E+1 2.187E+1 5.071E-7 0.000E+0 0.000E+0
+  1.099186E+3 4.940E+1 2.987E+1 1.953E+1 5.099E-7 0.000E+0 0.000E+0
+  1.099252E+3 4.513E+1 2.806E+1 1.707E+1 5.129E-7 0.000E+0 0.000E+0
+  1.099322E+3 4.067E+1 2.612E+1 1.455E+1 5.159E-7 0.000E+0 0.000E+0
+  1.099396E+3 3.610E+1 2.407E+1 1.203E+1 5.191E-7 0.000E+0 0.000E+0
+  1.099477E+3 3.148E+1 2.194E+1 9.534E+0 5.224E-7 0.000E+0 0.000E+0
+  1.099569E+3 2.687E+1 1.977E+1 7.108E+0 5.260E-7 0.000E+0 0.000E+0
+  1.099680E+3 2.237E+1 1.756E+1 4.803E+0 5.299E-7 0.000E+0 0.000E+0
+  1.099840E+3 1.774E+1 1.520E+1 2.543E+0 5.349E-7 0.000E+0 0.000E+0
+  1.100000E+3 1.493E+1 1.367E+1 1.265E+0 5.394E-7 0.000E+0 0.000E+0
+
+ sp AUTSHR, partie 3: calcul, addition des sections BW
+  AUTSHR, selection BW ou BWMN: valeurs de IFORMP pour les NPOPTC= 3  populations:
+ 4 3 3
+  ****** entree SIGMA, LRESEX= F  IFORMP=           4           3           3
+
+ sp SIGMA : calcul des sections pour l'isotope de masse AM=236.006 de spin FI=0.0
+   de teneur isotopique AISO=1.0000   de EINI=100.000    eV a EFIN=1100.00    eV
+   pour 1653 resonances a une temperature TEFF= 300.0 K,  avec la precision 3
+   avec LRESEX=F et formalismes des NPOP= 3 pop. IFORMP= 4 3 3
+ calculs par PSI-PHI generalise pour E < ELIMDE=  4.9654     eV
+                    avec elargissement Sigma-sc pour E < ELIMTBE=3.178E-3 eV
+
+ Calcul des sections pour 523 resonances de moment orbital IORB= 0, de spin J=0.5
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+ Calcul des sections pour 403 resonances de moment orbital IORB= 1, de spin J=0.5
+
+ parametres moyens de la population IPOP= 2  l=1  spin=0.5
+ dmoyen=    24.843 fonction densite=.000181 largeurs partielles=  0.02300  0.00000  0.00000  0.00000
+
+ pour le calcul, prise en compte des resonances comprises entre ERINF=    -12.4 et ERSUP=   9997.2
+
+ Calcul des sections pour 727 resonances de moment orbital IORB= 1, de spin J=1.5
+
+ parametres moyens de la population IPOP= 3  l=1  spin=1.5
+ dmoyen=    13.775 fonction densite=.000146 largeurs partielles=  0.02300  0.00000  0.00000  0.00000
+
+ pour le calcul, prise en compte des resonances comprises entre ERINF=     -6.9 et ERSUP=  10004.8
+
+ sections efficaces : NEN= 4922 points,  NRES=1653 resonances,  NPAR=3 partielles} :
+          EN        ST       SN      SC      SP3     SP4     SP5
+     100.0000        2.793    1.095    1.699   0.000   0.000   0.000
+     100.2897        2.741    0.583    2.158   0.000   0.000   0.000
+     100.5794        3.016    0.180    2.835   0.000   0.000   0.000
+     100.8725        4.029    0.112    3.917   0.000   0.000   0.000
+     101.1164        6.116    0.730    5.385   0.000   0.000   0.000
+     101.3192        9.728    2.365    7.363   0.000   0.000   0.000
+     101.4873       15.423    5.431    9.992   0.000   0.000   0.000
+     101.6264       23.984   10.501   13.483   0.000   0.000   0.000
+     101.7418       36.250   18.227   18.023   0.000   0.000   0.000
+     101.8381       53.973   29.880   24.093   0.000   0.000   0.000
+     101.9193       80.047   47.632   32.414   0.000   0.000   0.000
+     101.9889      120.620   76.055   44.565   0.000   0.000   0.000
+     102.0494      186.407  123.185   63.222   0.000   0.000   0.000
+     102.1027      292.860  200.675   92.185   0.000   0.000   0.000
+     102.1505      458.382  322.459  135.923   0.000   0.000   0.000
+     102.1938      700.184  501.663  198.521   0.000   0.000   0.000
+     102.2337     1029.946  747.329  282.617   0.000   0.000   0.000
+     102.2707     1451.530 1062.642  388.888   0.000   0.000   0.000
+     102.3054     1958.978 1443.404  515.573   0.000   0.000   0.000
+     102.3383     2535.424 1877.180  658.244   0.000   0.000   0.000
+  .........................
+     1098.464       59.850   29.556    0.000   0.000   0.000   0.000
+     1098.525       63.448   31.341    0.000   0.000   0.000   0.000
+     1098.585       66.373   32.862    0.000   0.000   0.000   0.000
+     1098.644       68.548   34.079    0.000   0.000   0.000   0.000
+     1098.703       69.929   34.967    0.000   0.000   0.000   0.000
+     1098.761       70.494   35.509    0.000   0.000   0.000   0.000
+     1098.820       70.240   35.700    0.000   0.000   0.000   0.000
+     1098.879       69.178   35.538    0.000   0.000   0.000   0.000
+     1098.938       67.333   35.029    0.000   0.000   0.000   0.000
+     1098.998       64.760   34.191    0.000   0.000   0.000   0.000
+     1099.059       61.536   33.051    0.000   0.000   0.000   0.000
+     1099.122       57.747   31.642    0.000   0.000   0.000   0.000
+     1099.186       53.507   30.009    0.000   0.000   0.000   0.000
+     1099.252       48.913   28.192    0.000   0.000   0.000   0.000
+     1099.322       44.065   26.231    0.000   0.000   0.000   0.000
+     1099.396       39.066   24.168    0.000   0.000   0.000   0.000
+     1099.477       33.975   22.027    0.000   0.000   0.000   0.000
+     1099.569       28.861   19.832    0.000   0.000   0.000   0.000
+     1099.680       23.812   17.612    0.000   0.000   0.000   0.000
+     1099.840       18.585   15.229    0.000   0.000   0.000   0.000
+     1100.000       15.380   13.683    0.000   0.000   0.000   0.000
+
+ sp AUTSHR, partie 4, sections ponctuelles:  NENP=   4 points a    0.0 K,  elargissement Doppler sur NENPD=   4  points a TEFF=  300.0 K
+
+
+ Doppler, elargissement par ELARDE ou ELARGA de TEMP=   0.0 a TEFF= 300.0
+
+
+ sp DOPPLE, elargissement Doppler numerique, NPAR+1=3 sections,
+   ===>     4 points resultats:
+   ENL         S0L      S1L      S2L       ENL         S0L      S1L      S2L    
+  1.000000E+0 0.000E+0 0.000E+0 0.000E+0  1.000000E+2 0.000E+0 0.000E+0 0.000E+0
+  5.222131E+2 0.000E+0 0.000E+0 0.000E+0  2.322858E+3 0.000E+0 0.000E+0 0.000E+0
+
+ sp AUTSHR, partie 4-2: addition des sections ponctuelles aux sections resonnantes
+
+ sp AUTSHR, partie 5 :  appel a AUTSHF pour le calcul des sections effectives et des T.P.
+
+
+ sp AUTSHT: calcul des sections effectives et/ou des T.P. pour NEN= 4922 points
+            de ENG(    0)=    1100.000 a ENG(   10)=     100.000  eV
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4922 points pour les   10 groupes >>>>>
+<<<<< de ENG(IGPFIN=   10)=  100.000    a ENG(IGPINI-1=    0)=  1100.00    >>>>>
+
+
+ **** groupe IG=     1, EINF=  1000.00   , ESUP=  1100.00    (  493 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  1000.00    <==> EFIN=  1100.00   
+
+ Sections effectives calculees directement: SMOY=    17.585253    15.668979     1.916268     0.000000
+
+
+ **** groupe IG=     2, EINF=  900.000   , ESUP=  1000.00    (  499 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  900.000    <==> EFIN=  1000.00   
+
+ Sections effectives calculees directement: SMOY=    44.251286    40.183098     4.068162     0.000000
+
+
+ **** groupe IG=     3, EINF=  800.000   , ESUP=  900.000    (  407 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  800.000    <==> EFIN=  900.000   
+
+ Sections effectives calculees directement: SMOY=    21.014555    18.057394     2.957004     0.000155
+
+
+ **** groupe IG=     4, EINF=  700.000   , ESUP=  800.000    (  539 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  700.000    <==> EFIN=  800.000   
+
+ Sections effectives calculees directement: SMOY=    13.315083    11.531782     1.776155     0.007142
+
+
+ **** groupe IG=     5, EINF=  600.000   , ESUP=  700.000    (  476 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  600.000    <==> EFIN=  700.000   
+
+ Sections effectives calculees directement: SMOY=    24.253990    20.705826     3.548168     0.000007
+
+
+ **** groupe IG=     6, EINF=  500.000   , ESUP=  600.000    (  391 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  500.000    <==> EFIN=  600.000   
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  sp CALSEF, SP(IPAR=2)= -1.2479E-02 <0. pour EN=   500.0    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+ Sections effectives calculees directement: SMOY=    26.850086    21.921934     4.928063     0.000086
+
+
+ **** groupe IG=     7, EINF=  400.000   , ESUP=  500.000    (  481 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  400.000    <==> EFIN=  500.000   
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  sp CALSEF, SP(IPAR=2)= -1.2479E-02 <0. pour EN=   500.0    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+ Sections effectives calculees directement: SMOY=    15.135480    12.451452     2.684000     0.000027
+
+
+ **** groupe IG=     8, EINF=  300.000   , ESUP=  400.000    (  484 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  300.000    <==> EFIN=  400.000   
+
+ Sections effectives calculees directement: SMOY=    22.390417    19.447918     2.942480     0.000022
+
+
+ **** groupe IG=     9, EINF=  200.000   , ESUP=  300.000    (  635 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  200.000    <==> EFIN=  300.000   
+
+ Sections effectives calculees directement: SMOY=    34.549206    25.729851     8.819327     0.000015
+
+
+ **** groupe IG=    10, EINF=  100.000   , ESUP=  200.000    (  536 points) ****
+
+
+ sp CALSEF: calcul des sections effectives pour la zone EINI=  100.000    <==> EFIN=  200.000   
+
+ Sections effectives calculees directement: SMOY=    87.334259    70.698563    16.635693     0.000011
+
+
+**********  date: 22/11/2011 ,time:14: 0:37  & CPU time=      0.791s  **********

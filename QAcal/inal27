@@ -1,0 +1,42 @@
+CALENDF
+  MODIFOPT LCORSCT .FALSE.
+  MODIFOPT LFORMRF .FALSE.
+  ENERgies 1.0E-5   20.0E+6 
+  MAILlage READ
+  XMAS172 
+  SPECtre  (borne inferieure, ALPHA)
+  1    zones
+  0.    -1.
+  TEFF  293.6 
+  NDIL 5
+  1. 10. 100. 1000. 1.0E+10
+  NFEV  9  1325  './jeff30n1325_2.asc'
+  SORTies
+    NFSFRL  0 './al27.sfr'
+    NFSF   12 './al27.sf'
+    NFSFTP 11 './al27.sft'
+    NFTP   10 './al27.tp'
+  IPRECI  4
+  NIMP 0  80
+REGROUTP
+    NFTP 10 './al27.tp'
+    NFTPR 17 './al27.tpr'
+  NIMP 0  80
+REGROUSF
+    NFSF 12 './al27.sf'
+    NFSFR 13 './al27.sfdr'
+  NIMP 0 80
+REGROUSF
+    NFSF 11 './al27.sft'
+    NFSFR 14 './al27.sftr'
+  NIMP 0 80
+COMPSF
+    NFSF1 13  './al27.sfdr'
+    NFSF2 14  './al27.sftr'
+    NFSFDR 20 './al27.err'
+    NFSFDA 21 './al27.era'
+  NIMP 0 80
+END
+
+
+

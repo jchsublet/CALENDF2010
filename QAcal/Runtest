@@ -1,0 +1,72 @@
+#!/bin/csh
+#
+# Unix script to run the test cases in QAcal
+#
+# erase first with the following command:
+#
+ rm -f *.out al27.*  b10*.* fe56*.* hf*.* pu*.* u238*.* w18*.*
+#
+#
+../xcalendf < inal27 > inal27.out
+#
+../xcalendf < inb10 > inb10.out
+#
+../xcalendf < inb10a > inb10a.out
+#
+../xcalendf < infe56 >  infe56.out
+#
+../xcalendf < inhf178 > inhf178.out
+#
+../xcalendf < inhf178a > inhf178a.out
+#
+../xcalendf < inpu239 > inpu239.out
+#
+../xcalendf < inpu239a > inpu239a.out
+#
+../xcalendf < inpu239b > inpu239b.out
+#
+../xcalendf < inpu239c > inpu239c.out
+#
+../xcalendf < inpu239d > inpu239d.out
+#
+../xcalendf < inpu239e > inpu239e.out
+#
+../xcalendf < inpu239f > inpu239f.out
+#
+../xcalendf < inpu241 > inpu241.out
+#
+../xcalendf < inpu241a > inpu241.out
+#
+../xcalendf < inpu241b > inpu241.out
+#
+../xcalendf < inpu240 > inpu240.out
+#
+../xcalendf < inpu240a > inpu240a.out
+#
+../xcalendf < inpu240b > inpu240b.out
+#
+../xcalendf < inpu240c > inpu240c.out
+#
+../xcalendf < inpu240d > inpu240d.out
+#
+../xcalendf < inpu240e > inpu240e.out
+#
+../xcalendf < inpu240f > inpu240f.out
+#
+../xcalendf < inu238 > inu238.out
+#
+../xcalendf < inu238a > inu238a.out
+#
+../xcalendf < inu238b > inu238b.out
+#
+../xcalendf < inu238c > inu238c.out
+#
+../xcalendf < inu238d > inu238d.out
+#
+../xcalendf < inu238e > inu238e.out
+#
+../xcalendf < inu238f > inu238f.out
+#
+../xcalendf < inw184 > inw184.out
+#
+#

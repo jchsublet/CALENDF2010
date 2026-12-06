@@ -1,0 +1,3012 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:53:40
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification nombre de cas aleatoires selon precision :   1   1   1   1   1  16
+  modification liberte du choix du formalisme RRR =F
+
+ LCORSCT=.TRUE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a section de diffusion elastique
+
+
+ dilutions : NDIL=  1
+  SDIL=  1.0000+1
+
+ pour TEFF=  293.0     IPRECI= 3  (==>  1 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.T.   LPROTA=.F.
+  sorties demandees:   NFCS=  0  NFTC=  0  NFSFRL=  0  NFSF= 12  NFSFTP=  0  NFTP=  0
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=  137 a IGFIN=  201 :  (ENG(  136)= 3.98107E+4)
+ ENG  137  3.801894+4  3.630781+4  3.467369+4  3.311311+4  3.162278+4  3.019952+4
+      143  2.884032+4  2.754229+4  2.630268+4  2.511886+4  2.398833+4  2.290868+4
+      149  2.187762+4  2.089296+4  1.995262+4  1.905461+4  1.819701+4  1.737801+4
+      155  1.659587+4  1.584893+4  1.513561+4  1.445440+4  1.380384+4  1.318257+4
+      161  1.258925+4  1.202264+4  1.148154+4  1.096478+4  1.047129+4  1.000000+4
+      167  9.549926+3  9.120108+3  8.709636+3  8.317638+3  7.943282+3  7.585776+3
+      173  7.244360+3  6.918310+3  6.606934+3  6.309573+3  6.025596+3  5.754399+3
+      179  5.495409+3  5.248075+3  5.011872+3  4.786301+3  4.570882+3  4.365158+3
+      185  4.168694+3  3.981072+3  3.801894+3  3.630781+3  3.467369+3  3.311311+3
+      191  3.162278+3  3.019952+3  2.884032+3  2.754229+3  2.630268+3  2.511886+3
+      197  2.398833+3  2.290868+3  2.187762+3  2.089296+3  1.995262+3
+ spectre en energie de IGINI=  137 a IGFIN=  201 :
+ ALPHA    -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      143 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      149 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      155 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      161 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      167 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      173 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      179 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      185 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      191 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+      197 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0 -1.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=94239.   AM=236.998    MAT=9437
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=0      >>>>>>>>>>
+  94-PU-239 BRC,CAD,+  EVAL: ROMAIN, MORILLON, DOSSANTOS-UZARRALDE 94
+                       DIST-APR02                                  94
+   last line MF,MT,NL=          5        455        257          09437 1451  929
+                                                                  9437 1  099999
+********************     lecture de la file 1     ********************
+     fin d'une section de la file 1 : ===>   9437 1  099999
+     fin d'une section de la file 1 : ===>   9437 1  099999
+     fin d'une section de la file 1 : ===>   9437 1  099999
+     fin d'une section de la file 1 : ===>   9437 1  099999
+
+                                    separation des files 1 et 2 = 9437 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 94239.0  AISO=1.000000  NER=  4
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 1000.00   eV: spin=0.5
+                 rayon diffusion= 0.941000,  1 moments orbitaux
+                 AM=236.999      2 populations :
+    isotope ISO=1,  population IP= 1   98 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.0 formalisme= 4
+    isotope ISO=1,  population IP= 2  307 resonances de moment orbital ILRP=0,
+                       de spin FJRP=1.0 formalisme= 4
+
+ domaine resolu: IZONR= 2 de ENRINF= 1000.00    a ENRSUP= 2000.00   eV: spin=0.5
+                 rayon diffusion= 0.941000,  1 moments orbitaux
+                 AM=236.999      2 populations :
+    isotope ISO=1,  population IP= 3   91 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.0 formalisme= 4
+    isotope ISO=1,  population IP= 4  350 resonances de moment orbital ILRP=0,
+                       de spin FJRP=1.0 formalisme= 4
+
+ domaine resolu: IZONR= 3 de ENRINF= 2000.00    a ENRSUP= 2500.00   eV: spin=0.5
+                 rayon diffusion= 0.941000,  1 moments orbitaux
+                 AM=236.999      2 populations :
+    isotope ISO=1,  population IP= 5   35 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.0 formalisme= 4
+    isotope ISO=1,  population IP= 6  189 resonances de moment orbital ILRP=0,
+                       de spin FJRP=1.0 formalisme= 4
+
+ domaine non resolu de ENUINF= 2500.00    a ENUSUP= 30000.0    eV,  spin= 0.5,
+                   rayon diffusion= 0.946000,  2 moments orbitaux
+   isotope ISO=1:  2 populations de moment orbital IORBPU=0, spin FJPU= 0.0 a 1.0,
+                   parametres moyens donnes en 70 points
+   isotope ISO=1:  3 populations de moment orbital IORBPU=1, spin FJPU= 0.0 a 2.0,
+                   parametres moyens donnes en 70 points
+
+                 separation des files 2 et 3 :       ===>        9437 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=    2 points supplementaires
+               fin de la lecture de la section   1           ===>  9437 3  099999
+
+
+*****************  sp LECF3, lecture des sections ponctuelles  *****************
+     fin de la 1ere lecture; le controle des partielles introduit
+     NENAJT=  15 points de maillage supplementaires
+     reprise de la lecture des sections ponctuelles avec NEN=    26 impose
+
+               fin de la lecture de la section   1           ===>  9437 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI=  137 d'energie superieure ENG=39810.7   
+        au groupe IGPFIN=  143 d'energie inferieure ENG=30000.0   
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG(  136)=   39810.719 a ENG(  143)=   30000.000 eV
+      pour une masse moyenne AMMOY=236.998
+      a une temperature TEFF= 293.0
+      avec la precision IPRECI=3
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=     3 points pour les    7 groupes >>>>>
+<<<<< de ENG(IGPFIN=  143)=  30000.0    a ENG(IGPINI-1=  136)=  39810.7    >>>>>
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<<<    traitement du domaine non resolu    >>>>>>>>>>>>>>>>>>>>
+        du groupe IGUINI=  143 d'energie superieure ENG=  30000.0
+        au groupe IGUFIN=  197 d'energie inferieure ENG=   2500.0
+
+
+
+ *******          AUTSHU, calcul des groupes IG=  143 a IG=  143          *******
+ *******          en 3 zones de ESUP=30000.0    a EINF=28840.3            *******
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 2.96083E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 8.49010E+00, 8.47410E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 3.00000E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 8.49010E+00, 8.47410E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 2.96083E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 2.89840E+00, 2.89290E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 3.00000E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 2.89840E+00, 2.89290E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 2.96083E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 8.49010E+00, 8.47410E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 3.00000E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 8.49010E+00, 8.47410E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 2.96083E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 2.89840E+00, 2.89290E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 3.00000E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 2.89840E+00, 2.89290E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 2.96083E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 1.82390E+00, 1.82050E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ sp INT2PT: extrapolation pour XI(    2)= 3.00000E+04
+     derniers points:  ID=ND-1,ND  ==>  XD= 2.85000E+04, 2.95000E+04,
+                                       Y1D= 1.82390E+00, 1.82050E+00,
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+ *******   traitement zone IZOU= 1  de ENz=29608.3     a ENz=30000.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=29672.8     a ESUP=29935.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   907 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  143)=  29608.3    a ENG(IGPINI-1=  142)=  30000.0    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=29221.8     a ENz=29608.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=29283.2     a ESUP=29546.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   933 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  143)=  29221.8    a ENG(IGPINI-1=  142)=  29608.3    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=28840.3     a ENz=29221.8      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=28898.7     a ESUP=29163.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   944 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  143)=  28840.3    a ENG(IGPINI-1=  142)=  29221.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  144 a IG=  144          *******
+ *******          en 3 zones de ESUP=28840.3    a EINF=27542.3            *******
+
+ *******   traitement zone IZOU= 1  de ENz=28401.0     a ENz=28840.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=28487.7     a ESUP=28753.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   937 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  144)=  28401.0    a ENG(IGPINI-1=  143)=  28840.3    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=27968.3     a ENz=28401.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=28051.1     a ESUP=28318.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   868 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  144)=  27968.3    a ENG(IGPINI-1=  143)=  28401.0    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=27542.3     a ENz=27968.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=27621.2     a ESUP=27889.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   948 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  144)=  27542.3    a ENG(IGPINI-1=  143)=  27968.3    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  145 a IG=  145          *******
+ *******          en 3 zones de ESUP=27542.3    a EINF=26302.7            *******
+
+ *******   traitement zone IZOU= 1  de ENz=27122.7     a ENz=27542.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=27198.1     a ESUP=27466.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   951 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  145)=  27122.7    a ENG(IGPINI-1=  144)=  27542.3    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=26709.6     a ENz=27122.7      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=26781.8     a ESUP=27050.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   955 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  145)=  26709.6    a ENG(IGPINI-1=  144)=  27122.7    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=26302.7     a ENz=26709.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=26371.7     a ESUP=26640.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1005 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  145)=  26302.7    a ENG(IGPINI-1=  144)=  26709.6    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  146 a IG=  146          *******
+ *******          en 3 zones de ESUP=26302.7    a EINF=25118.9            *******
+
+ *******   traitement zone IZOU= 1  de ENz=25902.0     a ENz=26302.7      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=25967.2     a ESUP=26237.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   984 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  146)=  25902.0    a ENG(IGPINI-1=  145)=  26302.7    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=25507.4     a ENz=25902.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=25568.8     a ESUP=25840.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   988 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  146)=  25507.4    a ENG(IGPINI-1=  145)=  25902.0    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=25118.9     a ENz=25507.4      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=25176.8     a ESUP=25449.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   932 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  146)=  25118.9    a ENG(IGPINI-1=  145)=  25507.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  147 a IG=  147          *******
+ *******          en 3 zones de ESUP=25118.9    a EINF=23988.3            *******
+
+ *******   traitement zone IZOU= 1  de ENz=24736.2     a ENz=25118.9      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=24791.2     a ESUP=25063.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1027 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  147)=  24736.2    a ENG(IGPINI-1=  146)=  25118.9    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=24359.4     a ENz=24736.2      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=24411.5     a ESUP=24684.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=   990 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  147)=  24359.4    a ENG(IGPINI-1=  146)=  24736.2    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=23988.3     a ENz=24359.4      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=24037.2     a ESUP=24310.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1081 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  147)=  23988.3    a ENG(IGPINI-1=  146)=  24359.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  148 a IG=  148          *******
+ *******          en 3 zones de ESUP=23988.3    a EINF=22908.7            *******
+
+ *******   traitement zone IZOU= 1  de ENz=23622.9     a ENz=23988.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=23668.6     a ESUP=23942.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1080 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  148)=  23622.9    a ENG(IGPINI-1=  147)=  23988.3    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=23263.1     a ENz=23622.9      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=23305.4     a ESUP=23580.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1058 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  148)=  23263.1    a ENG(IGPINI-1=  147)=  23622.9    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=22908.7     a ENz=23263.1      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=22947.2     a ESUP=23224.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1098 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  148)=  22908.7    a ENG(IGPINI-1=  147)=  23263.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  149 a IG=  149          *******
+ *******          en 3 zones de ESUP=22908.7    a EINF=21877.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=22559.7     a ENz=22908.7      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=22595.8     a ESUP=22872.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1073 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  149)=  22559.7    a ENG(IGPINI-1=  148)=  22908.7    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=22216.0     a ENz=22559.7      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=22249.5     a ESUP=22526.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1129 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  149)=  22216.0    a ENG(IGPINI-1=  148)=  22559.7    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=21877.6     a ENz=22216.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=21907.3     a ESUP=22186.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1103 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  149)=  21877.6    a ENG(IGPINI-1=  148)=  22216.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  150 a IG=  150          *******
+ *******          en 3 zones de ESUP=21877.6    a EINF=20893.0            *******
+
+ *******   traitement zone IZOU= 1  de ENz=21544.3     a ENz=21877.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=21571.3     a ESUP=21850.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1050 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  150)=  21544.3    a ENG(IGPINI-1=  149)=  21877.6    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=21216.2     a ENz=21544.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=21240.7     a ESUP=21519.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1136 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  150)=  21216.2    a ENG(IGPINI-1=  149)=  21544.3    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=20893.0     a ENz=21216.2      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=20914.8     a ESUP=21194.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1120 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  150)=  20893.0    a ENG(IGPINI-1=  149)=  21216.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  151 a IG=  151          *******
+ *******          en 3 zones de ESUP=20893.0    a EINF=19952.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=20574.7     a ENz=20893.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=20593.8     a ESUP=20873.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1138 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  151)=  20574.7    a ENG(IGPINI-1=  150)=  20893.0    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=20261.3     a ENz=20574.7      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=20277.7     a ESUP=20558.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1154 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  151)=  20261.3    a ENG(IGPINI-1=  150)=  20574.7    >>>>>
+
+ *******   traitement zone IZOU= 3  de ENz=19952.6     a ENz=20261.3      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=19966.6     a ESUP=20247.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1149 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  151)=  19952.6    a ENG(IGPINI-1=  150)=  20261.3    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  152 a IG=  152          *******
+ *******          en 2 zones de ESUP=19952.6    a EINF=19054.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=19498.4     a ENz=19952.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=19585.0     a ESUP=19866.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1197 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  152)=  19498.4    a ENG(IGPINI-1=  151)=  19952.6    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=19054.6     a ENz=19498.4      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=19135.5     a ESUP=19417.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1200 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  152)=  19054.6    a ENG(IGPINI-1=  151)=  19498.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  153 a IG=  153          *******
+ *******          en 2 zones de ESUP=19054.6    a EINF=18197.0            *******
+
+ *******   traitement zone IZOU= 1  de ENz=18620.9     a ENz=19054.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=18695.3     a ESUP=18980.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1237 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  153)=  18620.9    a ENG(IGPINI-1=  152)=  19054.6    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=18197.0     a ENz=18620.9      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=18266.3     a ESUP=18551.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1256 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  153)=  18197.0    a ENG(IGPINI-1=  152)=  18620.9    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  154 a IG=  154          *******
+ *******          en 2 zones de ESUP=18197.0    a EINF=17378.0            *******
+
+ *******   traitement zone IZOU= 1  de ENz=17782.8     a ENz=18197.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=17847.9     a ESUP=18131.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1229 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  154)=  17782.8    a ENG(IGPINI-1=  153)=  18197.0    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=17378.0     a ENz=17782.8      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=17437.1     a ESUP=17723.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1259 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  154)=  17378.0    a ENG(IGPINI-1=  153)=  17782.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  155 a IG=  155          *******
+ *******          en 2 zones de ESUP=17378.0    a EINF=16595.9            *******
+
+ *******   traitement zone IZOU= 1  de ENz=16982.4     a ENz=17378.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=17033.2     a ESUP=17327.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1300 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  155)=  16982.4    a ENG(IGPINI-1=  154)=  17378.0    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=16595.9     a ENz=16982.4      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=16644.3     a ESUP=16934.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1324 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  155)=  16595.9    a ENG(IGPINI-1=  154)=  16982.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  156 a IG=  156          *******
+ *******          en 2 zones de ESUP=16595.9    a EINF=15848.9            *******
+
+ *******   traitement zone IZOU= 1  de ENz=16218.1     a ENz=16595.9      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=16262.6     a ESUP=16551.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1340 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  156)=  16218.1    a ENG(IGPINI-1=  155)=  16595.9    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=15848.9     a ENz=16218.1      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=15888.7     a ESUP=16178.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1362 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  156)=  15848.9    a ENG(IGPINI-1=  155)=  16218.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  157 a IG=  157          *******
+ *******          en 2 zones de ESUP=15848.9    a EINF=15135.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=15488.2     a ENz=15848.9      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=15523.0     a ESUP=15814.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1352 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  157)=  15488.2    a ENG(IGPINI-1=  156)=  15848.9    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=15135.6     a ENz=15488.2      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=15167.0     a ESUP=15456.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1277 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  157)=  15135.6    a ENG(IGPINI-1=  156)=  15488.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  158 a IG=  158          *******
+ *******          en 2 zones de ESUP=15135.6    a EINF=14454.4            *******
+
+ *******   traitement zone IZOU= 1  de ENz=14791.1     a ENz=15135.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=14817.9     a ESUP=15108.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1395 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  158)=  14791.1    a ENG(IGPINI-1=  157)=  15135.6    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=14454.4     a ENz=14791.1      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=14475.5     a ESUP=14769.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1406 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  158)=  14454.4    a ENG(IGPINI-1=  157)=  14791.1    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  159 a IG=  159          *******
+ *******          en 2 zones de ESUP=14454.4    a EINF=13803.8            *******
+
+ *******   traitement zone IZOU= 1  de ENz=14125.4     a ENz=14454.4      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=14138.7     a ESUP=14441.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1519 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  159)=  14125.4    a ENG(IGPINI-1=  158)=  14454.4    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=13803.8     a ENz=14125.4      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=13815.8     a ESUP=14113.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1461 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  159)=  13803.8    a ENG(IGPINI-1=  158)=  14125.4    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  160 a IG=  160          *******
+ *******          en 2 zones de ESUP=13803.8    a EINF=13182.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=13489.6     a ENz=13803.8      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=13498.4     a ESUP=13795.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1447 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  160)=  13489.6    a ENG(IGPINI-1=  159)=  13803.8    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=13182.6     a ENz=13489.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=13188.4     a ESUP=13483.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1486 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  160)=  13182.6    a ENG(IGPINI-1=  159)=  13489.6    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  161 a IG=  161          *******
+ *******          en 2 zones de ESUP=13182.6    a EINF=12589.2            *******
+
+ *******   traitement zone IZOU= 1  de ENz=12882.5     a ENz=13182.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=12884.6     a ESUP=13180.4   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1508 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  161)=  12882.5    a ENG(IGPINI-1=  160)=  13182.6    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=12589.2     a ENz=12882.5      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=12589.2     a ESUP=12882.5   
+ 
+
+
+********************************************************************************
+         sp AUTSHR, controle des bornes : pour  IGRINI=  161  IGRFIN=  161
+        on a:   ENG(IGRINI-1)=  12882.495     <   ENMAX=  12882.496   
+                ENG(IGRFIN  )=  12589.250     >   ENMIN=  12589.250   
+          <<<<<<<<<<<<<    donnees incoherentes     >>>>>>>>>>>>>>>
+*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1467 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  161)=  12589.2    a ENG(IGPINI-1=  160)=  12882.5    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  162 a IG=  162          *******
+ *******          en 2 zones de ESUP=12589.2    a EINF=12022.6            *******
+
+ *******   traitement zone IZOU= 1  de ENz=12302.7     a ENz=12589.2      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=12302.7     a ESUP=12589.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1499 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  162)=  12302.7    a ENG(IGPINI-1=  161)=  12589.2    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=12022.6     a ENz=12302.7      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=12022.6     a ESUP=12302.7   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1378 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  162)=  12022.6    a ENG(IGPINI-1=  161)=  12302.7    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  163 a IG=  163          *******
+ *******          en 2 zones de ESUP=12022.6    a EINF=11481.5            *******
+
+ *******   traitement zone IZOU= 1  de ENz=11749.0     a ENz=12022.6      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=11749.0     a ESUP=12022.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1423 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  163)=  11749.0    a ENG(IGPINI-1=  162)=  12022.6    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=11481.5     a ENz=11749.0      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=11481.5     a ESUP=11749.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1442 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  163)=  11481.5    a ENG(IGPINI-1=  162)=  11749.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  164 a IG=  164          *******
+ *******          en 2 zones de ESUP=11481.5    a EINF=10964.8            *******
+
+ *******   traitement zone IZOU= 1  de ENz=11220.2     a ENz=11481.5      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=11220.2     a ESUP=11481.5   
+ 
+
+
+********************************************************************************
+         sp AUTSHR, controle des bornes : pour  IGRINI=  164  IGRFIN=  164
+        on a:   ENG(IGRINI-1)=  11481.540     <   ENMAX=  11481.541   
+                ENG(IGRFIN  )=  11220.186     >   ENMIN=  11220.186   
+          <<<<<<<<<<<<<    donnees incoherentes     >>>>>>>>>>>>>>>
+*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1321 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  164)=  11220.2    a ENG(IGPINI-1=  163)=  11481.5    >>>>>
+
+ *******   traitement zone IZOU= 2  de ENz=10964.8     a ENz=11220.2      *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=10964.8     a ESUP=11220.2   
+ 
+
+
+********************************************************************************
+         sp AUTSHR, controle des bornes : pour  IGRINI=  164  IGRFIN=  164
+        on a:   ENG(IGRINI-1)=  11220.186     <   ENMAX=  11220.186   
+                ENG(IGRFIN  )=  10964.780     >   ENMIN=  10964.779   
+          <<<<<<<<<<<<<    donnees incoherentes     >>>>>>>>>>>>>>>
+*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1423 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  164)=  10964.8    a ENG(IGPINI-1=  163)=  11220.2    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  165 a IG=  165          *******
+ *******          en 1 zones de ESUP=10964.8    a EINF=10471.3            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=10567.3     a ESUP=10868.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1678 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  165)=  10471.3    a ENG(IGPINI-1=  164)=  10964.8    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  166 a IG=  166          *******
+ *******          en 1 zones de ESUP=10471.3    a EINF=10000.0            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=10081.7     a ESUP=10389.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1638 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  166)=  10000.0    a ENG(IGPINI-1=  165)=  10471.3    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  167 a IG=  167          *******
+ *******          en 1 zones de ESUP=10000.0    a EINF=9549.93            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=9621.49     a ESUP=9928.44   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1740 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  167)=  9549.93    a ENG(IGPINI-1=  166)=  10000.0    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  168 a IG=  168          *******
+ *******          en 1 zones de ESUP=9549.93    a EINF=9120.11            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=9182.81     a ESUP=9487.23   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1793 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  168)=  9120.11    a ENG(IGPINI-1=  167)=  9549.93    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  169 a IG=  169          *******
+ *******          en 1 zones de ESUP=9120.11    a EINF=8709.64            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=8763.31     a ESUP=9066.43   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1763 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  169)=  8709.64    a ENG(IGPINI-1=  168)=  9120.11    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  170 a IG=  170          *******
+ *******          en 1 zones de ESUP=8709.64    a EINF=8317.64            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=8361.34     a ESUP=8665.93   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1812 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  170)=  8317.64    a ENG(IGPINI-1=  169)=  8709.64    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  171 a IG=  171          *******
+ *******          en 1 zones de ESUP=8317.64    a EINF=7943.28            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=7976.77     a ESUP=8284.15   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1815 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  171)=  7943.28    a ENG(IGPINI-1=  170)=  8317.64    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  172 a IG=  172          *******
+ *******          en 1 zones de ESUP=7943.28    a EINF=7585.78            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=7609.62     a ESUP=7919.44   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1926 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  172)=  7585.78    a ENG(IGPINI-1=  171)=  7943.28    >>>>>
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  sp CALSEF, SP(IPAR=4)= -3.1083E-05 <0. pour EN=   7872.    
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+ *******          AUTSHU, calcul des groupes IG=  173 a IG=  173          *******
+ *******          en 1 zones de ESUP=7585.78    a EINF=7244.36            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=7259.19     a ESUP=7570.94   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1933 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  173)=  7244.36    a ENG(IGPINI-1=  172)=  7585.78    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  174 a IG=  174          *******
+ *******          en 1 zones de ESUP=7244.36    a EINF=6918.31            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=6920.00     a ESUP=7242.67   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2144 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  174)=  6918.31    a ENG(IGPINI-1=  173)=  7244.36    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  175 a IG=  175          *******
+ *******          en 1 zones de ESUP=6918.31    a EINF=6606.93            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=6606.93     a ESUP=6918.31   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2157 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  175)=  6606.93    a ENG(IGPINI-1=  174)=  6918.31    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  176 a IG=  176          *******
+ *******          en 1 zones de ESUP=6606.93    a EINF=6309.57            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=6309.57     a ESUP=6606.93   
+ 
+
+
+********************************************************************************
+         sp AUTSHR, controle des bornes : pour  IGRINI=  176  IGRFIN=  176
+        on a:   ENG(IGRINI-1)=  6606.9341     <   ENMAX=  6606.9346   
+                ENG(IGRFIN  )=  6309.5732     >   ENMIN=  6309.5732   
+          <<<<<<<<<<<<<    donnees incoherentes     >>>>>>>>>>>>>>>
+*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2022 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  176)=  6309.57    a ENG(IGPINI-1=  175)=  6606.93    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  177 a IG=  177          *******
+ *******          en 1 zones de ESUP=6309.57    a EINF=6025.60            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=6025.60     a ESUP=6309.57   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1850 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  177)=  6025.60    a ENG(IGPINI-1=  176)=  6309.57    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  178 a IG=  178          *******
+ *******          en 1 zones de ESUP=6025.60    a EINF=5754.40            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=5754.40     a ESUP=6025.60   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1903 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  178)=  5754.40    a ENG(IGPINI-1=  177)=  6025.60    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  179 a IG=  179          *******
+ *******          en 1 zones de ESUP=5754.40    a EINF=5495.41            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=5495.41     a ESUP=5754.40   
+ 
+
+
+********************************************************************************
+         sp AUTSHR, controle des bornes : pour  IGRINI=  179  IGRFIN=  179
+        on a:   ENG(IGRINI-1)=  5754.3989     <   ENMAX=  5754.3994   
+                ENG(IGRFIN  )=  5495.4092     >   ENMIN=  5495.4092   
+          <<<<<<<<<<<<<    donnees incoherentes     >>>>>>>>>>>>>>>
+*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1880 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  179)=  5495.41    a ENG(IGPINI-1=  178)=  5754.40    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  180 a IG=  180          *******
+ *******          en 1 zones de ESUP=5495.41    a EINF=5248.08            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=5248.08     a ESUP=5495.41   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1806 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  180)=  5248.08    a ENG(IGPINI-1=  179)=  5495.41    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  181 a IG=  181          *******
+ *******          en 1 zones de ESUP=5248.08    a EINF=5011.87            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=5011.87     a ESUP=5248.08   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1801 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  181)=  5011.87    a ENG(IGPINI-1=  180)=  5248.08    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  182 a IG=  182          *******
+ *******          en 1 zones de ESUP=5011.87    a EINF=4786.30            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=4786.30     a ESUP=5011.87   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1767 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  182)=  4786.30    a ENG(IGPINI-1=  181)=  5011.87    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  183 a IG=  183          *******
+ *******          en 1 zones de ESUP=4786.30    a EINF=4570.88            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=4570.88     a ESUP=4786.30   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1607 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  183)=  4570.88    a ENG(IGPINI-1=  182)=  4786.30    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  184 a IG=  184          *******
+ *******          en 1 zones de ESUP=4570.88    a EINF=4365.16            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=4365.16     a ESUP=4570.88   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1651 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  184)=  4365.16    a ENG(IGPINI-1=  183)=  4570.88    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  185 a IG=  185          *******
+ *******          en 1 zones de ESUP=4365.16    a EINF=4168.69            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=4168.69     a ESUP=4365.16   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1648 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  185)=  4168.69    a ENG(IGPINI-1=  184)=  4365.16    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  186 a IG=  186          *******
+ *******          en 1 zones de ESUP=4168.69    a EINF=3981.07            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=3981.07     a ESUP=4168.69   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1540 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  186)=  3981.07    a ENG(IGPINI-1=  185)=  4168.69    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  187 a IG=  187          *******
+ *******          en 1 zones de ESUP=3981.07    a EINF=3801.89            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=3801.89     a ESUP=3981.07   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1372 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  187)=  3801.89    a ENG(IGPINI-1=  186)=  3981.07    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  188 a IG=  188          *******
+ *******          en 1 zones de ESUP=3801.89    a EINF=3630.78            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=3630.78     a ESUP=3801.89   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1362 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  188)=  3630.78    a ENG(IGPINI-1=  187)=  3801.89    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  189 a IG=  189          *******
+ *******          en 1 zones de ESUP=3630.78    a EINF=3467.37            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=3467.37     a ESUP=3630.78   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1432 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  189)=  3467.37    a ENG(IGPINI-1=  188)=  3630.78    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  190 a IG=  190          *******
+ *******          en 1 zones de ESUP=3467.37    a EINF=3311.31            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=3311.31     a ESUP=3467.37   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1460 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  190)=  3311.31    a ENG(IGPINI-1=  189)=  3467.37    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  191 a IG=  191          *******
+ *******          en 1 zones de ESUP=3311.31    a EINF=3162.28            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=3162.28     a ESUP=3311.31   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1185 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  191)=  3162.28    a ENG(IGPINI-1=  190)=  3311.31    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  192 a IG=  193          *******
+ *******          en 1 zones de ESUP=3162.28    a EINF=2884.03            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=2884.03     a ESUP=3162.28   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2209 points pour les    2 groupes >>>>>
+<<<<< de ENG(IGPFIN=  193)=  2884.03    a ENG(IGPINI-1=  191)=  3162.28    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  194 a IG=  195          *******
+ *******          en 1 zones de ESUP=2884.03    a EINF=2630.27            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=2630.27     a ESUP=2884.03   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  2144 points pour les    2 groupes >>>>>
+<<<<< de ENG(IGPFIN=  195)=  2630.27    a ENG(IGPINI-1=  193)=  2884.03    >>>>>
+
+
+ *******          AUTSHU, calcul des groupes IG=  196 a IG=  197          *******
+ *******          en 1 zones de ESUP=2630.27    a EINF=2500.00            *******
+
+   AUTSHU :   noyau AM=236.999  spin FI=0.5   5 populations :
+    calcul des sections effectives(.T.), des tables de probabilite(.F.)
+    pour  3 sections partielles a TEFF= 293.0, de EINF=2500.00     a ESUP=2630.27   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           4           3           3
+           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 4 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 5 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  1088 points pour les    2 groupes >>>>>
+<<<<< de ENG(IGPFIN=  197)=  2500.00    a ENG(IGPINI-1=  195)=  2630.27    >>>>>
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI=  197 d'energie superieure ENG=   2500.0000
+          au groupe IGRFIN=  201 d'energie inferieure ENG=   2000.0000
+
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  2.11314E+3  2.11327E+3 sont distantes
+   de moins de 0.025*(Dmoyen= 6.34968E+00)= 1.58742E-01 : probabilite < 5.E-4
+********************************************************************************
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 2 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=  4493 points pour les    5 groupes >>>>>
+<<<<< de ENG(IGPFIN=  201)=  2000.00    a ENG(IGPINI-1=  196)=  2500.00    >>>>>
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI=  201 d'energie superieure ENG=   2000.0000
+          au groupe IGRFIN=  201 d'energie inferieure ENG=   1995.2620
+
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  1.10437E+3  1.10460E+3 sont distantes
+  de moins de 0.01125*(Dmoyen= 2.22269E+01)= 2.50053E-01 : probabilite < 1.E-4
+********************************************************************************
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  1.33473E+3  1.33509E+3 sont distantes
+   de moins de 0.025*(Dmoyen= 2.22269E+01)= 5.55674E-01 : probabilite < 5.E-4
+********************************************************************************
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           4           4
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 2 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=    70 points pour les    1 groupes >>>>>
+<<<<< de ENG(IGPFIN=  201)=  1995.26    a ENG(IGPINI-1=  200)=  2000.00    >>>>>
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUSF   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ ecriture (format) sur NFSFR= 14 de SF-regroupee=
+ ./pu239e.sfr                                                                    
+ SEFF lues: NFSF= 13  resultat ecrit sur NFSFR= 14
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUPR   >>>>>>>>>>>>>>>>>>>>>>
+
+ ecriture (format) sur NFPRR= 16 de ParRes-regroupes=
+ ./pu239e.prr                                                                    
+ ParRes lus: NFPR= 15  resultat ecrit sur NFPRR= 16
+ parametres de resonance pou 94-PU-239 BRC,CAD,+  DIST-APR02                    
+ ZA= 94239. MAT=9437 TEFF= 293.0   65 GR. de 1.9953E+3 a 3.9811E+4 IP=3
+  appel LECRISF
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module LECRISF   >>>>>>>>>>>>>>>>>>>>>>
+  NFSFP=         121
+
+
+**********  date: 22/11/2011 ,time:13:54: 3  & CPU time=     21.707s  **********

@@ -1,0 +1,16 @@
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o cfmod.o cfmod.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o mcalendf.o mcalendf.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgbr.o spgbr.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgdop.o spgdop.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgintg.o spgintg.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spglec.o spglec.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgmat.o spgmat.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgnew.o spgnew.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgsh.o spgsh.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgsig.o spgsig.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgsvc.o spgsvc.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark  -c -o spgtpsf.o spgtpsf.f
+ifort -O0 -align all -Wl,-stack_size,0x80000000 -diag-disable=remark -o xcalendf cfmod.o mcalendf.o spgbr.o spgdop.o spgintg.o spglec.o spgmat.o spgnew.o spgsh.o spgsig.o spgsvc.o spgtpsf.o 
+mkdir -p /opt/code/CALENDF/N2010-88/source/../bin
+cp xcalendf /opt/code/CALENDF/N2010-88/source/../bin/.
+rm -f *.o *.mod

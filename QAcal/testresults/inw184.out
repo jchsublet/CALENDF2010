@@ -1,0 +1,442 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 14: 3:28
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+calcul test ecriture PENDF                                                      
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification nombre de cas aleatoires selon precision :   1   1   1   1   1   1
+
+ LCORSCT=.TRUE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a section de diffusion elastique
+
+
+ dilutions : NDIL=  0
+
+ pour TEFF=  300.0     IPRECI= 4  (==>  1 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.F.   LPROTA=.F.
+  sorties demandees:   NFCS= 14  NFTC=  0  NFSFRL=  0  NFSF=  0  NFSFTP=  0  NFTP=  0
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=    1 a IGFIN= 1968 :  (ENG(    0)= 1.96403E+7)
+ ENG    1  1.947734+7  1.931570+7  1.915541+7  1.899644+7  1.883880+7  1.868246+7  1.852742+7
+        8  1.837367+7  1.822119+7  1.806998+7  1.792002+7  1.777131+7  1.762383+7  1.747757+7
+       15  1.733253+7  1.718869+7  1.704605+7  1.690459+7  1.676430+7  1.662518+7  1.648721+7
+       22  1.635039+7  1.621470+7  1.608014+7  1.594670+7  1.581436+7  1.568312+7  1.555297+7
+       29  1.542390+7  1.529590+7  1.516897+7  1.504309+7  1.491825+7  1.479444+7  1.467167+7
+         ..................... 
+           3.000000-1  2.800000-1  2.635100-1  2.480000-1  2.335800-1  2.200000-1  2.091400-1
+     1941  1.988100-1  1.890000-1  1.800000-1  1.697100-1  1.600000-1  1.530300-1  1.463700-1
+     1948  1.400000-1  1.340000-1  1.150000-1  1.000000-1  9.500000-2  8.000000-2  7.700000-2
+     1955  6.700000-2  5.800000-2  5.000000-2  4.200000-2  3.500000-2  3.000000-2  2.500000-2
+     1962  2.000000-2  1.500000-2  1.000000-2  6.900000-3  5.000000-3  3.000000-3  1.000010-5
+ spectre en energie de IGINI=    1 a IGFIN= 1968 :
+ ALPHA     0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+        8  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+       15  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+       22  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+       29  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+         ..................... 
+           0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+     1941  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+     1948  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+     1955  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+     1962  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0  0.000000+0
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=74184.   AM=182.370    MAT=7437
+ <<<<<<<<<<    evaluation ENDF-B- 7   modification NMOD=2      >>>>>>>>>>
+  74-W -184 LANL,ANL   EVAL-OCT96 M.B.Chadwick,P.G.Young,Arthur    74
+  CH96A,CH96b,Ar80,Ch99DIST-DEC06 REV1-                 20011108   74
+   last line MF,MT,NL=         15        102        414          27437 1451  538
+                                                                  7437 1  099999
+********************     lecture de la file 1     ********************
+
+                                    separation des files 1 et 2 = 7437 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 74184.0  AISO=1.000000  NER=  2
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 2650.00   eV: spin=0.0
+                 rayon diffusion= 0.797890,  1 moments orbitaux
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+  resonance resolue ER= 1149.00     inconsistence des parametres :
+  GT=.8299990E-1 /=  GN=.150000E-1 + GG=.680000E-1 + G3=0.00000     =.8300000E-1
+      ==> calcul nouveau GT et on continue
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+                 AM=182.370      1 populations :
+    isotope ISO=1,  population IP= 1   38 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.5 formalisme= 3
+
+ domaine non resolu de ENUINF= 2650.00    a ENUSUP= 100000.    eV,  spin= 0.0,
+                   rayon diffusion= 0.822441,  3 moments orbitaux
+   isotope ISO=1:  1 populations de moment orbital IORBPU=0, spin FJPU= 0.5 a 0.5,
+                   parametres moyens donnes en  6 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=1, spin FJPU= 0.5 a 1.5,
+                   parametres moyens donnes en  6 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=2, spin FJPU= 1.5 a 2.5,
+                   parametres moyens donnes en  6 points
+
+                 separation des files 2 et 3 :       ===>        7437 0  0    0
+
+********************     lecture de la file 3     ********************
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   section MT=  1 hors domaine 1/SQRT(E), MODINT=5   !?!?
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+     fin LECF3T : introduction de NENAJT=   83 points supplementaires
+               fin de la lecture de la section   1           ===>  7437 3  099999
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+   section MT=102 hors domaine 1/SQRT(E), MODINT=5   !?!?
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+
+*****************  sp LECF3, lecture des sections ponctuelles  *****************
+     fin de la 1ere lecture; le controle des partielles introduit
+     NENAJT=  39 points de maillage supplementaires
+     reprise de la lecture des sections ponctuelles avec NEN=   361 impose
+
+               fin de la lecture de la section   1           ===>  7437 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI=    1 d'energie superieure ENG=.196403E+8
+        au groupe IGPFIN=  636 d'energie inferieure ENG=100000.   
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG(    0)=19640330.000 a ENG(  636)=  100000.000 eV
+      pour une masse moyenne AMMOY=182.370
+      a une temperature TEFF= 300.0
+      avec la precision IPRECI=4
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<<<    traitement du domaine non resolu    >>>>>>>>>>>>>>>>>>>>
+        du groupe IGUINI=  636 d'energie superieure ENG= 100000.0
+        au groupe IGUFIN= 1076 d'energie inferieure ENG=   2650.0
+
+
+
+ *******          AUTSHU, calcul des groupes IG=  636 a IG=  641          *******
+ *******          en 1 zones de ESUP=100000.    a EINF=95616.0            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=95616.0     a ESUP=100000.   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  642 a IG=  646          *******
+ *******          en 1 zones de ESUP=95616.0    a EINF=91713.9            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=91713.9     a ESUP=95616.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  647 a IG=  652          *******
+ *******          en 1 zones de ESUP=91713.9    a EINF=87240.9            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=87240.9     a ESUP=91713.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  653 a IG=  658          *******
+ *******          en 1 zones de ESUP=87240.9    a EINF=82986.1            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=82986.1     a ESUP=87240.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  659 a IG=  666          *******
+ *******          en 1 zones de ESUP=82986.1    a EINF=78938.9            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=78938.9     a ESUP=82986.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  667 a IG=  673          *******
+ *******          en 1 zones de ESUP=78938.9    a EINF=74465.8            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=74465.8     a ESUP=78938.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  674 a IG=  680          *******
+ *******          en 1 zones de ESUP=74465.8    a EINF=70246.3            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=70246.3     a ESUP=74465.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  681 a IG=  688          *******
+ *******          en 1 zones de ESUP=70246.3    a EINF=65715.9            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=65715.9     a ESUP=70246.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  689 a IG=  696          *******
+ *******          en 1 zones de ESUP=65715.9    a EINF=61477.6            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=61477.6     a ESUP=65715.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  697 a IG=  705          *******
+ *******          en 1 zones de ESUP=61477.6    a EINF=57035.5            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=57035.5     a ESUP=61477.6   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  706 a IG=  715          *******
+ *******          en 1 zones de ESUP=57035.5    a EINF=52475.2            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=52475.2     a ESUP=57035.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  716 a IG=  725          *******
+ *******          en 1 zones de ESUP=52475.2    a EINF=48279.5            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=48279.5     a ESUP=52475.2   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  726 a IG=  737          *******
+ *******          en 1 zones de ESUP=48279.5    a EINF=43685.1            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=43685.1     a ESUP=48279.5   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  738 a IG=  750          *******
+ *******          en 1 zones de ESUP=43685.1    a EINF=39199.9            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=39199.9     a ESUP=43685.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  751 a IG=  765          *******
+ *******          en 1 zones de ESUP=39199.9    a EINF=34593.8            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=34593.8     a ESUP=39199.9   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  766 a IG=  782          *******
+ *******          en 1 zones de ESUP=34593.8    a EINF=30024.3            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=30024.3     a ESUP=34593.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  783 a IG=  804          *******
+ *******          en 1 zones de ESUP=30024.3    a EINF=25415.0            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=25415.0     a ESUP=30024.3   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  805 a IG=  828          *******
+ *******          en 1 zones de ESUP=25415.0    a EINF=20808.1            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=20808.1     a ESUP=25415.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  829 a IG=  859          *******
+ *******          en 1 zones de ESUP=20808.1    a EINF=16070.8            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=16070.8     a ESUP=20808.1   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  860 a IG=  902          *******
+ *******          en 1 zones de ESUP=16070.8    a EINF=11231.0            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=11231.0     a ESUP=16070.8   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  903 a IG=  960          *******
+ *******          en 1 zones de ESUP=11231.0    a EINF=6926.40            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=6926.40     a ESUP=11231.0   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+ *******          AUTSHU, calcul des groupes IG=  961 a IG= 1076          *******
+ *******          en 1 zones de ESUP=6926.40    a EINF=2650.00            *******
+
+   AUTSHU :   noyau AM=182.371  spin FI=0.0   5 populations :
+    calcul des sections effectives(.F.), des tables de probabilite(.F.)
+    pour  2 sections partielles a TEFF= 300.0, de EINF=2650.00     a ESUP=6926.40   
+ 
+  ****** entree SIGMA, LRESEX= T  IFORMP=           3           3           3
+           3           3
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI= 1076 d'energie superieure ENG=   2650.0000
+          au groupe IGRFIN= 1968 d'energie inferieure ENG=      0.0000
+
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           3
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module REGROUCS   >>>>>>>>>>>>>>>>>>>>>>
+
+
+ ecriture (format) sur NFCSR= 15 des Sections ponctuelles regroupees=
+  ./w184.csr                                                                      
+ Sigma lues: NFCS= 14  resultat ecrit sur NFCSR= 15
+  apres REGROUCS
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<    MCALENDF : module LECRICS   >>>>>>>>>>>>>>>>>>>>>>
+
+ lecture de sections efficaces pour     74-W -184 LANL,ANL 99DIST-DEC06 REV1-                pour:
+ ZA= 74184. MAT=7437 TEFF= 300.0 1968 gr. de 1.0000E-5 a 1.9640E+7 IP=4
+     ==>1980  points doublets supprimes :
+  EN-del=  1.000010-5  3.000000-3  5.000000-3  6.900000-3  1.000000-2  1.500000-2  2.000000-2
+        8  2.500000-2  3.000000-2  3.500000-2  4.200000-2  5.000000-2  5.800000-2  6.700000-2
+         ..................... 
+           1.747757+7  1.762383+7  1.777131+7  1.792002+7  1.806998+7  1.822119+7  1.837367+7
+     1974  1.852742+7  1.868246+7  1.883880+7  1.899644+7  1.915541+7  1.931570+7  1.947734+7
+ 7.41840E+4 1.84000E+2          0          0          0          07437 3  2
+ 7.41840E+4 1.84000E+2          0          0          0          07437 3  4
+ 7.41840E+4 1.84000E+2          0          0          0          07437 3 16
+ 7.41840E+4 1.84000E+2          0          0          0          07437 3102
+
+
+**********  date: 22/11/2011 ,time:14: 4:15  & CPU time=     45.356s  **********

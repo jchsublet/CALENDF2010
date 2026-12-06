@@ -1,0 +1,31 @@
+CALENDF
+  MODIFOPT LPSPPOS .TRUE.
+  MODIFOPT LPSTPOS .TRUE.
+  ENERGIES 1.0E-5 20.0E6  
+  MAILLAGE READ
+  XMAS172
+  SPECTRE
+   3 zones
+   500000.   1000000.
+   0.5   -1.
+   0.    310.
+  TEFF  300. 
+  NDIL 5
+   0.   1.   10.  100. 1.E+7
+  NFEV  9  9440  './jeff31tn9440_3.asc'
+  SORTIES
+    NFSF   12 './pu240f.sf'
+    NFSFTP 11 './pu240f.sft'
+    NFTP   10 './pu240f.tp'
+  IPRECI  4
+  NIMP 1   80
+REGROUTP
+    NFTP  10 './pu240f.tp'
+    NFTPR 13 './pu240f.tpr'
+   NIMP 0 90
+LECRITP
+    MODIFOPT LPSPPOS .TRUE.  
+    NFTPR  13 './pu240f.tpr'
+    NFTPP  117 './pu240f.tpp'
+    NIMP 1 90
+END

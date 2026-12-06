@@ -1,0 +1,151 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 14: 0:31
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+
+ LCORSCT=.TRUE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a section de diffusion elastique
+
+
+ sp GENERMAL, maillage genere (calcul et/ou lecture) en 3 zones de spectre
+ IRA= 1  maillage lu pour      ETOP= 1.9640330E+7         ALPHAR= 1.32000E+6
+     ==> NGC=   15 bornes de ENG(NG+1)= 1.7332530E+7 a ENG(NG+NGC)=  2018965.   
+ IRA= 2  maillage lu pour      ETOP=  2018965.            ALPHAR=-0.95000   
+     ==> NGC=  132 bornes de ENG(NG+1)=  1652989.    a ENG(NG+NGC)= 0.2480000   
+ IRA= 3  maillage lu pour      ETOP= 0.2480000            ALPHAR=  293.16   
+     ==> NGC=   25 bornes de ENG(NG+1)= 0.2200000    a ENG(NG+NGC)= 1.1000000E-4
+
+ domaine a calculer apres normalisation des bornes:
+     47 groupes de ENMAX=    9118.819 a ENMIN=       4.00000 eV
+
+ dilutions : NDIL=  1
+  SDIL=  1.000+10
+
+ pour TEFF=  300.0     IPRECI= 2  (==>  1 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.T.   LPROTA=.F.
+  sorties demandees:   NFCS=  0  NFTC=  0  NFSFRL=  0  NFSF= 12  NFSFTP=  0  NFTP=  0
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=   46 a IGFIN=   92 :  (ENG(   45)= 9.11882E+3)
+ ENG   46  7.465858+3  5.530844+3  5.004514+3  3.526622+3  3.354626+3  2.248673+3
+       52  2.034684+3  1.507331+3  1.433817+3  1.234098+3  1.010394+3  9.142423+2
+       58  7.485183+2  6.772874+2  4.539993+2  3.717032+2  3.043248+2  2.039950+2
+       64  1.486254+2  1.367420+2  9.166088+1  7.567357+1  6.790405+1  5.559513+1
+       70  5.157802+1  4.825160+1  4.551744+1  4.016900+1  3.726653+1  3.372015+1
+       76  3.051126+1  2.760773+1  2.498050+1  2.260329+1  1.945484+1  1.592827+1
+       82  1.370959+1  1.122446+1  9.905550+0  9.189810+0  8.315290+0  7.523980+0
+       88  6.160120+0  5.346430+0  5.043480+0  4.129250+0  4.000000+0
+ spectre en energie de IGINI=   46 a IGFIN=   92 :
+ ALPHA    -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       52 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       58 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       64 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       70 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       76 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       82 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+       88 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1 -9.500000-1
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=92238.   AM=236.006    MAT=9237
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=0      >>>>>>>>>>
+  92-U -238 JEF COLLAB EVAL-JUN89 MCM,MGS,FHF,CN,YN,KANDA ET AL    92
+                       DIST-APR02                                  92
+   last line MF,MT,NL=         33        102          5          09237 1451  457
+                                                                  9237 1  099999
+********************     lecture de la file 1     ********************
+     fin d'une section de la file 1 : ===>   9237 1  099999
+     fin d'une section de la file 1 : ===>   9237 1  099999
+     fin d'une section de la file 1 : ===>   9237 1  099999
+
+                                    separation des files 1 et 2 = 9237 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 92238.0  AISO=1.000000  NER=  2
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 10000.0   eV: spin=0.0
+                 rayon diffusion= 0.942848,  2 moments orbitaux
+                 AM=236.006      3 populations :
+    isotope ISO=1,  population IP= 1  523 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.5 formalisme= 4
+    isotope ISO=1,  population IP= 2  403 resonances de moment orbital ILRP=1,
+                       de spin FJRP=0.5 formalisme= 3
+    isotope ISO=1,  population IP= 3  727 resonances de moment orbital ILRP=1,
+                       de spin FJRP=1.5 formalisme= 3
+
+ domaine non resolu de ENUINF= 10000.0    a ENUSUP= 300000.    eV,  spin= 0.0,
+                   rayon diffusion= 0.943379,  3 moments orbitaux
+
+<<<<<<<    les sections calculees a partir des parametres moyens    >>>>>>>
+<<<<<<<      doivent etre normalisees sur celles de la file 3    >>>>>>>
+
+   isotope ISO=1:  1 populations de moment orbital IORBPU=0, spin FJPU= 0.5 a 0.5,
+                   parametres moyens donnes en 29 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=1, spin FJPU= 0.5 a 1.5,
+                   parametres moyens donnes en 29 points
+   isotope ISO=1:  2 populations de moment orbital IORBPU=2, spin FJPU= 1.5 a 2.5,
+                   parametres moyens donnes en 29 points
+
+                 separation des files 2 et 3 :       ===>        9237 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=    1 points supplementaires
+               fin de la lecture de la section   1           ===>  9237 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<        traitement du domaine resolu pour 1 isotope        >>>>>>>>>>
+          du groupe IGRINI=   46 d'energie superieure ENG=   9118.8193
+          au groupe IGRFIN=   92 d'energie inferieure ENG=      4.0000
+
+
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+  AUTSHR : les 2 resonances  1.78256E+3  1.78307E+3 sont distantes
+   de moins de 0.025*(Dmoyen= 3.61880E+01)= 9.04701E-01 : probabilite < 5.E-4
+********************************************************************************
+
+  ****** entree SIGMA, LRESEX= F  IFORMP=           4           3           3
+
+*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---*---
+ pour IPOP= 1 : LSIG=F
+               ==> pas de calcul
+*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN= 26801 points pour les   47 groupes >>>>>
+<<<<< de ENG(IGPFIN=   92)=  4.00000    a ENG(IGPINI-1=   45)=  9118.82    >>>>>
+
+
+**********  date: 22/11/2011 ,time:14: 0:35  & CPU time=      4.424s  **********

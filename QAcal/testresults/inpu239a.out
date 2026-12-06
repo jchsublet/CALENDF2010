@@ -1,0 +1,135 @@
+ 
+     ####     ##    #       ######  #    #  #####   ######
+    #    #   #  #   #       #       ##   #  #    #  #     
+    #       #    #  #       #####   # #  #  #    #  ##### 
+    #       ######  #       #       #  # #  #    #  #     
+    #    #  #    #  #       #       #   ##  #    #  #     
+     ####   #    #  ######  ######  #    #  #####   #     
+ 
+   version : 2010  build : 86
+   date    : 22/11/2011
+   time    : 13:51:45
+
+   Dimensions generales maximales :
+
+   NORMAX=11  ordre des tables de probabilites
+   NPARMX= 5  nombre de partielles 
+   NISOMX=10  nombre de isotopes
+   NDILMX=36  nombre de dilutions
+
+
+
+
+*********************         appel branche CALENDF         ********************
+  dimensions propres a branche CALENDF :
+    NPPRMX=30,   NZORMX=11,  NPPUMX=46,  NPEUMX=140,  NPOPMX=12,  NMODMX=13
+  modification nombre de cas aleatoires selon precision :   1   1   1   2   9  16
+
+ LCORSCT=.TRUE.:
+  sections ponctuelles: si desaccord entre totale et somme des partielles,
+          ==> correction appliquee a section de diffusion elastique
+
+
+ dilutions : NDIL=  1
+  SDIL=  1.000+10
+
+ pour TEFF=  293.0     IPRECI= 4  (==>  2 samples in unresolved range)
+  calculs demandes :   LSEFRL=.F.   LSEFF=.F.   LPROTA=.T.
+  sorties demandees:   NFCS= 14  NFTC=  0  NFSFRL=  0  NFSF=  0  NFSFTP=  0  NFTP= 10
+                       LIMP=.F. .F. .F. .F. 
+
+ maillage en energie de IGINI=  143 a IGFIN=  164 :  (ENG(  142)= 6.01497E+6)
+ ENG  143  5.965056+6  5.915554+6  5.866462+6  5.817778+6  5.769498+6  5.721619+6
+      149  5.674137+6  5.627049+6  5.580351+6  5.534042+6  5.488116+6  5.442572+6
+      155  5.397406+6  5.352614+6  5.308195+6  5.264143+6  5.220458+6  5.177135+6
+      161  5.134171+6  5.091564+6  5.049311+6  5.007408+6
+ spectre en energie de IGINI=  143 a IGFIN=  164 :
+ ALPHA     1.290000+6  1.290000+6  1.290000+6  1.290000+6  1.290000+6  1.290000+6
+      149  1.290000+6  1.290000+6  1.290000+6  1.290000+6  1.290000+6  1.290000+6
+      155  1.290000+6  1.290000+6  1.290000+6  1.290000+6  1.290000+6  1.290000+6
+      161  1.290000+6  1.290000+6  1.290000+6  1.290000+6
+ 
+
+
+
+*********    lecture evaluation format ENDF   (DCB)   sur NFEVA=  9    *********
+ ZA=94239.   AM=236.998    MAT=9437
+ <<<<<<<<<<    evaluation    JEF-30   modification NMOD=0      >>>>>>>>>>
+  94-PU-239 BRC,CAD,+  EVAL: ROMAIN, MORILLON, DOSSANTOS-UZARRALDE 94
+                       DIST-APR02                                  94
+   last line MF,MT,NL=          5        455        257          09437 1451  929
+                                                                  9437 1  099999
+********************     lecture de la file 1     ********************
+     fin d'une section de la file 1 : ===>   9437 1  099999
+     fin d'une section de la file 1 : ===>   9437 1  099999
+     fin d'une section de la file 1 : ===>   9437 1  099999
+     fin d'une section de la file 1 : ===>   9437 1  099999
+
+                                    separation des files 1 et 2 = 9437 0  0    0
+
+********************     lecture de la file 2     ********************
+
+ ***************  pour isotope ISO=1 ZAI= 94239.0  AISO=1.000000  NER=  4
+
+ domaine resolu: IZONR= 1 de ENRINF=0.100000E-4 a ENRSUP= 1000.00   eV: spin=0.5
+                 rayon diffusion= 0.941000,  1 moments orbitaux
+                 AM=236.999      2 populations :
+    isotope ISO=1,  population IP= 1   98 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.0 formalisme= 4
+    isotope ISO=1,  population IP= 2  307 resonances de moment orbital ILRP=0,
+                       de spin FJRP=1.0 formalisme= 4
+
+ domaine resolu: IZONR= 2 de ENRINF= 1000.00    a ENRSUP= 2000.00   eV: spin=0.5
+                 rayon diffusion= 0.941000,  1 moments orbitaux
+                 AM=236.999      2 populations :
+    isotope ISO=1,  population IP= 3   91 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.0 formalisme= 4
+    isotope ISO=1,  population IP= 4  350 resonances de moment orbital ILRP=0,
+                       de spin FJRP=1.0 formalisme= 4
+
+ domaine resolu: IZONR= 3 de ENRINF= 2000.00    a ENRSUP= 2500.00   eV: spin=0.5
+                 rayon diffusion= 0.941000,  1 moments orbitaux
+                 AM=236.999      2 populations :
+    isotope ISO=1,  population IP= 5   35 resonances de moment orbital ILRP=0,
+                       de spin FJRP=0.0 formalisme= 4
+    isotope ISO=1,  population IP= 6  189 resonances de moment orbital ILRP=0,
+                       de spin FJRP=1.0 formalisme= 4
+
+ domaine non resolu de ENUINF= 2500.00    a ENUSUP= 30000.0    eV,  spin= 0.5,
+                   rayon diffusion= 0.946000,  2 moments orbitaux
+   isotope ISO=1:  2 populations de moment orbital IORBPU=0, spin FJPU= 0.0 a 1.0,
+                   parametres moyens donnes en 70 points
+   isotope ISO=1:  3 populations de moment orbital IORBPU=1, spin FJPU= 0.0 a 2.0,
+                   parametres moyens donnes en 70 points
+
+                 separation des files 2 et 3 :       ===>        9437 0  0    0
+
+********************     lecture de la file 3     ********************
+     fin LECF3T : introduction de NENAJT=    2 points supplementaires
+               fin de la lecture de la section   1           ===>  9437 3  099999
+*********************  fin lecture evaluation format ENDF  *********************
+
+
+
+
+
+********************************************************************************
+
+<<<<<<<<<<<<<<<<<<  traitement du domaine ponctuel  >>>>>>>>>>>>>>>>>>
+        du groupe IGPINI=  143 d'energie superieure ENG=.601497E+7
+        au groupe IGPFIN=  164 d'energie inferieure ENG=.500741E+7
+
+
+
+
+ sp AUTSHW: calcul des sections effectives et/ou des tables de probabilite
+      de ENG(  142)= 6014972.000 a ENG(  164)= 5007408.000 eV
+      pour une masse moyenne AMMOY=236.998
+      a une temperature TEFF= 293.0
+      avec la precision IPRECI=4
+
+<<<<< AUTSHT, ICAS=   1, calcul sur NEN=    25 points pour les   22 groupes >>>>>
+<<<<< de ENG(IGPFIN=  164)= 5.007408E+6 a ENG(IGPINI-1=  142)= 6.014972E+6 >>>>>
+
+
+**********  date: 22/11/2011 ,time:13:51:45  & CPU time=      0.019s  **********

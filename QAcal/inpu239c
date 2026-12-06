@@ -1,0 +1,78 @@
+CALENDF           PT of Pu9;
+ ENERGIES 10000. 0.00001
+ MAILLAGE READ
+ XMAS172 
+ SPECTRE 
+  1  zones
+    0.    -0.
+ TEFF 300. 
+ NDIL 0
+ NFEV 9 9437 './jeff30n9437_3.asc' 
+ SORTIES
+  NFTP  10 './pu239c.tp'
+ IPRECI 4
+ NIMP 0  80
+REGROUTP
+  NFTP 10 './pu239c.tp'
+  NFTPR 11 './pu239c.tpr'
+  NIMP 0 80
+CALENDF           PT of Pu40;
+ ENERGIES 10000. 0.00001 
+ MAILLAGE READ
+ XMAS172 
+ SPECTRE 
+  1  zones
+    0.    -0.
+ TEFF 300. 
+ NDIL 0
+ NFEV 9 9440 './jeff30n9440_3.asc'
+ SORTIES
+  NFTP  10 './pu240c.tp'
+ IPRECI 4
+ NIMP 0  80
+REGROUTP
+  NFTP 10 './pu240c.tp'
+  NFTPR 12 './pu240c.tpr'
+  NIMP 0 80
+CALENDF           PT of Pu42;
+ ENERGIES 10000. 0.00001 
+ MAILLAGE READ
+ XMAS172 
+ SPECTRE 
+  1  zones
+    0.    -0.
+ TEFF 300. 
+ NDIL 0
+ NFEV 9 9446 './jeff30n9446_2.asc' 
+ SORTIES
+  NFTP  10 './pu242c.tp'
+ IPRECI 4
+ NIMP 0  80
+REGROUTP
+  NFTP 10 './pu242c.tp'
+  NFTPR 13 './pu242c.tpr'
+  NIMP 0 80
+MIXISOTP   mixture for n(i)/n(total) = 0.175 0.625 0.2
+ ENERGIES  10000.  0. 
+ NISO  3
+   AISO 0.175 0.625 0.2
+ NFTPD 11 './pu239c.tpr'
+ NFTPD 12 './pu240c.tpr'
+ NFTPD 13 './pu242c.tpr'
+ NDIL 0
+ NFSFM  0 text
+ NFTPM 17 './pumc.tp'
+ IPRECI 4
+ NIMP 0  80
+TRANSMOY    transmission for n = 0.001  0.0004  0.0001 at/b
+  ENERGIES 10000. 0.00001 
+  NFTP 17 './pumc.tp'
+  NTHICK 3
+    0.001  0.0004  0.0001
+  NFTRM 18 './pumc.trm'
+  NIMP 0 80
+END
+
+Calculate Pu9, Pu40 et Pu42 mixture transmission
+Mixture with 0.175 0.625 0.2
+Averaged transmission for n = 0.001  0.0004  0.0001 at/b

@@ -1,0 +1,28 @@
+calcul test ecriture PENDF
+CALENDF
+  MODIFOPT NCASUNR 1 1 1 1 1 1
+  ENERGIES  0.  20000000.
+  MAILLAGE READ
+    ECCO1968
+  SPECTRE
+   1 zones
+       0.  0.
+  TEFF  300.
+  NDIL 0
+  NFEV  9  7437   'endfb70n7437_1.asc'
+  SORTIES
+    NFSF  0  './w184.sf'
+    NFCS  14  './w184.cs'
+  IPRECI 4
+  NIMP 0   95
+REGROUCS
+    NFCS  14 './w184.cs'
+    NFCSR 15 './w184.csr'
+   NIMP 0  95
+LECRICS
+  ENERGIES 0.  2.E+7
+  NFCSL  15   './w184.csr'
+  NFCSE  16    './w184.cse'
+  NFPEF  17   './w184.csp'
+  NIMP 1  95
+END

@@ -1,0 +1,21 @@
+CALENDF
+  MODIFOPT LCORSCT .FALSE.
+  ENERGIES 1.0E-5  6.9E-03 
+  MAILLAGE READ
+  XMAS172 
+  SPECTRE
+  1 
+  0.    -1.
+  TEFF  300. 
+  NDIL 1
+  1.0E+10
+  NFEV  9  7237  './jeff30n7237_1.asc'
+  SORTIES
+    NFCS   14 './hf178a.cs'
+    NFSFRL  0 './hf178a.sfr'
+    NFSF    0 './hf178a.sf'
+    NFSFTP  0 './hf178a.sft'
+    NFTP   10 './hf178a.tp'
+  IPRECI  4
+  NIMP 0   80
+END

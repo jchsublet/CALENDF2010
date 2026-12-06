@@ -1,0 +1,32 @@
+gfortran -O0   -c -o cfmod.o cfmod.f
+gfortran -O0   -c -o mcalendf.o mcalendf.f
+gfortran -O0   -c -o spgbr.o spgbr.f
+gfortran -O0   -c -o spgdop.o spgdop.f
+gfortran -O0   -c -o spgintg.o spgintg.f
+spgintg.f:2641:23:
+
+  231 |       USE INTEROPT
+      |         2              
+......
+ 2641 |       SUBROUTINE INT2PT(NMOD,MODINT,NPTMOD,NY,ND,NI,XD,XI,
+      |                       1
+Warning: INTENT mismatch in argument 'ni' between (1) and (2)
+spgintg.f:1338:25:
+
+  231 |       USE INTEROPT
+      |         2                
+......
+ 1338 |       SUBROUTINE INTERCUB(XD,IDI,IDF,NI,XI,ILOINT,LPDS,PDS,IPI,IPF,NYD,
+      |                         1
+Warning: Rank mismatch in argument 'xd' (0/1) between (1) and (2)
+gfortran -O0   -c -o spglec.o spglec.f
+gfortran -O0   -c -o spgmat.o spgmat.f
+gfortran -O0   -c -o spgnew.o spgnew.f
+gfortran -O0   -c -o spgsh.o spgsh.f
+gfortran -O0   -c -o spgsig.o spgsig.f
+gfortran -O0   -c -o spgsvc.o spgsvc.f
+gfortran -O0   -c -o spgtpsf.o spgtpsf.f
+gfortran -O0  -o xcalendf cfmod.o mcalendf.o spgbr.o spgdop.o spgintg.o spglec.o spgmat.o spgnew.o spgsh.o spgsig.o spgsvc.o spgtpsf.o 
+mkdir -p /opt/code/CALENDF/N2010-88/source/../bin
+cp xcalendf /opt/code/CALENDF/N2010-88/source/../bin/.
+rm -f *.o *.mod
