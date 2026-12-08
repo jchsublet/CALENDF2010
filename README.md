@@ -1,7 +1,7 @@
 ## CALENDF 2010
 
-The ENDF/B preprocessing codes (CALENDF) are a collection of 12 module codes,
-which are designed to convert nuclear observables and ENDF/B formatted data from
+The ENDF-6 preprocessing codes (CALENDF) are a collection of 12 module codes,
+which are designed to convert nuclear observables and ENDF-6 formatted data from
 their original form and format to forms and formats in which the data can be used in
 application codes.
 
@@ -9,7 +9,7 @@ Features of the codes:
 - ENDF-6 formatted data include pointwise, groupwise, effective
   cross-sections, probability tables, resonance, transmission parameters
 - The codes run on Linux, MacOS and Windows.
-- CALENDF is ENDF/B-tested and completely Fortran compatible.
+- CALENDF is ENDF-6 tested and completely Fortran compatible.
 
 **Citation**
 
