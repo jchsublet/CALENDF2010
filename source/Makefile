@@ -31,14 +31,18 @@ fsub := $(shell echo *.f)
 
 obj= $(fsub:.f=.o) 
 
-all: xcalendf install clean
+BINDIR = $(PREFIX)/bin
 
-xcalendf: $(obj)
-	$(FC) $(FFLAGS) -o xcalendf $(obj)
+.PHONY: all xcalendf install clean
 
-install:
-	mkdir -p $(PREFIX)/bin
-	cp xcalendf $(PREFIX)/bin/.
+all: $(BINDIR)/xcalendf clean
+
+# link the executable directly into $(BINDIR) (default CALENDF2010/bin)
+$(BINDIR)/xcalendf: $(obj)
+	mkdir -p $(BINDIR)
+	$(FC) $(FFLAGS) -o $@ $(obj)
+
+xcalendf install: $(BINDIR)/xcalendf
 
 clean:
 	rm -f *.o *.mod

@@ -2,6 +2,7 @@
 
 # Compiled executable
 /xcalendf
+/source/xcalendf
 
 # QAcal run outputs (reference results live in QAcal/testresults)
 /QAcal/*.cs
